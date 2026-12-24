@@ -5,7 +5,7 @@ const A=l=>`<a href="${e(l.url)}" target="_blank" rel="noopener">${e(l.ja)}</a>$
 const LI=(l,j)=>`<li>${j?`<small class="meta">${e(J[l.j].ja)}・${e(D.sections[l.sec])}${l.field?'・'+e(l.field):''}</small>`:''}${A(l)}${l.note?`<div class="n">${e(l.note)}</div>`:''}</li>`;
 const Q={t:'',j:'',s:'',c:''};
 const find=()=>{const w=Q.t.toLowerCase().split(/\s+/).filter(Boolean),r=D.links.filter(l=>(!Q.j||l.j===Q.j)&&(!Q.s||l.sec===Q.s)&&(!Q.c||l.status===Q.c)&&w.every(x=>[l.ja,l.orig,l.note,l.field,J[l.j].ja,l.url].join(' ').toLowerCase().includes(x)));
-document.getElementById('q-n').textContent=r.length?`${r.length}件（一つの法典を複数の分野に載せたものを含む）`:'該当なし。語句を短くするか、条件を「すべて」に戻す。';document.getElementById('q-r').innerHTML=r.map(l=>LI(l,1)).join('')};
+document.getElementById('q-n').textContent=r.length?`${r.length.toLocaleString()}件（一つの法典を複数の分野に載せたものを含む）${r.length>200?'。先頭の200件を表示中。語句や法域で絞ってほしい。':''}`:'該当なし。語句を短くするか、条件を「すべて」に戻す。';document.getElementById('q-r').innerHTML=r.slice(0,200).map(l=>LI(l,1)).join('')};
 
 for(const k of 'tjsc'){const el=document.getElementById('q-'+k);Q[k]=el.value;el.addEventListener('input',()=>{Q[k]=el.value;find()})}find();
 }).catch(()=>{document.getElementById('q-n').textContent='一覧を読み込めなかった。ページを再読み込みするか、国と地域のページから探す。'});
