@@ -16,7 +16,11 @@ csv('stats/月次統計（内訳）.csv',['年月','種類','項目','値'],det,
 const T=read('stats/月次統計.csv').replace(/^\ufeff/,'').trim().split(/\r?\n/).map(x=>x.split(',')),row=m=>T.slice(1).find(r=>r[0]===m),mv=(m,n)=>{let[y,k]=m.split('-').map(Number);k-=n;while(k<1){k+=12;y--}return`${y}-${String(k).padStart(2,'0')}`},a=row(mv(M,1)),b=row(mv(M,12)),dif=(r,i)=>r&&r[i]!==''&&main[i][1]!==''?(d=>d>0?'+'+d:String(d))(main[i][1]-r[i]):'―';
 const [y,m]=M.split('-').map(Number),f=`reports/${M}_世界の法情報.md`;
 if(fs.existsSync(p(f))&&!process.argv.includes('--報告')){console.log('控えと統計を更新した。報告は既にあるので触らない');process.exit(0)}
-const J=D.J,nm=v=>{const e=v.target[0]==='E'?E.get(v.target):D.E.find(e=>e.src===v.target);return e?`${J[e.j].ja}「${e.ja}」`:v.target},ls=(cs,none)=>{const s=new Set(),x=V.filter(v=>cs.includes(v.class)&&!s.has(tid(v))&&s.add(tid(v)));return x.length?x.map(v=>`- ${v.class}：${nm(v)}。${v.reason}（確認日 ${v.date}${v.evidence?`、[根拠](${v.evidence})`:''}、記録 ${v.ev}）`).join('\n'):none};
+const J=D.J,nm=v=>{const e=v.target[0]==='E'?E.get(v.target):D.E.find(e=>e.src===v.target);return e?`${J[e.j].ja}「${e.ja}」`:v.target},ls=(cs,none)=>{const s=new Set(),x=V.filter(v=>cs.includes(v.class)&&!s.has(tid(v))&&s.add(tid(v)));const one=v=>`- ${v.class}：${nm(v)}。${v.reason}（確認日 ${v.date}${v.evidence?`、[根拠](${v.evidence})`:''}、記録 ${v.ev}）`,out=[];
+ // 分類と理由が同じものが5件以上あれば、理由を一度だけ書き、国・地域ごとにまとめる
+ for(const g of Object.values(Object.groupBy(x,v=>v.class+'|'+v.reason))){if(g.length<5){out.push(g.map(one).join('\n'));continue}
+  const by=Object.entries(Object.groupBy(g,v=>nm(v).split('「')[0]));out.push(`${g[0].class}：国・地域と州で${by.length}、${g.length}件。${g[0].reason}。確認日は${[...new Set(g.map(v=>v.date))].join('、')}。\n\n${by.map(([j,l])=>`- ${j}：${l.slice(0,3).map(v=>`${nm(v).slice(j.length)}（${v.evidence?`[根拠](${v.evidence})、`:''}${v.ev}）`).join('、')}${l.length>3?`、ほか${l.length-3}件`:''}`).join('\n')}\n`)}
+ return out.length?out.join('\n').trim():none};
 fs.writeFileSync(p(f),`# 『世界の法情報』${y}年${m}月号
 
 集計日は${day.split('-').map(Number).reduce((a,x,i)=>a+x+'年月日'[i],'')}。観測の方法と用語の意味は[判定と分類の基準](method.html)にある。

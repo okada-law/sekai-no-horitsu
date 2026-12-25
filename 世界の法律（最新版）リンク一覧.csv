@@ -151,7 +151,7 @@ E06269,S05885,台湾,東アジア,裁判所と司法機関,,,監察院,,https://
 E06270,S05886,台湾,東アジア,裁判所と司法機関,,,審計部（会計検査）,審計部,https://www.audit.gov.tw/,,公式,無料,中国語（繁体字）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06271,S05887,台湾,東アジア,裁判所と司法機関,,,公平交易委員会,公平交易委員會,https://www.ftc.gov.tw/,,公式,無料,中国語（繁体字）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06272,S05888,台湾,東アジア,裁判所と司法機関,,,智慧財産局,經濟部智慧財產局,https://www.tipo.gov.tw/,,公式,無料,中国語（繁体字）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E06273,S05889,台湾,東アジア,裁判所と司法機関,,,中央選挙委員会,中央選舉委員會,https://www.cec.gov.tw/,,公式,無料,中国語（繁体字）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E06273,S05889,台湾,東アジア,裁判所と司法機関,,,中央選挙委員会,中央選舉委員會,https://web.cec.gov.tw/central,,公式,無料,中国語（繁体字）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06274,S05890,台湾,東アジア,裁判所と司法機関,,,法律扶助基金会,財團法人法律扶助基金會,https://www.laf.org.tw/,,公式,無料,中国語（繁体字）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06275,S05891,台湾,東アジア,統計と制度の概説,,,法務統計,,https://www.rjsd.moj.gov.tw/,,公式,無料,中国語（繁体字）,要手動確認,2026-12-25,,2026-12-25
 E06276,S05892,台湾,東アジア,用語を調べる,,,司法院 バイリンガル語彙,雙語詞彙,https://terms.judicial.gov.tw/,,公式,無料,中国語（繁体字）・英語,要手動確認,2026-12-25,,2026-12-25
@@ -525,7 +525,7 @@ E06415,S06031,シンガポール,東南アジア,裁判所と司法機関,,,競�
 E06416,S06032,シンガポール,東南アジア,裁判所と司法機関,,,知的財産庁,Intellectual Property Office of Singapore,https://www.ipos.gov.sg/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06417,S06033,シンガポール,東南アジア,裁判所と司法機関,,,会計検査院,Auditor-General's Office,https://www.ago.gov.sg/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06418,S06034,シンガポール,東南アジア,裁判所と司法機関,,,選挙局,Elections Department,https://www.eld.gov.sg/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E06419,S06035,シンガポール,東南アジア,裁判所と司法機関,,,国際商事裁判所,Singapore International Commercial Court,https://www.sicc.gov.sg/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E06419,S06035,シンガポール,東南アジア,裁判所と司法機関,,,国際商事裁判所,Singapore International Commercial Court,https://www.judiciary.gov.sg/singapore-international-commercial-court,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01425,S01357,タイ,東南アジア,法令を調べる,,,法制委員会 法令検索,ฐานข้อมูลกฎหมาย,https://www.ocs.go.th/searchlaw,法律、意見、英訳を検索できる。,公式,無料,タイ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01426,S01358,タイ,東南アジア,主要な法令（分野別）,憲法,基本,憲法（2017年）,รัฐธรรมนูญแห่งราชอาณาจักรไทย,https://web.parliament.go.th/assets/portals/7/files/constitution2560.pdf,国会。自動では開けない。,公式,無料,タイ語,題名照合済み,2026-12-25,,2026-12-25
 E01427,S01359,タイ,東南アジア,主要な法令（分野別）,執行・倒産,基本,破産法（英訳）,Bankruptcy Act B.E. 2483,https://www.led.go.th/doing/pdf/ba2483.pdf,執行局。参考訳。,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
@@ -594,8 +594,7 @@ E01488,S01417,フィリピン,東南アジア,主要な法令（分野別）,民
 E06201,S05817,フィリピン,東南アジア,主要な法令（分野別）,消費者,基本,消費者法（共和国法7394号）,The Consumer Act of the Philippines (R.A. 7394),https://www.dti.gov.ph/sdm_downloads/republic-act-no-7394/,最高裁判所電子図書館。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01490,S01418,フィリピン,東南アジア,主要な法令（分野別）,裁判所・法曹,関連,司法再編法（国会法129号）,Judiciary Reorganization Act of 1980 (B.P. 129),https://lawphil.net/statutes/bataspam/bp1994/bp_129_1994.html,Lawphil。,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01489,S01417,フィリピン,東南アジア,主要な法令（分野別）,国際私法,関連,家族法典（行政命令209号）,The Family Code of the Philippines (E.O. 209),https://lawphil.net/executive/execord/eo1987/eo_209_1987.html,民間の法令サイト Lawphil。国外での婚姻や離婚の扱いの規定を含む。,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01491,S01419,ブルネイ,東南アジア,法令を調べる,,,ブルネイ法令集,Laws of Brunei,https://www.agc.gov.bn/AGC%20Site%20Pages/Laws%20of%20Brunei.aspx,法務長官府。章番号順の一覧。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E06162,S05780,ブルネイ,東南アジア,法令を調べる,,,法令集 BRULAW,BRULAW,https://www.agc.gov.bn/services_brulaw-2/,自動では開けない。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E06162,S05780,ブルネイ,東南アジア,法令を調べる,,,法令集 BRULAW,BRULAW,https://www.agc.gov.bn/services_brulaw-2/,官報・法令集。アルファベット順の一覧。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01492,S01420,ブルネイ,東南アジア,主要な法令（分野別）,憲法,基本,憲法（2022年版）,Constitution of Brunei Darussalam,https://www.agc.gov.bn/wp-content/uploads/2026/07/CONST.-I-2022-ED-CONSTITUTION-OF-BRUNEI-DARUSSALAM.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01493,S01421,ブルネイ,東南アジア,主要な法令（分野別）,刑法,基本,刑法典,Penal Code (Chapter 22),https://www.agc.gov.bn/documents/penal-code/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01494,S01422,ブルネイ,東南アジア,主要な法令（分野別）,刑法,基本,シャリーア刑法典（2024年版）,Syariah Penal Code (Chapter 275),https://www.agc.gov.bn/wp-content/uploads/2026/07/CAP-275-2024-ED-SYARIAH-PENAL-CODE.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -637,7 +636,7 @@ E00203,S00196,ベトナム,東南アジア,主要な法令（分野別）,外国
 E00204,S00197,ベトナム,東南アジア,判例を調べる,,,判決・決定の公開サイト,"Công bố bản án, quyết định của Tòa án",https://congbobanan.toaan.gov.vn/,最高人民裁判所。自動では開けず。検索結果で存在を確認。,公式,無料,ベトナム語,要手動確認,2026-12-24,,2026-12-25
 E00205,S00198,ベトナム,東南アジア,立法資料と官報,,,官報,Công báo điện tử,https://congbao.chinhphu.vn/,,公式,無料,ベトナム語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00206,S00199,ベトナム,東南アジア,裁判所と司法機関,,,最高人民裁判所,Tòa án nhân dân tối cao,https://www.toaan.gov.vn/webcenter/portal/tatc/home,,公式,無料,ベトナム語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E00207,S00200,ベトナム,東南アジア,英語で読む,,,民法典の英訳（WIPO Lex）,Civil Code No. 91/2015/QH13,https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vn/vn001en.pdf,,国際機関,無料,英語,題名照合済み,2026-12-24,,2026-12-25
+E00207,S00200,ベトナム,東南アジア,英語で読む,,,民法典の英訳（WIPO Lex）,Civil Code No. 91/2015/QH13,https://www.wipo.int/wipolex/en/legislation/details/17200,,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00208,S00201,ベトナム,東南アジア,英語で読む,,,労働法典の英訳（ILO NATLEX）,Labour Code (No. 45/2019/QH14),https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=110469,,国際機関,無料,英語,題名照合済み,2026-12-24,,2026-12-25
 E01508,S01436,ベトナム,東南アジア,立法資料と官報,,,国会,Quốc hội,https://quochoi.vn/,,公式,無料,ベトナム語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01509,S01437,ベトナム,東南アジア,判例を調べる,,,判例（アンレー）,Trang thông tin án lệ,https://anle.toaan.gov.vn/webcenter/portal/anle/anle,最高人民裁判所の判例情報ページ。,公式,無料,ベトナム語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -912,7 +911,7 @@ E01681,S01606,バングラデシュ,南アジア,主要な法令（分野別）,
 E01682,S01607,バングラデシュ,南アジア,主要な法令（分野別）,個人データ,基本,個人データ保護法（2026年63号）,"ব্যক্তিগত উপাত্ত সুরক্ষা আইন, ২০২৬",https://bdlaws.minlaw.gov.bd/act-details-1692.html,2026年4月10日。2025年の大統領令を廃止した。大半の規定は2025年11月6日にさかのぼって効力をもち、23条と31～35条は後に施行される。,公式,無料,ベンガル語・英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01683,S01608,バングラデシュ,南アジア,立法資料と官報,,,立法部 2026年に制定された命令の一覧,২০২৬ সনে প্রণীত অধ্যাদেশসমূহ,https://legislativediv.gov.bd/pages/static-pages/69594f4247dfb83f7508ace1,,公式,無料,ベンガル語・英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01684,S01609,ブータン,南アジア,法令を調べる,,,法律と規則の一覧（裁判所）,Acts – Judiciary of Bhutan,https://www.judiciary.gov.bt/posts/first-category/acts,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01688,S01610,ブータン,南アジア,法令を調べる,,,法律の一覧（法務長官府）,Acts – Office of the Attorney General,https://oag.gov.bt/language/en/resources/acts-2/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E01688,S01610,ブータン,南アジア,法令を調べる,,,法律の一覧（法務長官府）,Acts – Office of the Attorney General,https://legislation.gov.bt/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01685,S01609,ブータン,南アジア,主要な法令（分野別）,憲法,基本,憲法,Constitution of the Kingdom of Bhutan,https://www.judiciary.gov.bt/posts/first-category/acts,裁判所の法律の一覧の頁。ここから開けるはずのPDFは、確認日には開けなかった。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01689,S01611,ブータン,南アジア,主要な法令（分野別）,民事訴訟,関連,民事・刑事訴訟法典,Civil and Criminal Procedure Code of Bhutan 2001,http://www.judiciary.gov.bt/storage/files/1/Civil-and-Criminal-Procedure-Code-of-Bhutan-2001English-version0.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01690,S01611,ブータン,南アジア,主要な法令（分野別）,刑事訴訟,基本,民事・刑事訴訟法典,Civil and Criminal Procedure Code of Bhutan 2001,http://www.judiciary.gov.bt/storage/files/1/Civil-and-Criminal-Procedure-Code-of-Bhutan-2001English-version0.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -1060,8 +1059,8 @@ E01780,S01698,カザフスタン,中央アジア・コーカサス,主要な法�
 E01781,S01699,カザフスタン,中央アジア・コーカサス,主要な法令（分野別）,刑法,基本,刑法典,Уголовный кодекс,https://adilet.zan.kz/rus/docs/K1400000226,確認日にはサイトの証明書を確かめられず、開けなかった。,公式,無料,ロシア語,要手動確認,2026-12-25,,2026-12-25
 E01782,S01700,カザフスタン,中央アジア・コーカサス,主要な法令（分野別）,行政法・行政訴訟,基本,行政手続・訴訟法典,Административный процедурно-процессуальный кодекс,https://adilet.zan.kz/rus/docs/K2000000350/links,確認日にはサイトの証明書を確かめられず、開けなかった。,公式,無料,ロシア語,要手動確認,2026-12-25,,2026-12-25
 E01783,S01701,カザフスタン,中央アジア・コーカサス,主要な法令（分野別）,労働,基本,労働法典,Трудовой кодекс,https://old.adilet.zan.kz/rus/docs/K1500000414,確認日にはサイトの証明書を確かめられず、開けなかった。,公式,無料,ロシア語,要手動確認,2026-12-25,,2026-12-25
-E01784,S01702,カザフスタン,中央アジア・コーカサス,裁判所と司法機関,,,憲法裁判所,Конституционный Суд Республики Казахстан,https://www.gov.kz/memleket/entities/ksrk?lang=ru,,公式,無料,ロシア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01785,S01703,カザフスタン,中央アジア・コーカサス,参考資料（法令ではないもの）,,,新憲法の施行の発表,"The Constitution Entered into Force on July 1, 2026",https://www.gov.kz/memleket/entities/ksrk/press/news/details/1250997?lang=en,2026年3月15日の国民投票で採択、7月1日施行。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E01784,S01702,カザフスタン,中央アジア・コーカサス,裁判所と司法機関,,,憲法裁判所,Конституционный Суд Республики Казахстан,https://www.gov.kz/org/ksrk?lang=ru,,公式,無料,ロシア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E01785,S01703,カザフスタン,中央アジア・コーカサス,参考資料（法令ではないもの）,,,新憲法の施行の発表,"The Constitution Entered into Force on July 1, 2026",https://www.gov.kz/org/ksrk/press/news/details/1250997?lang=en,2026年3月15日の国民投票で採択、7月1日施行。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01786,S01704,カザフスタン,中央アジア・コーカサス,主要な法令（分野別）,競争,関連,企業家法典（競争の規定を含む）,Предпринимательский кодекс Республики Казахстан,https://old.adilet.zan.kz/rus/docs/K1500000375,確認日にはサイトの証明書を確かめられず、開けなかった。,公式,無料,ロシア語,要手動確認,2026-12-25,,2026-12-25
 E01787,S01705,カザフスタン,中央アジア・コーカサス,主要な法令（分野別）,商法・会社,基本,有限責任会社法（1998年220号）,О товариществах с ограниченной и дополнительной ответственностью,https://old.adilet.zan.kz/rus/docs/Z980000220_/links,リンクは関連文書の画面。確認日にはサイトの証明書を確かめられず、開けなかった。,公式,無料,ロシア語,要手動確認,2026-12-25,,2026-12-25
 E01788,S01706,カザフスタン,中央アジア・コーカサス,主要な法令（分野別）,執行・倒産,基本,再生・破産法の適用に関する最高裁判所の規範的決定（2023年）,О некоторых вопросах применения судами законодательства о реабилитации и банкротстве,https://old.adilet.zan.kz/rus/docs/P230000002S,確認日にはサイトの証明書を確かめられず、開けなかった。,公式,無料,ロシア語,要手動確認,2026-12-25,,2026-12-25
@@ -1172,7 +1171,7 @@ E01891,S01806,アラブ首長国連邦,西アジア,主要な法令（分野別�
 E01892,S01807,アラブ首長国連邦,西アジア,主要な法令（分野別）,労働,基本,労働関係法（2021年33号）,Regulating Labour Relations,https://uaelegislation.gov.ae/en/legislations/1541,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01893,S01808,アラブ首長国連邦,西アジア,主要な法令（分野別）,競争,基本,競争法（2023年）,Regulating Competition,https://uaelegislation.gov.ae/en/legislations/2117,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01894,S01809,アラブ首長国連邦,西アジア,主要な法令（分野別）,個人データ,基本,個人データ保護法,Protection of Personal Data,https://uaelegislation.gov.ae/en/legislations/1972/download,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01895,S01810,アラブ首長国連邦,西アジア,判例を調べる,,,DIFC裁判所 判決と命令,Judgments & Orders – DIFC Courts,https://www.difccourts.ae/rules-decisions/judgments-orders/court-appeal,ドバイ国際金融センター。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E01895,S01810,アラブ首長国連邦,西アジア,判例を調べる,,,DIFC裁判所 判決と命令,Judgments & Orders – DIFC Courts,https://www.difccourts.ae/rules-and-decisions/judgements-orders,ドバイ国際金融センター。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01896,S01811,アラブ首長国連邦,西アジア,判例を調べる,,,ADGM裁判所 判決,ADGM Courts’ Judgments,https://www.adgm.com/adgm-courts/judgments,アブダビ・グローバル・マーケット。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01897,S01812,アラブ首長国連邦,西アジア,裁判所と司法機関,,,連邦の司法制度（政府ポータル）,The Federal Judiciary,https://u.ae/en/about-the-uae/the-uae-government/the-federal-judiciary,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01898,S01813,アラブ首長国連邦,西アジア,主要な法令（分野別）,外国人法,基本,外国人の入国と居住に関する法（2021年29号）,Federal Decree-Law No. (29) of 2021 Concerning Entry and Residence of Foreigners,https://uaelegislation.gov.ae/en/legislations/1528,英語版。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -1259,7 +1258,7 @@ E01979,S01888,イラン,西アジア,主要な法令（分野別）,刑法,基�
 E01980,S01889,イラン,西アジア,判例を調べる,,,全国判決データベース,سامانه ملی آرای قضایی,https://ara.jri.ac.ir/,司法研究所。自動では開けない。,公式,無料,ペルシア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01981,S01890,イラン,西アジア,判例を調べる,,,最高裁判所 判例統一の判決（例）,رأی وحدت رویه شماره ۸۶۶,https://rc.majlis.ir/fa/law/show/1842634,議会研究センターに法令と並べて収録される。確認日にはサイトがエラーを返し、開けなかった。,公式,無料,ペルシア語,要手動確認,2026-12-25,,2026-12-25
 E01982,S01891,イラン,西アジア,立法資料と官報,,,官報,روزنامه رسمی جمهوری اسلامی ایران,http://www.rrk.ir/,自動では開けない。,公式,無料,ペルシア語,題名照合済み,2026-12-25,,2026-12-25
-E01983,S01892,イラン,西アジア,英語で読む,,,民法典（英訳、WIPO収録）,Civil Code of the Islamic Republic of Iran,https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/ir/ir009en.html,,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E01983,S01892,イラン,西アジア,英語で読む,,,民法典（英訳、WIPO収録）,Civil Code of the Islamic Republic of Iran,https://www.wipo.int/wipolex/en/legislation/details/7731,,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01984,S01893,イラン,西アジア,英語で読む,,,イスラム刑法典 第1・2巻（英訳）,"Islamic Penal Code, Books I & II",https://iranhrdc.org/english-translation-of-books-i-ii-of-the-new-islamic-penal-code/,国外の人権団体による訳。,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01985,S01894,イラン,西アジア,主要な法令（分野別）,商法・会社,基本,商法典,قانون تجارت,https://rc.majlis.ir/fa/law/show/92349?keyword=%D9%84%D8%A7%DB%8C%D8%AD%D9%87+%D9%82%D8%A7%D9%86%D9%88%D9%86+%D9%85%D8%AC,議会研究センター。確認日にはサイトがエラーを返し、開けなかった。,公式,無料,ペルシア語,要手動確認,2026-12-25,,2026-12-25
 E01986,S01895,イラン,西アジア,主要な法令（分野別）,消費者,基本,消費者の権利保護法,قانون حمایت از حقوق مصرف کنندگان,https://rc.majlis.ir/fa/law/show/136112,議会研究センター。確認日にはサイトがエラーを返し、開けなかった。,公式,無料,ペルシア語,要手動確認,2026-12-25,,2026-12-25
@@ -1403,9 +1402,9 @@ E02072,S01976,シリア,西アジア,主要な法令（分野別）,刑法,基�
 E02073,S01977,シリア,西アジア,裁判所と司法機関,,,司法省,وزارة العدل,https://moj.gov.sy/legal-nature-of-fines/,リンクは解説のページ。,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02074,S01978,シリア,西アジア,参考資料（法令ではないもの）,,,暫定憲法宣言の解説（米国議会図書館）,FALQs: The Interim Constitutional Declaration of the New Syrian Government,https://blogs.loc.gov/law/2025/08/falqs-the-interim-constitutional-declaration-of-the-new-syrian-government/,,米国の公的機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02075,S01979,シリア,西アジア,参考資料（法令ではないもの）,,,法令の概要案内（ecoi.net）,Syrian Arab Republic – Law Guide,https://www.ecoi.net/en/countries/syrian-arab-republic/law-guide/,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02076,S01980,シリア,西アジア,主要な法令（分野別）,民事訴訟,関連,訴訟法（2016年）の公布の報道,القانون الناظم لأصول المحاكمات الجديد,https://sana.sy/?p=320462,国営通信。条文の現在の効力は未確認。,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02076,S01980,シリア,西アジア,主要な法令（分野別）,民事訴訟,関連,訴訟法（2016年）の公布の報道,القانون الناظم لأصول المحاكمات الجديد,https://archive.sana.sy/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%a3%d8%b3%d8%af-%d9%8a%d8%b5%d8%af%d8%b1-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a3%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d9%83%d9%85%d8%a7/,国営通信。条文の現在の効力は未確認。,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02077,S01981,シリア,西アジア,主要な法令（分野別）,民法・家族・相続,関連,身分法を改める2019年4号の法律,قانون 4 المتضمن تعديل بعض مواد من قانون الأحوال الشخصية السوري,https://pministry.gov.sy/contents/14599/%D9%82%D8%A7%D9%86%D9%88%D9%86-4-%D8%A7%D9%84%D9%85%D8%AA%D8%B6%D9%85%D9%86-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6-%D9%85%D9%88%D8%A7%D8%AF-%D9%85%D9%86-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D8%AD%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-,閣僚評議会。,公式,無料,アラビア語,題名照合済み,2026-12-25,,2026-12-25
-E02078,S01982,シリア,西アジア,主要な法令（分野別）,消費者,基本,消費者保護法（2021年）の公布の報道,سانا – قانون حماية المستهلك,https://www.sana.sy/?p=1357478,国営通信の記事。,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02078,S01982,シリア,西アジア,主要な法令（分野別）,消費者,基本,消費者保護法（2021年）の公布の報道,سانا – قانون حماية المستهلك,https://archive.sana.sy/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%a3%d8%b3%d8%af-%d9%8a%d8%b5%d8%af%d8%b1-%d9%85%d8%b1%d8%b3%d9%88%d9%85%d8%a7%d9%8b-%d9%85%d8%aa%d8%b6%d9%85%d9%86%d8%a7%d9%8b-%d9%82%d8%a7%d9%86/,国営通信の記事。,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02079,S01983,シリア,西アジア,立法資料と官報,,,人民議会のニュース,مجلس الشعب – سانا,https://sana.sy/peoples-assembly/,国営通信の特集ページ。,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02080,S01984,シリア,西アジア,主要な法令（分野別）,個人データ,基本,電子個人データ保護法（2024年12号）,القانون رقم 12 لعام 2024 الخاص بحماية البيانات الشخصية الإلكترونية,https://pministry.gov.sy/contents/28494/%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-/-12/-%D9%84%D8%B9%D8%A7%D9%85-2024-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%A8%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9%D8%8C-%D8%A8%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%AD%D9%81%D8%A7%D8%B8-%D8%B9%D9%84%D9%89-%D8%AE%D8%B5%D9%88%D8%B5%D9%8A%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86,前政権期の閣僚評議会のサイト。現在の効力は未確認。,公式,無料,アラビア語,題名照合済み,2026-12-25,,2026-12-25
 E02081,S01985,シリア,西アジア,主要な法令（分野別）,商法・会社,基本,会社法（2011年法律的政令29号）と施行細則,قانون الشركات – المرسوم التشريعي 29 لعام 2011,https://www.syrian-lawyer.club/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA/,民間の法情報サイト。,非公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -1565,7 +1564,7 @@ E02171,S02071,レバノン,西アジア,立法資料と官報,,,国会,مجلس 
 E02172,S02072,レバノン,西アジア,裁判所と司法機関,,,司法省 裁判所の案内,المحاكم,https://www.justice.gov.lb/index.php/court-details/6/2,,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02173,S02073,レバノン,西アジア,主要な法令（分野別）,刑法,基本,刑法,قانون العقوبات,https://www.justice.gov.lb/index.php/law-details/11/1,司法省。,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02174,S02074,レバノン,西アジア,主要な法令（分野別）,民法・家族・相続,関連,女性と家族の構成員を家庭内暴力から守る法律,حماية النساء وسائر أفراد الأسرة,https://www.justice.gov.lb/index.php/law-details/9/1,司法省。,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02175,S02075,レバノン,西アジア,主要な法令（分野別）,知的財産,基本,著作権法（文学的・美術的財産の保護、英訳）,Law on the Protection of Literary and Artistic Property,https://www.economy.gov.lb/public/uploads/files/4600_3516_9524.pdf,経済・貿易省。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02175,S02075,レバノン,西アジア,主要な法令（分野別）,知的財産,基本,著作権法（文学的・美術的財産の保護、英訳）,Law on the Protection of Literary and Artistic Property,https://www.economy.gov.lb/public/uploads/files/4600_3516_9524.pdf,経済・貿易省。,公式,無料,英語,要手動確認,2026-12-25,2026-12-25,2026-12-25
 E02176,S02076,レバノン,西アジア,裁判所と司法機関,,,司法省 裁判所の案内,وزارة العدل – المحاكم,https://www.justice.gov.lb/index.php/court-details/41/2,,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02177,S02077,アルジェリア,北アフリカ,法令を調べる,,,司法省 アルジェリア法ポータル 基本法令,بوابة القانون الجزائري: قوانين أساسية,https://droit.mjustice.dz/content/%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86-%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9,主な法典と法律。,公式,無料,アラビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02178,S02078,アルジェリア,北アフリカ,法令を調べる,,,司法省 執行令の一覧,Décrets exécutifs,https://droit.mjustice.dz/fr/content/d%C3%A9crets-ex%C3%A9cutifs,,公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -1727,22 +1726,22 @@ E02289,S02188,リビア,北アフリカ,裁判所と司法機関,,,最高裁判�
 E02290,S02189,リビア,北アフリカ,主要な法令（分野別）,知的財産,基本,著作権保護法（1968年法律9号）,Law No. 9 of 1968 Issuing the Copyright Protection Law,https://www.wipo.int/wipolex/en/legislation/details/10149,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02291,S02190,リビア,北アフリカ,主要な法令（分野別）,知的財産,関連,特許及び意匠に関する法律（1959年法律8号）,Law No. 8 of 1959 on Patents and Industrial Designs and Models,https://www.wipo.int/wipolex/en/legislation/details/10147,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02292,S02191,ガーナ,西アフリカ,法令を調べる,,,GhaLII 法令集,GhaLII: Legislation,https://ghalii.org/legislation/,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02293,S02192,ガーナ,西アフリカ,法令を調べる,,,議会 資料庫の法律集,Acts of the Republic of Ghana,https://repository.parliament.gh/handle/123456789/1713,第一共和政から第四共和政までの法律を分けて載せる。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02293,S02192,ガーナ,西アフリカ,法令を調べる,,,議会 資料庫の法律集,Acts of the Republic of Ghana,https://repository.parliament.gh/communities/61560d33-906b-4040-ab6d-669b7e79a7db,第一共和政から第四共和政までの法律を分けて載せる。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02294,S02193,ガーナ,西アフリカ,立法資料と官報,,,官報（GhaLII）,Ghana Gazettes,https://ghalii.org/gazettes/,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02295,S02194,ガーナ,西アフリカ,主要な法令（分野別）,憲法,基本,1992年憲法,Constitution of the Republic of Ghana,https://ghalii.org/akn/gh/act/1992/constitution/eng@1996-12-31,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02296,S02195,ガーナ,西アフリカ,主要な法令（分野別）,民法・家族・相続,関連,婚姻訴訟法（1971年367号）,"Matrimonial Causes Act, 1971",https://judicial.gov.gh/jsweb/acts/matrimonialcausesact.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02297,S02196,ガーナ,西アフリカ,主要な法令（分野別）,契約・債務,基本,契約法（1960年25号）,Contracts Act,https://repository.parliament.gh/handle/123456789/1784,議会の資料庫。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02297,S02196,ガーナ,西アフリカ,主要な法令（分野別）,契約・債務,基本,契約法（1960年25号）,Contracts Act,https://repository.parliament.gh/items/6a9076f4-2840-4c9b-ac69-99a4ec7e938d,議会の資料庫。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02298,S02197,ガーナ,西アフリカ,主要な法令（分野別）,商法・会社,基本,会社法（2019年992号）,"Companies Act, 2019",https://ghalii.org/akn/gh/act/2019/992/eng@2019-08-02,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02299,S02198,ガーナ,西アフリカ,主要な法令（分野別）,民事訴訟,規則,高等裁判所民事訴訟規則（2004年）,"High Court (Civil Procedure) Rules, 2004 (C.I. 47)",https://www.wipo.int/wipolex/en/legislation/details/14975,,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02300,S02199,ガーナ,西アフリカ,主要な法令（分野別）,執行・倒産,基本,企業倒産・再建法（2020年1015号）,"Corporate Insolvency and Restructuring Act, 2020",https://ghalii.org/akn/gh/act/2020/1015/eng@2020-04-30,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
-E02301,S02200,ガーナ,西アフリカ,主要な法令（分野別）,刑法,基本,刑法（1960年29号）,"Criminal Offences Act, 1960",https://repository.parliament.gh/handle/123456789/2434,議会の資料庫。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02301,S02200,ガーナ,西アフリカ,主要な法令（分野別）,刑法,基本,刑法（1960年29号）,"Criminal Offences Act, 1960",https://repository.parliament.gh/items/375bb5c3-da9c-43fe-bd2a-bb9b307d5ceb,議会の資料庫。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02302,S02201,ガーナ,西アフリカ,主要な法令（分野別）,刑事訴訟,基本,刑事訴訟法（1960年30号）,"Criminal Procedure Code, 1960",https://www.wipo.int/wipolex/en/legislation/details/1788,2003年までの改正を含む。,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02303,S02202,ガーナ,西アフリカ,主要な法令（分野別）,裁判所・法曹,基本,裁判所法（1993年459号）,"Courts Act, 1993",https://judicial.gov.gh/jsweb/acts/courtsact.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02304,S02203,ガーナ,西アフリカ,主要な法令（分野別）,裁判所・法曹,関連,法律専門職法（1960年32号）,"Legal Profession Act, 1960",https://ghalii.org/akn/gh/act/1960/32/eng@1961-01-01,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02305,S02204,ガーナ,西アフリカ,主要な法令（分野別）,労働,基本,労働法（2003年651号）,"Labour Act, 2003",https://ghalii.org/akn/gh/act/2003/651/eng@2003-10-10,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02306,S02205,ガーナ,西アフリカ,主要な法令（分野別）,個人データ,基本,データ保護法（2012年843号）,"Data Protection Act, 2012",https://ghalii.org/akn/gh/act/2012/843/eng@2012-05-18/publication,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02307,S02206,ガーナ,西アフリカ,主要な法令（分野別）,知的財産,基本,著作権法（2005年690号）,"Copyright Act, 2005",https://www.wipo.int/wipolex/en/legislation/details/1789,,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02308,S02207,ガーナ,西アフリカ,主要な法令（分野別）,外国人法,基本,入国管理法,Immigration Act,https://repository.parliament.gh/handle/123456789/1860,議会の資料庫。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02308,S02207,ガーナ,西アフリカ,主要な法令（分野別）,外国人法,基本,入国管理法,Immigration Act,https://repository.parliament.gh/items/28f23c8a-1d78-4551-a46f-c74457af3d0c,議会の資料庫。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02309,S02208,ガーナ,西アフリカ,判例を調べる,,,司法府 電子判決,eJudgment,https://ejudgment.judicial.gov.gh/,ログイン欄がある。登録なしでどこまで読めるかは未確認。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02310,S02209,ガーナ,西アフリカ,判例を調べる,,,GhaLII 判例,GhaLII: Judgments,https://ghalii.org/judgments/,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02311,S02210,ガーナ,西アフリカ,参考資料（法令ではないもの）,,,ガーナ法の調べ方（GhaLII、2026年）,Ghana Legal Research Manual,https://ghalii.org/akn/gh/doc/manual/2026-05-01/ghana-legal-research-manual/eng@2026-05-01,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
@@ -1757,10 +1756,10 @@ E02329,S02218,カーボベルデ,西アフリカ,法令を調べる,,,最高裁�
 E02330,S02219,カーボベルデ,西アフリカ,主要な法令（分野別）,憲法,基本,憲法（議会）,Constituição,https://www.parlamento.cv/constituicao/,,公式,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
 E02331,S02220,カーボベルデ,西アフリカ,主要な法令（分野別）,民法・家族・相続,基本,民法典（1997年）,Código Civil,https://www.wipo.int/edocs/lexdocs/laws/pt/cv/cv024pt.pdf,,国際機関,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
 E02332,S02220,カーボベルデ,西アフリカ,主要な法令（分野別）,契約・債務,基本,民法典（1997年、債務を含む）,Código Civil,https://www.wipo.int/edocs/lexdocs/laws/pt/cv/cv024pt.pdf,,国際機関,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
-E02333,S02221,カーボベルデ,西アフリカ,主要な法令（分野別）,民事訴訟,基本,民事訴訟法典（検察庁の掲載）,Código do Processo Civil,https://www.ministeriopublico.cv/index.php/ministerio-publico/legislacao/category/11-ministerio-publico-na-jurisdicao-civel?download=202:codigo-do-processo-civil,,公式,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
-E02334,S02222,カーボベルデ,西アフリカ,主要な法令（分野別）,刑法,基本,刑法典（2003年委任立法4号）,Código Penal,https://www.ministeriopublico.cv/index.php/component/jdownloads/summary/10-ministerio-publico-na-jurisdicao-crimninal/39-decreto-legislativo-n-4-2003-de-18-de-novembro-codigo-penal,,公式,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
-E02335,S02223,カーボベルデ,西アフリカ,主要な法令（分野別）,刑法,関連,2021年117号法（検察庁の刑事法令集）,Lei n.º 117/IX/2021,https://www.ministeriopublico.cv/index.php/ministerio-publico/legislacao/category/12-ministerio-publico-na-jurisdicao-criminal?download=220%3Alei-117-ix-2021,,公式,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
-E02336,S02224,カーボベルデ,西アフリカ,主要な法令（分野別）,労働,基本,労働法典（2007年委任立法5号）,Código Laboral,https://www.ministeriopublico.cv/index.php/component/jdownloads/send/12-ministerio-publico-na-jurisdicao-laboral/66-codigo-laboral-cabo-verde-decreto-legislativo-n-5-2007?option=com_jdownloads,,公式,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
+E02333,S02221,カーボベルデ,西アフリカ,主要な法令（分野別）,民事訴訟,基本,民事訴訟法典（検察庁の掲載）,Código do Processo Civil,https://www.ministeriopublico.cv/index.php/ministerio-publico/legislacao/category/11-ministerio-publico-na-jurisdicao-civel?download=202:codigo-do-processo-civil,,公式,無料,ポルトガル語,要手動確認,2026-12-25,,2026-12-25
+E02334,S02222,カーボベルデ,西アフリカ,主要な法令（分野別）,刑法,基本,刑法典（2003年委任立法4号）,Código Penal,https://www.ministeriopublico.cv/index.php/component/jdownloads/summary/10-ministerio-publico-na-jurisdicao-crimninal/39-decreto-legislativo-n-4-2003-de-18-de-novembro-codigo-penal,,公式,無料,ポルトガル語,要手動確認,2026-12-25,,2026-12-25
+E02335,S02223,カーボベルデ,西アフリカ,主要な法令（分野別）,刑法,関連,2021年117号法（検察庁の刑事法令集）,Lei n.º 117/IX/2021,https://www.ministeriopublico.cv/index.php/ministerio-publico/legislacao/category/12-ministerio-publico-na-jurisdicao-criminal?download=220%3Alei-117-ix-2021,,公式,無料,ポルトガル語,要手動確認,2026-12-25,,2026-12-25
+E02336,S02224,カーボベルデ,西アフリカ,主要な法令（分野別）,労働,基本,労働法典（2007年委任立法5号）,Código Laboral,https://www.ministeriopublico.cv/index.php/component/jdownloads/send/12-ministerio-publico-na-jurisdicao-laboral/66-codigo-laboral-cabo-verde-decreto-legislativo-n-5-2007?option=com_jdownloads,,公式,無料,ポルトガル語,要手動確認,2026-12-25,,2026-12-25
 E02337,S02225,カーボベルデ,西アフリカ,主要な法令（分野別）,個人データ,基本,個人データ保護の法令（監督機関）,Legislação,https://www.cnpd.cv/legislacao/,,公式,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
 E02338,S02226,カーボベルデ,西アフリカ,主要な法令（分野別）,外国人法,基本,外国人に関する法律（2014年66号）,Lei n.º 66/VIII/2014,https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/110000/Lei%20n%2066_VIII_2014%20cabo%20verde.pdf,入国、滞在など。,国際機関,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
 E02339,S02227,カーボベルデ,西アフリカ,判例を調べる,,,最高裁判所 判決,Acórdãos,https://www.stj.cv/index.php/acordaos/,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -2011,7 +2010,7 @@ E06602,S06218,ナイジェリア,西アフリカ,主要な法令（分野別）,
 E02636,S02377,ニジェール,西アフリカ,法令を調べる,,,司法省 分野別法令集（2020年版）,Recueil thématique des lois et règlements,https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02637,S02378,ニジェール,西アフリカ,主要な法令（分野別）,憲法,関連,再建憲章（2025年）,Charte de la Refondation,https://www.refworld.org/node/122645,2025年3月公布。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02638,S02379,ニジェール,西アフリカ,主要な法令（分野別）,憲法,関連,2023年の政変後の憲法文書,Niger: ordonnance de 2023,https://mjp.univ-perp.fr/constit/ne2023b.htm,ペルピニャン大学の収録。,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02639,S02380,ニジェール,西アフリカ,主要な法令（分野別）,憲法,基本,2010年憲法（停止中）,Constitution du 25 novembre 2010,https://www.gouv.ne/images/textes-fondamentaux/constitution.pdf,,公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
+E02639,S02380,ニジェール,西アフリカ,主要な法令（分野別）,憲法,基本,2010年憲法（停止中）,Constitution du 25 novembre 2010,https://www.wipo.int/wipolex/fr/legislation/details/11402,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02640,S02381,ニジェール,西アフリカ,主要な法令（分野別）,民法・家族・相続,基本,民法典,Code civil,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=28078,,国際機関,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
 E02641,S02382,ニジェール,西アフリカ,主要な法令（分野別）,民事訴訟,基本,民事訴訟法典,Code de procédure civile,https://justice.gouv.ne/images/lois/pdfs/code_procedure_civile_niger.pdf,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02642,S02383,ニジェール,西アフリカ,主要な法令（分野別）,刑法,基本,刑法典,Code pénal,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=28080,2026年より前の版。,国際機関,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -2170,7 +2169,7 @@ E02476,S02273,ガボン,中部アフリカ,国際・超国家の資料,,,アフ�
 E02493,S02274,ガボン,中部アフリカ,判例を調べる,,,OHADA関係の判例検索,Jurisprudence OHADA,https://www.ohada.com/documentation/jurisprudence.html?langue=fr,司法仲裁共同裁判所と加盟国裁判所の裁判例。OHADA.comによる収録。,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02510,S02275,ガボン,中部アフリカ,英語で読む,,,OHADA統一法の英訳,OHADA Uniform Acts,https://www.ohada.com/textes-ohada/actes-uniformes.html?langue=en,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02528,S02276,ガボン,中部アフリカ,主要な法令（分野別）,知的財産,基本,改正バンギ協定（アフリカ知的財産機関）,Accord de Bangui (OAPI),https://www.wipo.int/wipolex/fr/legislation/details/20275,加盟国に共通する知的財産法。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02750,S02489,ガボン,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02750,S02489,ガボン,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements-directives/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02756,S02490,ガボン,中部アフリカ,主要な法令（分野別）,競争,規則,競争に関する共同体の規則（CEMAC）,CEMAC: Concurrence,https://cemac.int/concurrence/,共同体のページ。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02762,S02491,ガボン,中部アフリカ,英語で読む,,,WIPO Lex ガボン,WIPO Lex: Member Profile,https://www.wipo.int/wipolex/en/members/profile/GA,知的財産を中心とした法令集。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02763,S02492,ガボン,中部アフリカ,主要な法令（分野別）,裁判所・法曹,関連,司法の組織に関する法律（1994年7号）,Loi n° 7/94 portant organisation de la Justice,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=41767,その後の改正に注意。,国際機関,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -2184,7 +2183,7 @@ E02770,S02499,カメルーン,中部アフリカ,主要な法令（分野別）,
 E02771,S02500,カメルーン,中部アフリカ,主要な法令（分野別）,消費者,基本,消費者保護の枠組みを定める法律（2011年012号）,Loi-cadre portant protection du consommateur,https://www.art.cm/sites/default/files/documents/loi_cadre_2011_012_06052011_protect_conso.pdf,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02772,S02501,カメルーン,中部アフリカ,判例を調べる,,,最高裁判所の判例（Juricaf）,Jurisprudence du Cameroun: Cour suprême,"https://juricaf.org/recherche/+/facet_pays:Cameroun,facet_juridiction:Cour_supr%C3%AAme",,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02773,S02502,カメルーン,中部アフリカ,裁判所と司法機関,,,大統領府,Présidence de la République,https://www.prc.cm/fr/la-presidence/organisation-et-fonctionnement,法律と命令も載せる。,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02774,S02503,カメルーン,中部アフリカ,英語で読む,,,刑法典の英語版（2016年）,Law No. 2016/007 relating to the Penal Code,https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/cm/cm014en.html,,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02774,S02503,カメルーン,中部アフリカ,英語で読む,,,刑法典の英語版（2016年）,Law No. 2016/007 relating to the Penal Code,https://www.wipo.int/wipolex/en/legislation/details/16366,,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02392,S02268,カメルーン,中部アフリカ,主要な法令（分野別）,商法・会社,基本,商事一般法に関する統一法（OHADA）,Acte uniforme portant sur le droit commercial général,https://www.ohada.org/droit-commercial-general/,加盟17か国に共通して適用される。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02409,S02269,カメルーン,中部アフリカ,主要な法令（分野別）,商法・会社,基本,会社に関する統一法（OHADA）,Acte uniforme relatif au droit des sociétés commerciales et du GIE,https://www.ohada.org/droit-des-societes-commerciales-et-du-gie/,加盟17か国に共通して適用される。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02426,S02270,カメルーン,中部アフリカ,主要な法令（分野別）,契約・債務,関連,担保に関する統一法（OHADA）,Acte uniforme portant organisation des sûretés,https://www.ohada.org/organisation-des-suretes/,加盟17か国に共通して適用される。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -2194,7 +2193,7 @@ E02477,S02273,カメルーン,中部アフリカ,国際・超国家の資料,,,�
 E02494,S02274,カメルーン,中部アフリカ,判例を調べる,,,OHADA関係の判例検索,Jurisprudence OHADA,https://www.ohada.com/documentation/jurisprudence.html?langue=fr,司法仲裁共同裁判所と加盟国裁判所の裁判例。OHADA.comによる収録。,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02511,S02275,カメルーン,中部アフリカ,英語で読む,,,OHADA統一法の英訳,OHADA Uniform Acts,https://www.ohada.com/textes-ohada/actes-uniformes.html?langue=en,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02529,S02276,カメルーン,中部アフリカ,主要な法令（分野別）,知的財産,基本,改正バンギ協定（アフリカ知的財産機関）,Accord de Bangui (OAPI),https://www.wipo.int/wipolex/fr/legislation/details/20275,加盟国に共通する知的財産法。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02751,S02489,カメルーン,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02751,S02489,カメルーン,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements-directives/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02757,S02490,カメルーン,中部アフリカ,主要な法令（分野別）,競争,規則,競争に関する共同体の規則（CEMAC）,CEMAC: Concurrence,https://cemac.int/concurrence/,共同体のページ。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02775,S02504,カメルーン,中部アフリカ,英語で読む,,,WIPO Lex カメルーン,WIPO Lex: Member Profile,https://www.wipo.int/wipolex/en/members/profile/CM,知的財産を中心とした法令集。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02776,S02505,カメルーン,中部アフリカ,主要な法令（分野別）,労働,基本,労働法典（1992年007号）,Code du travail,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=31629,,国際機関,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -2222,7 +2221,7 @@ E02478,S02273,コンゴ共和国,中部アフリカ,国際・超国家の資料,
 E02495,S02274,コンゴ共和国,中部アフリカ,判例を調べる,,,OHADA関係の判例検索,Jurisprudence OHADA,https://www.ohada.com/documentation/jurisprudence.html?langue=fr,司法仲裁共同裁判所と加盟国裁判所の裁判例。OHADA.comによる収録。,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02512,S02275,コンゴ共和国,中部アフリカ,英語で読む,,,OHADA統一法の英訳,OHADA Uniform Acts,https://www.ohada.com/textes-ohada/actes-uniformes.html?langue=en,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02530,S02276,コンゴ共和国,中部アフリカ,主要な法令（分野別）,知的財産,基本,改正バンギ協定（アフリカ知的財産機関）,Accord de Bangui (OAPI),https://www.wipo.int/wipolex/fr/legislation/details/20275,加盟国に共通する知的財産法。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02752,S02489,コンゴ共和国,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02752,S02489,コンゴ共和国,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements-directives/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02758,S02490,コンゴ共和国,中部アフリカ,主要な法令（分野別）,競争,規則,競争に関する共同体の規則（CEMAC）,CEMAC: Concurrence,https://cemac.int/concurrence/,共同体のページ。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02792,S02521,コンゴ共和国,中部アフリカ,英語で読む,,,WIPO Lex コンゴ共和国,WIPO Lex: Member Profile,https://www.wipo.int/wipolex/en/members/profile/CG,知的財産を中心とした法令集。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02793,S02522,コンゴ共和国,中部アフリカ,主要な法令（分野別）,外国人法,基本,国籍法典（1961年35号）,Code de la nationalité congolaise,https://www.refworld.org/legal/legislation/natlegbod/1962/19977,,国際機関,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -2230,14 +2229,14 @@ E02794,S02523,コンゴ共和国,中部アフリカ,主要な法令（分野別�
 E02795,S02524,コンゴ共和国,中部アフリカ,主要な法令（分野別）,消費者,基本,消費者保護法（2024年36号）が載る官報,Loi n° 36-2024 portant protection du consommateur,https://sgg.cg/JO/2024/congo-jo-2024-51.pdf,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02796,S02525,コンゴ民主共和国,中部アフリカ,法令を調べる,,,Leganet 民法分野の法令一覧,LEGANET - Droit civil,https://mail.leganet.cd/Legislation/Tables/droit_civil.htm,弁護士らによる収録。,非公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
 E02797,S02526,コンゴ民主共和国,中部アフリカ,法令を調べる,,,コンゴ民主共和国の法（分野別の法令集）,Droit de la République démocratique du Congo,https://droitcongolais.info/9.-economie.html,経済法のページ。分野番号で整理する。,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02798,S02527,コンゴ民主共和国,中部アフリカ,立法資料と官報,,,官報（Leganetの収録）,Journal officiel de la RDC,http://www.leganet.cd/JO.htm,,非公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
+E02798,S02527,コンゴ民主共和国,中部アフリカ,立法資料と官報,,,官報（Leganetの収録）,Journal officiel de la RDC,https://www.leganet.be/JO.htm,,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02799,S02528,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,憲法,基本,憲法（2006年、大統領府）,Constitution de la IIIe République,https://presidence.cd/uploads/files/Constitution%20de%20la%203me%20Republique.%2018%20Fev%202006.pdf,2011年の改正にも注意。,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02800,S02529,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,民法・家族・相続,基本,家族法典（1987年）,Code de la famille,http://www.leganet.cd/Legislation/Code%20de%20la%20famille/Table.htm,,非公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
+E02800,S02529,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,民法・家族・相続,基本,家族法典（1987年）,Code de la famille,https://www.leganet.be/Legislation/Code%20de%20la%20famille/Table.htm,,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02801,S02530,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,民法・家族・相続,基本,家族法典の改正（2016年008号）,Loi n° 16/008 du 15 juillet 2016,https://www.leganet.cd/Legislation/Code%20de%20la%20famille/Loi.15.07.2016.html,,非公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
 E02802,S02531,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,刑法,基本,刑法典（1940年）,Décret du 30 janvier 1940 portant Code pénal,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=69343,,国際機関,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
 E02803,S02532,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,裁判所・法曹,関連,司法機関の法令,Autorités judiciaires,https://droitcongolais.info/1d----subdiv.-rs-15-a-18--autorites-judiciaires--.html,,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02804,S02533,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,裁判所・法曹,関連,憲法裁判所に関する組織法（2013年026号）,Loi organique n° 13/026,https://leganet.cd/Legislation/Droit%20Judiciaire/LO.13.026.15.10.2013.CC.htm,,非公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
-E02805,S02534,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,民事訴訟,関連,破毀院の手続に関する組織法（2013年010号）,Loi organique n° 13/010,http://leganet.cd/Legislation/Droit%20Judiciaire/LO.13.010.19.02.2013.htm,,非公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
+E02805,S02534,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,民事訴訟,関連,破毀院の手続に関する組織法（2013年010号）,Loi organique n° 13/010,https://www.leganet.be/Legislation/Droit%20Judiciaire/LO.13.010.19.02.2013.htm,,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02806,S02535,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,競争,関連,価格の自由と競争に関する法律（2018年）,Loi du 9 juillet 2018: libre concurrence,http://www.droitcongolais.info/files/915.07.18-Loi-du-9-juillet-2018_Libre-concurrence.pdf,,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02807,S02536,コンゴ民主共和国,中部アフリカ,主要な法令（分野別）,個人データ,関連,デジタル法典（2023年、個人データを含む）,Code du numérique,https://droitcongolais.info/files/971.03.23-Ordonnance-loi-du-12-mars-2023_Code-du-numerique.pdf,,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02808,S02537,コンゴ民主共和国,中部アフリカ,判例を調べる,,,国務院 命令集の公表の知らせ,Les Recueils des Ordonnances du Conseil d'État,https://conseildetat.cd/news/26,,公式,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -2290,7 +2289,7 @@ E02480,S02273,赤道ギニア,中部アフリカ,国際・超国家の資料,,,�
 E02497,S02274,赤道ギニア,中部アフリカ,判例を調べる,,,OHADA関係の判例検索,Jurisprudence OHADA,https://www.ohada.com/documentation/jurisprudence.html?langue=fr,司法仲裁共同裁判所と加盟国裁判所の裁判例。OHADA.comによる収録。,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02514,S02275,赤道ギニア,中部アフリカ,英語で読む,,,OHADA統一法の英訳,OHADA Uniform Acts,https://www.ohada.com/textes-ohada/actes-uniformes.html?langue=en,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02531,S02276,赤道ギニア,中部アフリカ,主要な法令（分野別）,知的財産,基本,改正バンギ協定（アフリカ知的財産機関）,Accord de Bangui (OAPI),https://www.wipo.int/wipolex/fr/legislation/details/20275,加盟国に共通する知的財産法。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02753,S02489,赤道ギニア,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02753,S02489,赤道ギニア,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements-directives/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02759,S02490,赤道ギニア,中部アフリカ,主要な法令（分野別）,競争,規則,競争に関する共同体の規則（CEMAC）,CEMAC: Concurrence,https://cemac.int/concurrence/,共同体のページ。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02841,S02570,赤道ギニア,中部アフリカ,英語で読む,,,WIPO Lex 赤道ギニア,WIPO Lex: Member Profile,https://www.wipo.int/wipolex/en/members/profile/GQ,知的財産を中心とした法令集。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02842,S02571,赤道ギニア,中部アフリカ,主要な法令（分野別）,民法・家族・相続,基本,民法典（1889年のスペイン民法典）,"Civil Code (approved by Royal Decree of July 24, 1889)",https://www.wipo.int/wipolex/en/legislation/details/10798,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -2313,7 +2312,7 @@ E02481,S02273,チャド,中部アフリカ,国際・超国家の資料,,,アフ�
 E02498,S02274,チャド,中部アフリカ,判例を調べる,,,OHADA関係の判例検索,Jurisprudence OHADA,https://www.ohada.com/documentation/jurisprudence.html?langue=fr,司法仲裁共同裁判所と加盟国裁判所の裁判例。OHADA.comによる収録。,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02515,S02275,チャド,中部アフリカ,英語で読む,,,OHADA統一法の英訳,OHADA Uniform Acts,https://www.ohada.com/textes-ohada/actes-uniformes.html?langue=en,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02532,S02276,チャド,中部アフリカ,主要な法令（分野別）,知的財産,基本,改正バンギ協定（アフリカ知的財産機関）,Accord de Bangui (OAPI),https://www.wipo.int/wipolex/fr/legislation/details/20275,加盟国に共通する知的財産法。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02754,S02489,チャド,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02754,S02489,チャド,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements-directives/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02760,S02490,チャド,中部アフリカ,主要な法令（分野別）,競争,規則,競争に関する共同体の規則（CEMAC）,CEMAC: Concurrence,https://cemac.int/concurrence/,共同体のページ。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02853,S02581,チャド,中部アフリカ,英語で読む,,,WIPO Lex チャド,WIPO Lex: Member Profile,https://www.wipo.int/wipolex/en/members/profile/TD,知的財産を中心とした法令集。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02854,S02582,チャド,中部アフリカ,主要な法令（分野別）,外国人法,基本,国籍法典（1962年命令33号）,Ordonnance 33/PG.-INT.: Code de la nationalité tchadienne,https://www.refworld.org/legal/legislation/natlegbod/1962/en/58867,,国際機関,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -2334,7 +2333,7 @@ E02482,S02273,中央アフリカ,中部アフリカ,国際・超国家の資料,
 E02499,S02274,中央アフリカ,中部アフリカ,判例を調べる,,,OHADA関係の判例検索,Jurisprudence OHADA,https://www.ohada.com/documentation/jurisprudence.html?langue=fr,司法仲裁共同裁判所と加盟国裁判所の裁判例。OHADA.comによる収録。,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02516,S02275,中央アフリカ,中部アフリカ,英語で読む,,,OHADA統一法の英訳,OHADA Uniform Acts,https://www.ohada.com/textes-ohada/actes-uniformes.html?langue=en,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02533,S02276,中央アフリカ,中部アフリカ,主要な法令（分野別）,知的財産,基本,改正バンギ協定（アフリカ知的財産機関）,Accord de Bangui (OAPI),https://www.wipo.int/wipolex/fr/legislation/details/20275,加盟国に共通する知的財産法。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02755,S02489,中央アフリカ,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02755,S02489,中央アフリカ,中部アフリカ,国際・超国家の資料,,,中部アフリカ経済通貨共同体 規則・指令,CEMAC: Règlements et Directives,https://cemac.int/reglements-directives/,,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02761,S02490,中央アフリカ,中部アフリカ,主要な法令（分野別）,競争,規則,競争に関する共同体の規則（CEMAC）,CEMAC: Concurrence,https://cemac.int/concurrence/,共同体のページ。,国際機関,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02863,S02591,中央アフリカ,中部アフリカ,英語で読む,,,WIPO Lex 中央アフリカ,WIPO Lex: Member Profile,https://www.wipo.int/wipolex/en/members/profile/CF,知的財産を中心とした法令集。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02864,S02592,中央アフリカ,中部アフリカ,主要な法令（分野別）,外国人法,基本,国籍法典（1961年）,Code de la nationalité centrafricaine,https://www.refworld.org/legal/legislation/natlegbod/1961/18853,,国際機関,無料,フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -2398,7 +2397,7 @@ E02921,S02648,エリトリア,東アフリカ,英語で読む,,,WIPO Lex エリ�
 E02922,S02649,エリトリア,東アフリカ,参考資料（法令ではないもの）,,,エリトリア法の調べ方（米国議会図書館）,How to Do Eritrean Legal Research,https://maint.loc.gov/law/help/legal-research-guide/eritrea.php,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02923,S02650,エリトリア,東アフリカ,主要な法令（分野別）,民法・家族・相続,基本,民法典（2015年、PDF）,Civil Code of the State of Eritrea 2015,https://faolex.fao.org/docs/pdf/eri211041.pdf,,国際機関,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02924,S02651,ケニア,東アフリカ,法令を調べる,,,Kenya Law（法令・判例・官報の総合サイト）,Kenya Law,https://new.kenyalaw.org/,国の法律報告評議会が運営。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02925,S02652,ケニア,東アフリカ,法令を調べる,,,ケニア法令集,Laws of Kenya,https://new.kenyalaw.org/legislation/?page=1,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
+E02925,S02652,ケニア,東アフリカ,法令を調べる,,,ケニア法令集,Laws of Kenya,https://kenyalaw.org/legislation/?page=1,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02926,S02653,ケニア,東アフリカ,立法資料と官報,,,官報,Kenya Gazettes,https://new.kenyalaw.org/gazettes/,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02927,S02654,ケニア,東アフリカ,立法資料と官報,,,国民議会 法案の追跡表,Bill Tracker,https://www.parliament.go.ke/the-national-assembly/house-business/bill-tracker,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02928,S02655,ケニア,東アフリカ,立法資料と官報,,,国民議会 法案,Bills,https://www.parliament.go.ke/the-national-assembly/house-business/bills,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -2465,8 +2464,8 @@ E02979,S02705,ジブチ,東アフリカ,裁判所と司法機関,,,司法省,Min
 E02980,S02706,ジブチ,東アフリカ,主要な法令（分野別）,民事訴訟,基本,民事訴訟に関する規定の改正（2020年88号）,Loi n° 88/AN/20/8ème L,https://www.journalofficiel.dj/texte-juridique/loi-n88-an-20-8eme-l-portant-modification-de-certaines-dispositions-de-la-legislation-en-matiere-de-procedure-civile/,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02981,S02707,ジブチ,東アフリカ,主要な法令（分野別）,知的財産,基本,工業所有権保護法（2009年）,Law No. 50/AN/09/6th L on the Protection of Industrial Property,https://www.wipo.int/wipolex/en/legislation/details/6124,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02982,S02708,セーシェル,東アフリカ,立法資料と官報,,,官報,Official Gazette of Seychelles,https://www.gazette.sc/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02983,S02709,セーシェル,東アフリカ,法令を調べる,,,国民議会 法令,Legislation,https://www.nationalassembly.sc/legislation?type=All&search=&page=2,一覧の途中のページ。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E02984,S02710,セーシェル,東アフリカ,立法資料と官報,,,国民議会 法案,Bills,https://www.nationalassembly.sc/bills,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E02983,S02709,セーシェル,東アフリカ,法令を調べる,,,国民議会 法令,Legislation,https://www.nationalassembly.sc/legislation?type=All&search=&page=2,一覧の途中のページ。,公式,無料,英語,要手動確認,2026-12-25,2026-12-25,2026-12-25
+E02984,S02710,セーシェル,東アフリカ,立法資料と官報,,,国民議会 法案,Bills,https://www.nationalassembly.sc/bills,,公式,無料,英語,要手動確認,2026-12-25,2026-12-25,2026-12-25
 E02985,S02711,セーシェル,東アフリカ,法令を調べる,,,司法府 セーシェルの法,Seychelles Law,https://www.judiciary.sc/seychelles-law/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E02986,S02712,セーシェル,東アフリカ,主要な法令（分野別）,憲法,基本,憲法（旧SeyLII）,Constitution of the Republic of Seychelles,https://old.seylii.org/sc/legislation/consolidated-act/42,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E02987,S02713,セーシェル,東アフリカ,主要な法令（分野別）,民法・家族・相続,基本,民法典（2021年）,"Civil Code of Seychelles Act, 2021",https://old.seylii.org/sc/legislation/act/2021/act-1-2021,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
@@ -2494,7 +2493,6 @@ E03007,S02732,ソマリア,東アフリカ,主要な法令（分野別）,個人
 E03008,S02733,ソマリア,東アフリカ,英語で読む,,,WIPO Lex ソマリア,WIPO Lex: Member Profile,https://www.wipo.int/wipolex/en/members/profile/SO,知的財産を中心とした法令集。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03009,S02734,ソマリア,東アフリカ,主要な法令（分野別）,労働,基本,労働法典（1972年65号）,Law No. 65 to promulgate the Labour Code,https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=16530,,国際機関,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E03010,S02735,ソマリア,東アフリカ,主要な法令（分野別）,外国人法,基本,市民権法（1962年28号）,Law No. 28: Somali Citizenship,https://www.refworld.org/legal/legislation/natlegbod/1963/123382,,国際機関,無料,英語,題名照合済み,2026-12-25,,2026-12-25
-E03011,S02736,ソマリア,東アフリカ,主要な法令（分野別）,商法・会社,規則,会社法規則（政府の事業登録サイト）,Company Law Regulations,https://ebusiness.gov.so/resources/company-law-regulations-english,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03012,S02737,ソマリア,東アフリカ,参考資料（法令ではないもの）,,,1963年までの改正を含む旧憲法,The Constitution of the Somali Republic,https://www.wipo.int/wipolex/en/legislation/details/14105,歴史資料。,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03013,S02738,ソマリア,東アフリカ,主要な法令（分野別）,商法・会社,基本,会社法（商工省、改訂英訳）,Company Law (Revised English Translation),https://moci.gov.so/wp-content/uploads/2026/05/Company-Law-Revised-English-Translation-.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03014,S02739,ソマリア,東アフリカ,主要な法令（分野別）,個人データ,基本,データ保護法（2023年、UNHCR）,Data Protection Act 2023,https://www.refworld.org/legal/legislation/natlegbod/2023/en/150458,,国際機関,無料,英語,題名照合済み,2026-12-25,,2026-12-25
@@ -2527,7 +2525,7 @@ E03040,S02765,ザンジバル,東アフリカ,法令を調べる,,,代議院 201
 E03041,S02766,ザンジバル,東アフリカ,立法資料と官報,,,官報（ZanzibarLII）,Zanzibar Gazettes,https://zanzibarlii.org/gazettes/,,非公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
 E03042,S02767,ザンジバル,東アフリカ,主要な法令（分野別）,憲法,基本,1984年ザンジバル憲法,Zanzibar Constitution 1984,https://www.ikuluzanzibar.go.tz/uploads/Zanzibar-Constitution-1984.pdf,2006年改訂版。その後の改正は反映していないので注意。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03043,S02768,ザンジバル,東アフリカ,主要な法令（分野別）,商法・会社,関連,企業・財産登録庁の関係法令,BPRA Acts,https://www.bpra.go.tz/bpra-acts/,会社法など。,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
-E03044,S02769,ザンジバル,東アフリカ,主要な法令（分野別）,刑法,基本,刑法（2018年6号）,"The Penal Act, No. 6",https://zanzibarassembly.go.tz/document/the-penal-act-no-6/,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
+E03044,S02769,ザンジバル,東アフリカ,主要な法令（分野別）,刑法,基本,刑法（2018年6号）,"The Penal Act, No. 6",https://zanzibarassembly.go.tz/document/the-penal-act-no-6/,,公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
 E03045,S02770,ザンジバル,東アフリカ,主要な法令（分野別）,労働,基本,雇用法（2005年11号）,Employment Act (No. 11 of 2005),https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=82420,,国際機関,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E03046,S02771,ザンジバル,東アフリカ,判例を調べる,,,ZanzibarLII 高等裁判所,High Courts,https://zanzibarlii.org/en/judgments/court-class/high-courts/,,非公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
 E03047,S02772,ザンジバル,東アフリカ,判例を調べる,,,ZanzibarLII 判例,Judgments,https://zanzibarlii.org/en/judgments/,,非公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
@@ -2536,7 +2534,7 @@ E03049,S02774,ザンジバル,東アフリカ,立法資料と官報,,,代議院�
 E03050,S02775,ザンジバル,東アフリカ,主要な法令（分野別）,商法・会社,基本,会社法（2013年15号、本文）,"Companies Act, No. 15 of 2013",https://www.bpra.go.tz/wp-content/uploads/2025/02/Companies_Act-_No.15_of_2013.pdf,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E03051,S02776,ザンジバル,東アフリカ,統計と制度の概説,,,司法府 利用者満足度調査の報告（2025年）,"Court Users Satisfaction Survey, Zanzibar",https://www.judiciaryzanzibar.go.tz/uploads/publications/68e0cdb0a05de_CUSS__ZANZIBAR_FINALREPORT_17.04.2025_CLEANFORMATTED.pdf,事件数の統計ではない。,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E03052,S02777,ザンジバル,東アフリカ,法令を調べる,,,代議院 文書庫,Document Library,https://zanzibarassembly.go.tz/document-library/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03053,S02778,ブルンジ,東アフリカ,法令を調べる,,,ブルンジの法典と法律（アントワープ大学）,Codes et lois du Burundi,https://www.uantwerpen.be/en/projects/centre-des-grands-lacs-afrique/droit-pouvoir-paix-burundi/codes-et-lois-du-bur/,,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03053,S02778,ブルンジ,東アフリカ,法令を調べる,,,ブルンジの法典と法律（アントワープ大学）,Codes et lois du Burundi,https://www.uantwerpen.be/en/projects/centre-des-grands-lacs-afrique/documents-et-donn-es/sources-additionelles/codes-et-lois-du-bur/,,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03054,S02779,ブルンジ,東アフリカ,法令を調べる,,,国民議会 公布された法律（2020年）,Lois promulguées en 2020,https://assemblee.bi/?page_id=19813,,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03055,S02780,ブルンジ,東アフリカ,立法資料と官報,,,官報 2018年5号,"Bulletin officiel du Burundi, n° 5/2018",https://amategeko.gov.bi/wp-content/uploads/2019/11/BOB_No5-2018.pdf,収録例の一つ。,公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03056,S02781,ブルンジ,東アフリカ,主要な法令（分野別）,憲法,基本,憲法（2018年、ペルピニャン大学の収録）,Constitution de 2018,https://mjp.univ-perp.fr/constit/bi2018.htm,,非公式,無料,フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -2772,7 +2770,7 @@ E03283,S02997,ボツワナ,南部アフリカ,主要な法令（分野別）,商
 E06167,S05784,ボツワナ,南部アフリカ,主要な法令（分野別）,執行・倒産,基本,倒産法,Insolvency,https://elaws.gov.bw/principal-legislation/insolvency/,法務総裁府の法令サイト。全文を載せる。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03284,S02998,ボツワナ,南部アフリカ,主要な法令（分野別）,刑法,基本,刑法典（1964年、2005年改正まで）,"Penal Code, 1964",https://www.wipo.int/wipolex/en/legislation/details/10486,,国際機関,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06168,S05785,ボツワナ,南部アフリカ,主要な法令（分野別）,裁判所・法曹,基本,高等裁判所法,High Court,https://elaws.gov.bw/principal-legislation/high-court/,法務総裁府の法令サイト。全文を載せる。,公式,未確認,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E06169,S05786,ボツワナ,南部アフリカ,主要な法令（分野別）,労働,基本,雇用・労働関係法,Employment and Labour Relations,https://elaws.gov.bw/principal-legislation/employment/,法務総裁府の法令サイト。全文を載せる。,公式,未確認,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E06169,S05786,ボツワナ,南部アフリカ,主要な法令（分野別）,労働,基本,雇用・労働関係法,Employment and Labour Relations,https://elaws.gov.bw/principal-legislation/employment-and-labour-relations/,法務総裁府の法令サイト。全文を載せる。,公式,未確認,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06170,S05787,ボツワナ,南部アフリカ,主要な法令（分野別）,競争,基本,競争法,Competition,https://elaws.gov.bw/principal-legislation/competition/,法務総裁府の法令サイト。全文を載せる。,公式,未確認,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06171,S05788,ボツワナ,南部アフリカ,主要な法令（分野別）,個人データ,基本,データ保護法,Data Protection,https://elaws.gov.bw/principal-legislation/data-protection/,法務総裁府の法令サイト。全文を載せる。,公式,未確認,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03285,S02999,ボツワナ,南部アフリカ,判例を調べる,,,未登載の判例の案内（政府）,Botswana Unreported Cases,https://gov.bw/legal/botswana-unreported-cases-0,確認日にはサイトの証明書を確かめられず、開けなかった。,公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
@@ -2794,7 +2792,7 @@ E06179,S05796,ボツワナ,南部アフリカ,主要な法令（分野別）,知
 E06180,S05797,ボツワナ,南部アフリカ,主要な法令（分野別）,労働,関連,労働争議法,Trade Disputes,https://elaws.gov.bw/principal-legislation/trade-disputes/,法務総裁府の法令サイト。全文を載せる。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06181,S05798,ボツワナ,南部アフリカ,主要な法令（分野別）,民法・家族・相続,関連,婚姻訴訟法,Matrimonial Causes,https://elaws.gov.bw/principal-legislation/matrimonial-causes/,法務総裁府の法令サイト。全文を載せる。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06182,S05799,ボツワナ,南部アフリカ,主要な法令（分野別）,契約・債務,関連,為替手形法,Bills of Exchange,https://elaws.gov.bw/principal-legislation/bills-of-exchange/,法務総裁府の法令サイト。全文を載せる。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E06183,S05800,ボツワナ,南部アフリカ,主要な法令（分野別）,憲法,基本,憲法（法務総裁府）,Constitution of Botswana,https://elaws.gov.bw/principal-legislation/constitution/,法務総裁府の法令サイト。全文を載せる。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E06183,S05800,ボツワナ,南部アフリカ,主要な法令（分野別）,憲法,基本,憲法（法務総裁府）,Constitution of Botswana,https://elaws.gov.bw/constitution-of-botswana/constitution-of-botswana/,法務総裁府の法令サイト。全文を載せる。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03293,S03007,マラウイ,南部アフリカ,法令を調べる,,,MalawiLII（法令・判例・官報）,MalawiLII,https://malawilii.org/,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03294,S03008,マラウイ,南部アフリカ,法令を調べる,,,MalawiLII 法令集,Legislation,https://malawilii.org/legislation/?page=2,一覧の途中のページ。,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E03295,S03009,マラウイ,南部アフリカ,立法資料と官報,,,官報（MalawiLII）,Malawi Gazettes,https://malawilii.org/gazettes/,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
@@ -2844,7 +2842,7 @@ E00398,S00385,南アフリカ,南部アフリカ,立法資料と官報,,,議会 
 E00399,S00386,南アフリカ,南部アフリカ,立法資料と官報,,,政府印刷局（官報）,Government Printing Works,https://www.gpwonline.co.za/,確認時は表示が終わらず。,公式,無料,英語など12の公用語,要手動確認,2026-12-24,,2026-12-25
 E00400,S00387,南アフリカ,南部アフリカ,裁判所と司法機関,,,司法省,Department of Justice,https://www.justice.gov.za/,,公式,無料,英語など12の公用語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E03314,S03027,南アフリカ,南部アフリカ,主要な法令（分野別）,刑法,基本,刑法（性犯罪等）改正法（2007年）,Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007,https://www.gov.za/documents/criminal-law-sexual-offences-and-related-matters-amendment-act,刑法の基本は判例法による。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03315,S03028,南アフリカ,南部アフリカ,主要な法令（分野別）,刑法,基本,サイバー犯罪法（2020年）,Cybercrimes Act 19 of 2020,https://www.gov.za/documents/cybercrimes-act-19-2020-1-jun-2021-0000,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03315,S03028,南アフリカ,南部アフリカ,主要な法令（分野別）,刑法,基本,サイバー犯罪法（2020年）,Cybercrimes Act 19 of 2020,https://www.gov.za/documents/acts/cybercrimes-act-19-2020-english-afrikaans-01-jun-2021,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03316,S03029,南アフリカ,南部アフリカ,主要な法令（分野別）,刑法,関連,腐敗行為防止・対処法（2004年）,Prevention and Combating of Corrupt Activities Act 12 of 2004,https://www.gov.za/documents/prevention-and-combating-corrupt-activities-act-0,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03317,S03030,南アフリカ,南部アフリカ,主要な法令（分野別）,契約・債務,関連,全国信用法（2005年）,National Credit Act 34 of 2005,https://www.gov.za/documents/national-credit-act,契約法の基本は判例法による。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03318,S03031,南アフリカ,南部アフリカ,統計と制度の概説,,,司法年次報告（2020–21年）,Judiciary Annual Report 2020-21,https://www.judiciary.org.za/images/news/2021/Judiciary_Annual_Report_2020-21.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -2877,9 +2875,9 @@ E06627,S06243,南アフリカ,南部アフリカ,裁判所と司法機関,,,選�
 E06628,S06244,南アフリカ,南部アフリカ,裁判所と司法機関,,,会社・知的財産委員会,Companies and Intellectual Property Commission,https://www.cipc.co.za/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06629,S06245,南アフリカ,南部アフリカ,裁判所と司法機関,,,法改正委員会,South African Law Reform Commission,https://www.justice.gov.za/salrc/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06630,S06246,南アフリカ,南部アフリカ,裁判所と司法機関,,,法律扶助機関,Legal Aid South Africa,https://legal-aid.co.za/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E06631,S06247,南アフリカ,南部アフリカ,主要な法令（分野別）,民法・家族・相続,関連,シビル・ユニオン法（2006年）,Civil Union Act 17 of 2006,https://www.gov.za/documents/civil-union-act,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E06631,S06247,南アフリカ,南部アフリカ,主要な法令（分野別）,民法・家族・相続,関連,シビル・ユニオン法（2006年）,Civil Union Act 17 of 2006,https://www.gov.za/documents/acts/civil-union-act-17-2006-17-nov-2006,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06632,S06248,南アフリカ,南部アフリカ,主要な法令（分野別）,刑事訴訟,関連,少年司法法（2008年）,Child Justice Act 75 of 2008,https://www.gov.za/documents/child-justice-act,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E06633,S06249,南アフリカ,南部アフリカ,主要な法令（分野別）,国際私法,関連,国際仲裁法（2017年）,International Arbitration Act 15 of 2017,https://www.gov.za/documents/international-arbitration-act-15-2017-20-dec-2017-0000,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E06633,S06249,南アフリカ,南部アフリカ,主要な法令（分野別）,国際私法,関連,国際仲裁法（2017年）,International Arbitration Act 15 of 2017,https://www.gov.za/documents/acts/international-arbitration-act-15-2017-english-afrikaans-20-dec-2017,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03320,S03033,モザンビーク,南部アフリカ,法令を調べる,,,最高裁判所 法令,Legislação,https://www.ts.gov.mz/legislacao/,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03321,S03034,モザンビーク,南部アフリカ,立法資料と官報,,,国立印刷局 官報の目録,Boletim da República,https://inm.gov.mz/pt-br/bulletin?page=797,一覧の途中のページ。,公式,未確認,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
 E03322,S03035,モザンビーク,南部アフリカ,立法資料と官報,,,共和国議会,Assembleia da República,https://www.parlamento.mz/,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -2889,7 +2887,7 @@ E03325,S03038,モザンビーク,南部アフリカ,主要な法令（分野別�
 E03326,S03039,モザンビーク,南部アフリカ,主要な法令（分野別）,刑事訴訟,基本,刑法典・刑事訴訟法典の改正（2020年17号・18号）,Lei n.º 17/2020 e Lei n.º 18/2020,https://ts.gov.mz/wp-content/uploads/2023/09/Lei_17_2020__Lei_18__2020___Alteram_artigos_do_Codigo_Penal_e_Codigo_de_Processo_Penal___BR_246_I_2.o_SUPLEMENTO_SERIE_2020.pdf,最高裁判所の掲載。,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03327,S03040,モザンビーク,南部アフリカ,主要な法令（分野別）,労働,基本,労働法（2023年13号）,Lei do Trabalho (Lei n.º 13/2023),https://ts.gov.mz/wp-content/uploads/2024/05/Lei-No-13-2023-de-25-de-Agosto-NOVA-LEI-DO-TRABALHO-BR_165_I_SEI_RIE_2Ao__230831_091658.pdf,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03328,S03041,モザンビーク,南部アフリカ,主要な法令（分野別）,消費者,基本,消費者保護法（2009年22号）,Lei n.º 22/2009 de 28 de Setembro,https://faolex.fao.org/docs/pdf/moz208736.pdf,,国際機関,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
-E03329,S03042,モザンビーク,南部アフリカ,主要な法令（分野別）,競争,参考,競争規制庁 法令集,Pacote Legislativo,https://www.arc.gov.mz/pacote-legislativo/,,公式,無料,ポルトガル語,題名照合済み,2026-12-25,,2026-12-25
+E03329,S03042,モザンビーク,南部アフリカ,主要な法令（分野別）,競争,参考,競争規制庁 法令集,Pacote Legislativo,https://www.arc.gov.mz/legislacao,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03330,S03043,モザンビーク,南部アフリカ,判例を調べる,,,最高裁判所 判例サイト MozJuris,Jurisprudência de Moçambique,https://mozjuris.ts.gov.mz/,自動の閲覧を受け付けない。,公式,無料,ポルトガル語,要手動確認,2026-12-25,,2026-12-25
 E03331,S03044,モザンビーク,南部アフリカ,判例を調べる,,,最高裁判所 判決,Acórdãos do Tribunal Supremo,https://www.ts.gov.mz/acordaos-do-tribunal-supremo/,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03332,S03045,モザンビーク,南部アフリカ,判例を調べる,,,憲法評議会 判決の例（2015年3号）,Acórdão n.º 3/CC/2015,https://cconstitucional.org.mz/wp-content/uploads/2025/07/Acordao-3-CC-2015.pdf,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3022,8 +3020,8 @@ E03392,S03105,アイスランド,北・西ヨーロッパ,主要な法令（分�
 E03393,S03106,アイスランド,北・西ヨーロッパ,主要な法令（分野別）,知的財産,基本,特許法,Lög um einkaleyfi,https://www.althingi.is/lagas/158a/1991017.html,,公式,無料,アイスランド語,題名照合済み,2026-12-25,,2026-12-25
 E03394,S03107,アイスランド,北・西ヨーロッパ,主要な法令（分野別）,知的財産,基本,商標法,Lög um vörumerki,https://www.althingi.is/lagas/158a/1997045.html,,公式,無料,アイスランド語,題名照合済み,2026-12-25,,2026-12-25
 E03395,S03108,アイスランド,北・西ヨーロッパ,主要な法令（分野別）,外国人法,基本,外国人法,Lög um útlendinga,https://www.althingi.is/lagas/158a/2016080.html,,公式,無料,アイスランド語,題名照合済み,2026-12-25,,2026-12-25
-E03396,S03109,アイスランド,北・西ヨーロッパ,判例を調べる,,,最高裁判所,Hæstiréttur Íslands,https://www.haestirettur.is/,政府の共通サイト island.is へ転送され、自動閲覧ではエラーで開けず（2026-12-25）。,公式,無料,アイスランド語,要手動確認,2026-12-25,,2026-12-25
-E03397,S03110,アイスランド,北・西ヨーロッパ,判例を調べる,,,控訴裁判所,Landsréttur,https://www.landsrettur.is/,,公式,無料,アイスランド語,要手動確認,2026-12-25,,2026-12-25
+E03396,S03109,アイスランド,北・西ヨーロッパ,判例を調べる,,,最高裁判所,Hæstiréttur Íslands,https://island.is/s/haestirettur,政府の共通サイト island.is へ転送され、自動閲覧ではエラーで開けず（2026-12-25）。,公式,無料,アイスランド語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03397,S03110,アイスランド,北・西ヨーロッパ,判例を調べる,,,控訴裁判所,Landsréttur,https://island.is/s/landsrettur,,公式,無料,アイスランド語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03398,S03111,アイスランド,北・西ヨーロッパ,立法資料と官報,,,官報,Stjórnartíðindi,https://www.stjornartidindi.is/,自動の閲覧ではエラーになり、開いた確認はできていない。,公式,無料,アイスランド語,要手動確認,2026-12-25,,2026-12-25
 E03399,S03112,アイスランド,北・西ヨーロッパ,英語で読む,,,英訳法令,Legislation – Government of Iceland,https://www.government.is/publications/legislation/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03400,S03113,アイルランド,北・西ヨーロッパ,法令を調べる,,,法令集（制定時の条文）,electronic Irish Statute Book (eISB),https://www.irishstatutebook.ie/,法務総裁府が運営。,公式,無料,英語、アイルランド語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3280,25 +3278,24 @@ E03484,S03186,北アイルランド,北・西ヨーロッパ,主要な法令（�
 E03512,S03214,北アイルランド,北・西ヨーロッパ,統計と制度の概説,,,裁判所・審判所局の統計,NI Courts and Tribunals Service statistics,https://www.justice-ni.gov.uk/topics/ni-courts-and-tribunals-service-statistics,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03513,S03215,北アイルランド,北・西ヨーロッパ,統計と制度の概説,,,司法統計（2025年）,Judicial Statistics 2025,https://www.gov.uk/government/statistics/judicial-statistics-2025,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03514,S03216,北アイルランド,北・西ヨーロッパ,立法資料と官報,,,北アイルランドの規則,Northern Ireland Statutory Rules,https://www.legislation.gov.uk/nisr,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03515,S03217,エストニア,北・西ヨーロッパ,主要な法令（分野別）,憲法,基本,憲法（英訳）,Constitution of the Republic of Estonia,https://www.riigiteataja.ee/en/eli/523042025002/consolide,1992年。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03516,S03218,エストニア,北・西ヨーロッパ,主要な法令（分野別）,民法・家族・相続,基本,民法総則法（英訳）,General Part of the Civil Code Act,https://www.riigiteataja.ee/en/eli/518122023003/consolide,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03517,S03219,エストニア,北・西ヨーロッパ,主要な法令（分野別）,民法・家族・相続,基本,家族法（英訳）,Family Law Act,https://www.riigiteataja.ee/en/eli/507022018005/consolide,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03518,S03220,エストニア,北・西ヨーロッパ,主要な法令（分野別）,契約・債務,基本,債務法（英訳）,Law of Obligations Act,https://www.riigiteataja.ee/en/eli/527122023005/consolide,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03515,S03217,エストニア,北・西ヨーロッパ,主要な法令（分野別）,憲法,基本,憲法（英訳）,Constitution of the Republic of Estonia,https://www.riigiteataja.ee/en/akt/523042025002,1992年。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03516,S03218,エストニア,北・西ヨーロッパ,主要な法令（分野別）,民法・家族・相続,基本,民法総則法（英訳）,General Part of the Civil Code Act,https://www.riigiteataja.ee/en/akt/518122023003,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03517,S03219,エストニア,北・西ヨーロッパ,主要な法令（分野別）,民法・家族・相続,基本,家族法（英訳）,Family Law Act,https://www.riigiteataja.ee/en/akt/507022018005,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03518,S03220,エストニア,北・西ヨーロッパ,主要な法令（分野別）,契約・債務,基本,債務法（英訳）,Law of Obligations Act,https://www.riigiteataja.ee/en/akt/527122023005,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03519,S03221,エストニア,北・西ヨーロッパ,主要な法令（分野別）,商法・会社,基本,商法典（英訳）,Commercial Code,https://www.riigiteataja.ee/en/akt/511012021004,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03520,S03222,エストニア,北・西ヨーロッパ,主要な法令（分野別）,民事訴訟,基本,民事訴訟法典（英訳）,Code of Civil Procedure,https://www.riigiteataja.ee/en/eli/522022023001/consolide,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03520,S03222,エストニア,北・西ヨーロッパ,主要な法令（分野別）,民事訴訟,基本,民事訴訟法典（英訳）,Code of Civil Procedure,https://www.riigiteataja.ee/en/akt/522022023001,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03521,S03223,エストニア,北・西ヨーロッパ,主要な法令（分野別）,執行・倒産,基本,破産法（英訳）,Bankruptcy Act,https://www.riigiteataja.ee/en/akt/501122025004,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03522,S03224,エストニア,北・西ヨーロッパ,主要な法令（分野別）,国際私法,基本,国際私法（英訳）,Private International Law Act,https://www.riigiteataja.ee/en/eli/514032016002/consolide,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03523,S03225,エストニア,北・西ヨーロッパ,主要な法令（分野別）,刑法,基本,刑法典（英訳）,Penal Code,https://www.riigiteataja.ee/en/eli/530092022005/consolide,2002年の刑法改革による法典。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03522,S03224,エストニア,北・西ヨーロッパ,主要な法令（分野別）,国際私法,基本,国際私法（英訳）,Private International Law Act,https://www.riigiteataja.ee/en/akt/514032016002,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03523,S03225,エストニア,北・西ヨーロッパ,主要な法令（分野別）,刑法,基本,刑法典（英訳）,Penal Code,https://www.riigiteataja.ee/en/akt/530092022005,2002年の刑法改革による法典。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03524,S03226,エストニア,北・西ヨーロッパ,主要な法令（分野別）,個人データ,基本,個人データ保護法（英訳）,Personal Data Protection Act,https://www.riigiteataja.ee/en/akt/519032026002,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03525,S03227,エストニア,北・西ヨーロッパ,主要な法令（分野別）,知的財産,基本,著作権法（英訳）,Copyright Act,https://riigiteataja.ee/en/eli/ee/504032021006/consolide/current,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03525,S03227,エストニア,北・西ヨーロッパ,主要な法令（分野別）,知的財産,基本,著作権法（英訳）,Copyright Act,https://www.riigiteataja.ee/en/akt/504032021006?leiaKehtiv,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03526,S03228,エストニア,北・西ヨーロッパ,主要な法令（分野別）,外国人法,基本,外国人法（英訳）,Aliens Act,https://riigiteataja.ee/en/eli/508092023001/consolide,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03527,S03229,エストニア,北・西ヨーロッパ,法令を調べる,,,官報法（英訳）,Riigi Teataja Act,https://www.riigiteataja.ee/en/eli/502012019004/consolide,官報と法令公開のしくみを定める。表示にJavaScriptが要り、自動閲覧では中身を確認できず（2026-12-25）。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03527,S03229,エストニア,北・西ヨーロッパ,法令を調べる,,,官報法（英訳）,Riigi Teataja Act,https://www.riigiteataja.ee/en/akt/502012019004,官報と法令公開のしくみを定める。表示にJavaScriptが要り、自動閲覧では中身を確認できず（2026-12-25）。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03528,S03230,エストニア,北・西ヨーロッパ,判例を調べる,,,最高裁判所の判決（英語）,Judgments of the Supreme Court,https://www.riigikohus.ee/en/judgments,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03529,S03231,エストニア,北・西ヨーロッパ,判例を調べる,,,憲法審査の判決（英訳）,Constitutional judgments,https://www.riigikohus.ee/en/judgements/constitutional-judgments,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03530,S03232,エストニア,北・西ヨーロッパ,判例を調べる,,,裁判例の分類検索,Kohtulahendite liigitus,https://www.riigiteataja.ee/et/kohtulahendite_liigitus?asc=true&jaotus=juur.206106665.206110197.357278194.206110218.206110219&jaotusedVaikimisiAvatud=&kokkuvotted=false&sort=Menetlus.MenetluseNR,官報サイトの中にある。項目別に裁判例をたどれる。,公式,無料,エストニア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03531,S03233,エストニア,北・西ヨーロッパ,立法資料と官報,,,国会の法案,Eelnõud,https://www.riigikogu.ee/tegevus/eelnoud/,,公式,無料,エストニア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03532,S03234,エストニア,北・西ヨーロッパ,統計と制度の概説,,,最高裁判所 年報（2024年の事件の概観、英語）,Review of Supreme Court matters in 2024,https://aastaraamat.riigikohus.ee/en/review-of-supreme-court-matters-in-2024/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03533,S03235,エストニア,北・西ヨーロッパ,裁判所と司法機関,,,裁判所（英語）,Estonian Courts,https://www.kohus.ee/en/node/4055,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03533,S03235,エストニア,北・西ヨーロッパ,裁判所と司法機関,,,裁判所（英語）,Estonian Courts,https://www.kohus.ee/en/estonian-courts/estonian-court-system,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03534,S03236,エストニア,北・西ヨーロッパ,主要な法令（分野別）,消費者,基本,消費者保護法,Consumer Protection Act,https://www.wipo.int/wipolex/en/legislation/details/16465,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03535,S03237,エストニア,北・西ヨーロッパ,主要な法令（分野別）,競争,基本,競争法,Competition Act,https://www.wipo.int/wipolex/en/legislation/details/16470,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03536,S03238,エストニア,北・西ヨーロッパ,主要な法令（分野別）,刑事訴訟,基本,刑事訴訟法典,Code of Criminal Procedure,https://www.wipo.int/wipolex/en/legislation/details/16682,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3381,15 +3378,15 @@ E03612,S03312,ジャージー,北・西ヨーロッパ,判例を調べる,,,未�
 E03613,S03313,ジャージー,北・西ヨーロッパ,立法資料と官報,,,議会 議案の検索,Propositions,https://statesassembly.gov.je/Pages/Propositions.aspx?SortBy=relevance&query=%22data+protection%22,検索結果の画面。検索語を変えて使う。,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E03614,S03314,ジャージー,北・西ヨーロッパ,法令を調べる,,,立法の形式と公布に関する法律（2021年）,Legislation (Jersey) Law 2021,https://admin.jerseylaw.je/laws/current/l_8_2021,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03615,S03315,ジャージー,北・西ヨーロッパ,参考資料（法令ではないもの）,,,ジャージー法の法源（論文）,The Sources of Jersey Law,https://www.jerseylaw.je/publications/jglr/Pages/JLR9710_the_sources_of_jersey_law.aspx,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03616,S03316,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,商法・会社,基本,会社法（1991年、2024年1月の統合版）,Companies (Jersey) Law 1991,https://www.jerseylaw.je/laws/current/Pages/L_30_1991_20240110.aspx,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03616,S03316,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,商法・会社,基本,会社法（1991年、2024年1月の統合版）,Companies (Jersey) Law 1991,https://www.jerseylaw.je/laws/current/l_30_1991_20240110,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03617,S03317,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,労働,基本,雇用法（2003年）,Employment (Jersey) Law 2003,https://www.jerseylaw.je/laws/current/l_42_2003,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03618,S03318,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,執行・倒産,関連,破産（デザストル）法（1990年）,Bankruptcy (Désastre) (Jersey) Law 1990,https://www.jerseylaw.je/laws/current/l_8_1990,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03619,S03319,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,刑事訴訟,基本,刑事手続法（2018年）,Criminal Procedure (Jersey) Law 2018,https://www.jerseylaw.je/laws/current/l_25_2018,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03620,S03320,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,民法・家族・相続,関連,婚姻事件法（1949年）,Matrimonial Causes (Jersey) Law 1949,https://www.jerseylaw.je/laws/current/Pages/12.650.aspx,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03620,S03320,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,民法・家族・相続,関連,婚姻事件法（1949年）,Matrimonial Causes (Jersey) Law 1949,https://www.jerseylaw.je/laws/current/l_22_1949,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03621,S03321,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,憲法,関連,ジャージー議会法（2005年）,States of Jersey Law 2005,https://www.jerseylaw.je/laws/current/l_8_2005,議会と政府の組織を定める法律。2026年7月16日施行の現行版。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03622,S03322,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,競争,基本,競争法（2005年）,Competition (Jersey) Law 2005,https://www.jerseylaw.je/laws/current/l_6_2005,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03623,S03323,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,消費者,基本,消費者保護（不公正取引）法（2018年）,Consumer Protection (Unfair Practices) (Jersey) Law 2018,https://www.jerseylaw.je/laws/current/l_16_2018,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03624,S03324,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,知的財産,関連,知的財産（登録を要しない権利）法（2011年）,Intellectual Property (Unregistered Rights) (Jersey) Law 2011,https://www.jerseylaw.je/laws/current/Pages/05.350.aspx,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03624,S03324,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,知的財産,関連,知的財産（登録を要しない権利）法（2011年）,Intellectual Property (Unregistered Rights) (Jersey) Law 2011,https://www.jerseylaw.je/laws/current/l_29_2011,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03625,S03325,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,民事訴訟,規則,王立裁判所規則（2004年）,Royal Court Rules 2004,https://www.jerseylaw.je/laws/current/ro_161_2004,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03626,S03326,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,裁判所・法曹,基本,王立裁判所法（1948年）,Royal Court (Jersey) Law 1948,https://www.jerseylaw.je/laws/current/l_8_1948,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03627,S03327,ジャージー,北・西ヨーロッパ,主要な法令（分野別）,刑法,基本,犯罪法（2009年）,Criminal Offences (Jersey) Law 2009,https://www.jerseylaw.je/laws/current/l_24_2009,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3427,7 +3424,7 @@ E00547,S00514,スイス,北・西ヨーロッパ,裁判所と司法機関,,,連�
 E00548,S00515,スイス,北・西ヨーロッパ,裁判所と司法機関,,,連邦司法庁,Bundesamt für Justiz,https://www.bj.admin.ch/,,公式,無料,独・仏・伊,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00549,S00516,スイス,北・西ヨーロッパ,裁判所と司法機関,,,連邦データ保護・情報公開監察官,EDÖB,https://www.edoeb.admin.ch/,,公式,無料,独・仏・伊,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00550,S00517,スイス,北・西ヨーロッパ,裁判所と司法機関,,,競争委員会,WEKO,https://www.weko.admin.ch/,,公式,無料,独・仏・伊,接続確認済み,2026-12-24,2026-12-24,2026-12-25
-E00551,S00518,スイス,北・西ヨーロッパ,統計と制度の概説,,,犯罪・刑事司法統計,Kriminalität und Strafrecht (BFS),https://www.bfs.admin.ch/bfs/de/home/statistiken/kriminalitaet-strafrecht.html,連邦統計庁。,公式,無料,独・仏・伊,接続確認済み,2026-12-24,2026-12-24,2026-12-25
+E00551,S00518,スイス,北・西ヨーロッパ,統計と制度の概説,,,犯罪・刑事司法統計,Kriminalität und Strafrecht (BFS),https://statistik.admin.ch/de/themen/kriminalitaet-strafrecht,連邦統計庁。,公式,無料,独・仏・伊,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00552,S00519,スイス,北・西ヨーロッパ,英語で読む,,,連邦法令の英語版（分類別）,"Fedlex, Classified Compilation",https://www.fedlex.admin.ch/en/cc/internal-law/1,英語は公用語ではなく、一部の法令に限る。民法典など、個別ページの言語欄にENがあれば英訳がある。,公式,無料,英語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00553,S00520,スイス,北・西ヨーロッパ,用語を調べる,,,連邦の多言語用語集,TERMDAT,https://www.termdat.bk.admin.ch/,連邦官房。,公式,無料,独・仏・伊,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E03628,S03328,スイス,北・西ヨーロッパ,主要な法令（分野別）,消費者,基本,消費者情報法,Konsumenteninformationsgesetz (KIG),https://www.fedlex.admin.ch/eli/cc/1992/910_910_910/de,,公式,無料,ドイツ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3773,7 +3770,7 @@ E03744,S03441,マン島,北・西ヨーロッパ,法令を調べる,,,マン島�
 E03745,S03442,マン島,北・西ヨーロッパ,法令を調べる,,,法令の主題別索引,By Subject,https://legislation.gov.im/cms/legislation/index/by-subject.html,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03746,S03443,マン島,北・西ヨーロッパ,主要な法令（分野別）,商法・会社,基本,会社法（2006年）,Companies Act 2006,https://legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/2006/2006-0013/2006-0013_11.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03747,S03444,マン島,北・西ヨーロッパ,主要な法令（分野別）,労働,参考,労働法令の案内,Employment legislation,https://www.gov.im/categories/working-in-the-isle-of-man/employment-rights/employment-legislation,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03748,S03445,マン島,北・西ヨーロッパ,主要な法令（分野別）,労働,基本,雇用法（2006年、制定時の条文）,Employment Act 2006,http://www.legislation.gov.im/cms/images/phocadownload/Acts_of_Tynwald/Primary_2006/Employment%20Act%202006.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03748,S03445,マン島,北・西ヨーロッパ,主要な法令（分野別）,労働,基本,雇用法（2006年）,Employment Act 2006,https://legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/2006/2006-0021/2006-0021_3.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03749,S03446,マン島,北・西ヨーロッパ,判例を調べる,,,判決サイト（個別の判決）,Isle of Man Judgments Online,https://www.judgments.im/content/J2202.htm,自動閲覧ではエラーで開けず（2026-12-25）。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03750,S03447,マン島,北・西ヨーロッパ,立法資料と官報,,,立法の過程（議会）,Making Legislation,https://tynwald.org.im/TC/making-legislation,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03751,S03448,マン島,北・西ヨーロッパ,立法資料と官報,,,法令月報（2026年2月）,Legislation Newsletter,https://legislation.gov.im/cms/images/LEGISLATION/GAZETTES/2026/2026-0002/2026-0002.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3787,7 +3784,7 @@ E03758,S03455,マン島,北・西ヨーロッパ,主要な法令（分野別）,
 E03759,S03456,マン島,北・西ヨーロッパ,主要な法令（分野別）,憲法,関連,閣僚評議会法（1990年3号）,Council of Ministers Act 1990,https://legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1990/1990-0003/1990-0003_7.pdf,政府の組織を定める法律。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03760,S03457,マン島,北・西ヨーロッパ,主要な法令（分野別）,消費者,基本,消費者保護法（1991年11号）,Consumer Protection Act 1991,https://legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1991/1991-0011/1991-0011_10.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03761,S03458,マン島,北・西ヨーロッパ,主要な法令（分野別）,執行・倒産,基本,破産法典（1892年1号）,The Bankruptcy Code 1892,https://www.legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1892/1892-0001/1892-0001_2.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03762,S03459,マン島,北・西ヨーロッパ,主要な法令（分野別）,契約・債務,関連,物品・役務供給法（1996年16号）,Supply of Goods and Services Act 1996,http://www.legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1996/1996-0016/1996-0016.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03762,S03459,マン島,北・西ヨーロッパ,主要な法令（分野別）,契約・債務,関連,物品・役務供給法（1996年16号）,Supply of Goods and Services Act 1996,http://www.legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1996/1996-0016/1996-0016.pdf,,公式,無料,英語,要手動確認,2026-12-25,2026-12-25,2026-12-25
 E03763,S03460,マン島,北・西ヨーロッパ,主要な法令（分野別）,契約・債務,関連,第三者の契約上の権利に関する法律（2001年2号）,Contracts (Rights of Third Parties) Act 2001,https://www.legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0002/2001-0002.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03764,S03461,マン島,北・西ヨーロッパ,主要な法令（分野別）,刑法,基本,刑法典（1872年1号）,The Criminal Code 1872,https://www.legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1872/1872-0001/1872-0001_4.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03765,S03462,ラトビア,北・西ヨーロッパ,法令を調べる,,,法令データベース（統合版）,Likumi.lv,https://likumi.lv/about.php,官報の発行者が運営する法令サイトの案内。,公式,無料,ラトビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3872,7 +3869,7 @@ E03843,S03538,ルクセンブルク,北・西ヨーロッパ,判例を調べる,
 E03844,S03539,ルクセンブルク,北・西ヨーロッパ,立法資料と官報,,,官報,Journal officiel du Grand-Duché de Luxembourg,https://legilux.public.lu/eli/etat/leg/recueil/journal_officiel/20170101,自動閲覧ではエラーで開けず（2026-12-25）。,公式,無料,フランス語（ほかにドイツ語、ルクセンブルク語）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03845,S03540,ルクセンブルク,北・西ヨーロッパ,立法資料と官報,,,議会の法案資料（例：憲法改正の案件）,Dossiers parlementaires,https://www.chd.lu/fr/dossier/8170,,公式,無料,フランス語（ほかにドイツ語、ルクセンブルク語）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03846,S03541,ルクセンブルク,北・西ヨーロッパ,裁判所と司法機関,,,司法省 立法,Législation – Ministère de la Justice,https://mj.gouvernement.lu/fr/le-ministere/legislation.html,,公式,無料,フランス語（ほかにドイツ語、ルクセンブルク語）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03847,S03542,ルクセンブルク,北・西ヨーロッパ,統計と制度の概説,,,数字で見る司法 2024,La justice en chiffres 2024,https://justice.public.lu/dam-assets/fr/publications/justice-en-chiffres/la-justice-en-chiffres-2024.pdf,,公式,無料,フランス語（ほかにドイツ語、ルクセンブルク語）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03847,S03542,ルクセンブルク,北・西ヨーロッパ,統計と制度の概説,,,数字で見る司法 2024,La justice en chiffres 2024,https://justice.public.lu/dam-assets/fr/publications/justice-en-chiffres/la-justice-en-chiffres-2024.pdf,,公式,無料,フランス語（ほかにドイツ語、ルクセンブルク語）,要手動確認,2026-12-25,2026-12-25,2026-12-25
 E03848,S03543,ルクセンブルク,北・西ヨーロッパ,主要な法令（分野別）,労働,基本,労働法典（2022年4月16日の版）,Code du travail,https://legilux.public.lu/eli/etat/leg/code/travail/20220416,画面で最新の版に切り替える。,公式,無料,フランス語（ほかにドイツ語、ルクセンブルク語）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03849,S03544,ルクセンブルク,北・西ヨーロッパ,主要な法令（分野別）,消費者,基本,消費法典（2025年11月25日の版）,Code de la consommation,https://legilux.public.lu/eli/etat/leg/code/consommation/20251125,,公式,無料,フランス語（ほかにドイツ語、ルクセンブルク語）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03850,S03545,ルクセンブルク,北・西ヨーロッパ,主要な法令（分野別）,個人データ,基本,データ保護委員会の組織とGDPRの実施に関する法律（2018年）,Loi du 1er août 2018,https://legilux.public.lu/eli/etat/leg/loi/2018/08/01/a686/jo,,公式,無料,フランス語（ほかにドイツ語、ルクセンブルク語）,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -3892,7 +3889,7 @@ E03862,S03557,アンドラ,南ヨーロッパ,法令を調べる,,,議会が可�
 E03863,S03558,アンドラ,南ヨーロッパ,主要な法令（分野別）,民事訴訟,基本,民事訴訟法典（2018年24号）,Llei 24/2018 del Codi de procediment civil,https://www.consellgeneral.ad/fitxers/documents/lleis-2018/llei-24-2018-del-codi-de-procediment-civil,,公式,無料,カタルーニャ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03864,S03559,アンドラ,南ヨーロッパ,主要な法令（分野別）,労働,基本,労働関係法（2018年31号）,Llei 31/2018 de relacions laborals,https://www.consellgeneral.ad/ca/arxiu/arxiu-de-lleis-i-textos-aprovats-en-legislatures-anteriors/vii-legislatura-2015-2019/copy_of_lleis-aprovades/llei-31-2018-de-relacions-laborals/at_download/PDF,,公式,無料,カタルーニャ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03865,S03560,アンドラ,南ヨーロッパ,主要な法令（分野別）,個人データ,基本,個人データ保護法（2021年29号）,Llei 29/2021 qualificada de protecció de dades personals,https://www.consellgeneral.ad/fitxers/documents/lleis-2021/Llei%2029%202021-%20del%2028%20d2019octubre-%20qualificada%20de%20proteccio%20de%20dades%20personals..pdf/at_download/file,,公式,無料,カタルーニャ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E03866,S03561,アンドラ,南ヨーロッパ,主要な法令（分野別）,個人データ,参考,データ保護の国内法の一覧（監督機関）,Normativa andorrana,https://apda.ad/ca/normativa-andorrana,,公式,無料,カタルーニャ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E03866,S03561,アンドラ,南ヨーロッパ,主要な法令（分野別）,個人データ,参考,データ保護の国内法の一覧（監督機関）,Normativa andorrana,https://apda.ad/agencia,,公式,無料,カタルーニャ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03867,S03562,アンドラ,南ヨーロッパ,主要な法令（分野別）,民事訴訟,基本,民事訴訟法典の統合条文（2021年法律22号）,Codi de procediment civil,https://www.portaljuridicandorra.ad/L2021022_0,,公式,無料,カタルーニャ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03868,S03563,アンドラ,南ヨーロッパ,主要な法令（分野別）,刑法,基本,刑法典（非公式の統合条文）,"Llei 9/2005, qualificada del Codi penal",https://portaljuridicandorra.ad/L2005009_27,頁に「公式の性格をもたない」とある。,公式,無料,カタルーニャ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E03869,S03564,アンドラ,南ヨーロッパ,主要な法令（分野別）,外国人法,参考,移民の法令の頁,Normativa i legislació d'immigració,https://www.govern.ad/ca/tematiques/immigracio/normativa-i-legislacio,,公式,無料,カタルーニャ語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -4166,7 +4163,7 @@ E04004,S03694,ポルトガル,南ヨーロッパ,主要な法令（分野別）,
 E04005,S03695,ポルトガル,南ヨーロッパ,主要な法令（分野別）,競争,基本,競争法,Regime jurídico da concorrência,https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2012-73888498,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04006,S03696,ポルトガル,南ヨーロッパ,主要な法令（分野別）,知的財産,基本,著作権法典,Código do Direito de Autor e dos Direitos Conexos,https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04007,S03697,ポルトガル,南ヨーロッパ,判例を調べる,,,憲法裁判所 判決,Acórdãos,https://www.tribunalconstitucional.pt/tc/acordaos/,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E04008,S03698,ポルトガル,南ヨーロッパ,判例を調べる,,,憲法裁判所 判例データベース,Base de Dados,https://www.tribunalconstitucional.pt/tc/juris-bd.html,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E04008,S03698,ポルトガル,南ヨーロッパ,判例を調べる,,,憲法裁判所 判例データベース,Base de Dados,https://acordaosv22.tribunalconstitucional.pt/,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04009,S03699,ポルトガル,南ヨーロッパ,判例を調べる,,,判例データベース DGSI,Bases Jurídico-Documentais,https://www.dgsi.pt/,司法省。最高司法裁判所、控訴裁判所などの裁判例。,公式,無料,ポルトガル語,要手動確認,2026-12-25,,2026-12-25
 E04010,S03700,ポルトガル,南ヨーロッパ,立法資料と官報,,,官報,Diário da República,https://diariodarepublica.pt/dr/home,自動では本文を取得できず。表示にJavaScriptが要り、自動閲覧では中身を確認できず（2026-12-25）。,公式,無料,ポルトガル語,要手動確認,2026-12-25,,2026-12-25
 E04011,S03701,ポルトガル,南ヨーロッパ,立法資料と官報,,,議会,Assembleia da República,https://www.parlamento.pt/,,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -4374,7 +4371,7 @@ E04211,S03887,スロベニア,中・東ヨーロッパ,主要な法令（分野�
 E04212,S03888,スロベニア,中・東ヨーロッパ,主要な法令（分野別）,知的財産,基本,工業所有権法（2001年）,Industrial Property Act,https://www.wipo.int/wipolex/en/legislation/details/22401,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04213,S03889,スロベニア,中・東ヨーロッパ,主要な法令（分野別）,知的財産,基本,著作権及び関連する権利法（1995年）,Copyright and Related Rights Act,https://www.wipo.int/wipolex/en/legislation/details/21946,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04214,S03890,セルビア,中・東ヨーロッパ,法令を調べる,,,法情報システム,Правно-информациони систем РС,https://pravno-informacioni-sistem.rs/,官報の発行元が運営。閲覧にはJavaScriptが要る。,公式,無料,セルビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E04215,S03891,セルビア,中・東ヨーロッパ,主要な法令（分野別）,憲法,基本,憲法,Ustav Republike Srbije,http://ustavni.sud.rs/page/view/sr-latn-cs/70-100028/ustav-republike-srbije,憲法裁判所の掲載。2022年の改正までの官報番号を記載。,公式,無料,セルビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E04215,S03891,セルビア,中・東ヨーロッパ,主要な法令（分野別）,憲法,基本,憲法,Ustav Republike Srbije,https://ustavni.sud.rs/ustav-rs-i-propisi/ustav-republike-srbije,憲法裁判所の掲載。2022年の改正までの官報番号を記載。,公式,無料,セルビア語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04216,S03892,セルビア,中・東ヨーロッパ,主要な法令（分野別）,契約・債務,基本,債務関係法（1978年）,Закон о облигационим односима,https://pravno-informacioni-sistem.rs/eli/rep/slsfrj/skupstina/zakon/1978/29/1/reg,,公式,無料,セルビア語,題名照合済み,2026-12-25,,2026-12-25
 E04217,S03893,セルビア,中・東ヨーロッパ,主要な法令（分野別）,商法・会社,基本,会社法,Закон о привредним друштвима,https://pravno-informacioni-sistem.rs/viewAct/4e4707d8-058b-4512-9a53-a93c38c4c33f,,公式,無料,セルビア語,題名照合済み,2026-12-25,,2026-12-25
 E04218,S03894,セルビア,中・東ヨーロッパ,主要な法令（分野別）,民事訴訟,基本,民事訴訟法,Закон о парничном поступку,https://pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2011/72/2/reg,,公式,無料,セルビア語,題名照合済み,2026-12-25,,2026-12-25
@@ -4790,7 +4787,7 @@ E07004,S06620,カナダ,北アメリカ,主要な法令（分野別）,外国人
 E07005,S06621,カナダ,北アメリカ,裁判所と司法機関,,,司法省,Department of Justice Canada,https://www.justice.gc.ca/eng/,,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07006,S06622,カナダ,北アメリカ,裁判所と司法機関,,,連邦裁判所,Federal Court,https://www.fct-cf.ca/en/home,,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07007,S06623,カナダ,北アメリカ,裁判所と司法機関,,,連邦控訴裁判所,Federal Court of Appeal,https://www.fca-caf.ca/en/home,,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E07008,S06624,カナダ,北アメリカ,裁判所と司法機関,,,租税裁判所,Tax Court of Canada,https://www.tcc-cci.gc.ca/en/home,,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E07008,S06624,カナダ,北アメリカ,裁判所と司法機関,,,租税裁判所,Tax Court of Canada,https://www.tcc-cci.ca/en/home,,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07009,S06625,カナダ,北アメリカ,裁判所と司法機関,,,プライバシー・コミッショナー,Office of the Privacy Commissioner of Canada,https://www.priv.gc.ca/en/,,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07010,S06626,カナダ,北アメリカ,裁判所と司法機関,,,競争局,Competition Bureau Canada,https://competition-bureau.canada.ca/en,,公式,無料,英語・フランス語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07011,S06627,カナダ,北アメリカ,裁判所と司法機関,,,司法評議会,Canadian Judicial Council,https://cjc-ccm.ca/en,,公式,無料,英語・フランス語,題名照合済み,2026-12-25,,2026-12-25
@@ -5267,7 +5264,7 @@ E04811,S04450,バルバドス,中央アメリカ・カリブ,立法資料と官�
 E04812,S04451,バルバドス,中央アメリカ・カリブ,立法資料と官報,,,議会 法案の記録,Bills Archive,https://www.barbadosparliament.com/bills/details/307,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04813,S04452,バルバドス,中央アメリカ・カリブ,主要な法令（分野別）,民法・家族・相続,基本,家族法（214章）,Family Law Act,https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/FamilyLawCAP214.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04814,S04453,バルバドス,中央アメリカ・カリブ,主要な法令（分野別）,個人データ,基本,データ保護法（2019年29号）,"Data Protection Act, 2019-29","https://oag.gov.bb/attachments/Data%20Protection%20Act,%202019-29.pdf",,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E04815,S04454,バルバドス,中央アメリカ・カリブ,主要な法令（分野別）,労働,参考,労働法令の一覧（労働省）,Labour Legislation,https://labour.gov.bb/library/labour-legislation/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E04815,S04454,バルバドス,中央アメリカ・カリブ,主要な法令（分野別）,労働,参考,労働法令の一覧（労働省）,Labour Legislation,https://labour.gov.bb/policies-programmes/labour-legislation/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04816,S04455,バルバドス,中央アメリカ・カリブ,主要な法令（分野別）,競争,基本,公正競争法（326C章）,Fair Competition Act,https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/FairCompetitionCAP326C.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04817,S04456,バルバドス,中央アメリカ・カリブ,主要な法令（分野別）,消費者,参考,公正取引委員会の法令の頁,Fair Trading Commission – Legislation,https://ftc.gov.bb/index.php?Itemid=45&amp=&amp=&amp=&id=18&option=com_content&task=view,競争と消費者保護の法令。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E04818,S04457,バルバドス,中央アメリカ・カリブ,主要な法令（分野別）,知的財産,基本,著作権法（300章）,Copyright Act,https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/CopyrightCAP300.pdf,裁判所の掲載。古い版の可能性がある。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -5373,8 +5370,8 @@ E07032,S06647,アルゼンチン,南アメリカ,国際・超国家の資料,,,�
 E07059,S06673,アルゼンチン,南アメリカ,主要な法令（分野別）,裁判所・法曹,基本,検察庁組織法（2015年）,"Ley 27.148, Ley Orgánica del Ministerio Público Fiscal",https://servicios.infoleg.gob.ar/infolegInternet/anexos/245000-249999/248194/norma.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07060,S06674,アルゼンチン,南アメリカ,主要な法令（分野別）,裁判所・法曹,関連,公的弁護庁組織法（2015年）,"Ley 27.149, Ley Orgánica del Ministerio Público de la Defensa",https://servicios.infoleg.gob.ar/infolegInternet/anexos/245000-249999/248189/norma.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07061,S06675,アルゼンチン,南アメリカ,主要な法令（分野別）,裁判所・法曹,関連,司法官評議会法（1998年）,"Ley 24.937, Consejo de la Magistratura",https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48231/norma.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E07062,S06676,アルゼンチン,南アメリカ,主要な法令（分野別）,裁判所・法曹,基本,弁護士法（連邦首都、1985年）,"Ley 23.187, Ejercicio de la Abogacía",https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/26188/norma.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E07063,S06677,アルゼンチン,南アメリカ,主要な法令（分野別）,裁判所・法曹,関連,連邦裁判権法（1863年）,"Ley 48, Jurisdicción y competencia de los tribunales nacionales",https://servicios.infoleg.gob.ar/infolegInternet/anexos/115000-119999/116296/norma.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E07062,S06676,アルゼンチン,南アメリカ,主要な法令（分野別）,裁判所・法曹,基本,弁護士法（連邦首都、1985年）,"Ley 23.187, Ejercicio de la Abogacía",https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/26188/texact.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E07063,S06677,アルゼンチン,南アメリカ,主要な法令（分野別）,裁判所・法曹,関連,連邦裁判権法（1863年）,"Ley 48, Jurisdicción y competencia de los tribunales nacionales",https://servicios.infoleg.gob.ar/infolegInternet/anexos/115000-119999/116296/texact.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07064,S06678,アルゼンチン,南アメリカ,主要な法令（分野別）,裁判所・法曹,関連,弁護士等の報酬に関する法律（2017年）,"Ley 27.423, Honorarios profesionales de abogados",https://servicios.infoleg.gob.ar/infolegInternet/anexos/305000-309999/305057/norma.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07065,S06679,アルゼンチン,南アメリカ,主要な法令（分野別）,民事訴訟,関連,国際商事仲裁法（2018年）,"Ley 27.449, Arbitraje Comercial Internacional",https://servicios.infoleg.gob.ar/infolegInternet/anexos/310000-314999/312719/norma.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E07066,S06680,アルゼンチン,南アメリカ,主要な法令（分野別）,民事訴訟,関連,調停前置法（2010年）,"Ley 26.589, Mediación y Conciliación",https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/166999/norma.htm,公布時の本文。改正後の本文は同じ頁の「Texto actualizado」で確かめる。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -5564,7 +5561,7 @@ E00917,S00863,ブラジル,南アメリカ,主要な法令（分野別）,知的
 E00918,S00864,ブラジル,南アメリカ,主要な法令（分野別）,外国人法,基本,移民法,Lei 13.445/2017,https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13445.htm,,公式,無料,ポルトガル語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00919,S00865,ブラジル,南アメリカ,判例を調べる,,,連邦最高裁判所 判例検索,STF Jurisprudência,https://jurisprudencia.stf.jus.br/pages/search,憲法問題の最終審。,公式,無料,ポルトガル語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00920,S00866,ブラジル,南アメリカ,判例を調べる,,,連邦高等裁判所 判例検索,STJ Jurisprudência,https://scon.stj.jus.br/SCON/,連邦法の解釈の最終審。,公式,無料,ポルトガル語,題名照合済み,2026-12-24,,2026-12-25
-E00921,S00867,ブラジル,南アメリカ,立法資料と官報,,,官報,Diário Oficial da União,https://www.in.gov.br/,自動での閲覧を拒否。,公式,無料,ポルトガル語,要手動確認,2026-12-24,,2026-12-25
+E00921,S00867,ブラジル,南アメリカ,立法資料と官報,,,官報,Diário Oficial da União,https://www.gov.br/imprensanacional/pt-br,自動での閲覧を拒否。,公式,無料,ポルトガル語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E00922,S00868,ブラジル,南アメリカ,立法資料と官報,,,代議院,Câmara dos Deputados,https://www.camara.leg.br/,,公式,無料,ポルトガル語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00923,S00869,ブラジル,南アメリカ,統計と制度の概説,,,司法の統計（司法評議会）,Conselho Nacional de Justiça,https://www.cnj.jus.br/,「数字で見る司法」（Justiça em Números）を毎年刊行。,公式,無料,ポルトガル語,接続確認済み,2026-12-24,2026-12-24,2026-12-25
 E00924,S00870,ブラジル,南アメリカ,英語で読む,,,憲法の英訳（連邦最高裁判所）,Constitution of the Federative Republic of Brazil,https://www.stf.jus.br/arquivo/cms/legislacaoConstituicao/anexo/Brazil_Federal_Constitution_EC136_digital.pdf,憲法改正第136号までを反映した版。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -5647,7 +5644,7 @@ E05069,S04697,ペルー,南アメリカ,主要な法令（分野別）,知的財
 E05070,S04698,ペルー,南アメリカ,主要な法令（分野別）,競争,関連,競争制限行為の抑止に関する委任立法（1034号）,Decreto Legislativo N.° 1034,https://www.gob.pe/institucion/indecopi/normas-legales/2065694-1034,競争・知的財産庁の頁。,公式,無料,スペイン語,題名照合済み,2026-12-25,,2026-12-25
 E05071,S04699,ペルー,南アメリカ,主要な法令（分野別）,裁判所・法曹,基本,司法府組織法（統一条文）,TUO de la Ley Orgánica del Poder Judicial,https://lpderecho.pe/ley-organica-poder-judicial-actualizada/,民間の法律サイトの掲載。,非公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05072,S04700,ペルー,南アメリカ,主要な法令（分野別）,憲法,基本,憲法（第20次公式版、2025年）,"Constitución Política del Perú, Vigésima Edición Oficial",https://cdn.www.gob.pe/uploads/document/file/8775223/7255126-vigesima-constitucion-2025-08-25.pdf?v=1759507534,,公式,無料,スペイン語,題名照合済み,2026-12-25,,2026-12-25
-E05073,S04701,ボリビア,南アメリカ,法令を調べる,,,官報（法令の一覧）,Gaceta Oficial del Estado Plurinacional de Bolivia,http://gacetaoficialdebolivia.gob.bo/normas/listadonor/16,自動閲覧ではエラーで開けず（2026-12-25）。,公式,無料,スペイン語,題名照合済み,2026-12-25,,2026-12-25
+E05073,S04701,ボリビア,南アメリカ,法令を調べる,,,官報（法令の一覧）,Gaceta Oficial del Estado Plurinacional de Bolivia,https://www.gacetaoficialdebolivia.gob.bo/normas/leyes,自動閲覧ではエラーで開けず（2026-12-25）。,公式,無料,スペイン語,題名照合済み,2026-12-25,,2026-12-25
 E05074,S04702,ボリビア,南アメリカ,主要な法令（分野別）,憲法,基本,憲法（2009年）,Constitución Política del Estado,https://tcpbolivia.bo/wp-content/uploads/2025/04/CPE_2009.pdf,憲法裁判所の掲載。,公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05075,S04703,ボリビア,南アメリカ,主要な法令（分野別）,民法・家族・相続,基本,民法典,Código Civil,https://www.lexivox.org/norms/BO-COD-DL12760B.html,民間の無料データベース。,非公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05077,S04704,ボリビア,南アメリカ,主要な法令（分野別）,民法・家族・相続,関連,家族と家族手続の法典（603号）,Código de las Familias y del Proceso Familiar,https://www.lexivox.org/norms/BO-L-N603.html,民間の無料データベース。,非公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -5668,7 +5665,7 @@ E05090,S04716,ボリビア,南アメリカ,主要な法令（分野別）,知的
 E05091,S04717,ボリビア,南アメリカ,主要な法令（分野別）,消費者,基本,利用者・消費者の権利に関する法律（453号）,Ley N° 453,https://www.lexivox.org/norms/BO-L-N453.pdf,民間の無料データベース。,非公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05092,S04718,ボリビア,南アメリカ,主要な法令（分野別）,外国人法,基本,移民法（370号、2013年）,Ley de Migración,https://www.lexivox.org/norms/BO-L-N370.html,民間の無料データベース。,非公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05093,S04719,ボリビア,南アメリカ,主要な法令（分野別）,労働,基本,労働一般法（1939年、民間の法令集）,Ley General del Trabajo,https://www.lexivox.org/norms/BO-L-19390524.html,民間の法令集の掲載。,非公式,無料,スペイン語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05094,S04720,ボリビア,南アメリカ,主要な法令（分野別）,行政法・行政訴訟,基本,行政手続法（2002年2341号、官報）,Ley de Procedimiento Administrativo,http://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/20285,,公式,無料,スペイン語,題名照合済み,2026-12-25,,2026-12-25
+E05094,S04720,ボリビア,南アメリカ,主要な法令（分野別）,行政法・行政訴訟,基本,行政手続法（2002年2341号、官報）,Ley de Procedimiento Administrativo,http://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/20285,,公式,無料,スペイン語,要手動確認,2026-12-25,,2026-12-25
 E05095,S04721,アメリカ領サモア,オセアニア,法令を調べる,,,注釈法典,American Samoa Code Annotated,https://asbar.org/legal-resources/code-annotated/,弁護士会。,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05096,S04722,アメリカ領サモア,オセアニア,法令を調べる,,,規則,Regulations,https://asbar.org/legal-resources/regulations/,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05097,S04723,アメリカ領サモア,オセアニア,主要な法令（分野別）,憲法,基本,改訂憲法,Revised Constitution of American Samoa,https://asbar.org/revised-constitution-of-american-samoa/,,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -5801,7 +5798,7 @@ E05156,S04781,キリバス,オセアニア,主要な法令（分野別）,裁判
 E05157,S04782,キリバス,オセアニア,主要な法令（分野別）,裁判所・法曹,基本,控訴裁判所法（1980年）,Court of Appeal Act 1980,https://www.paclii.org/ki/legis/consol_act/coaa1980157/,1980年版の法令集による。,非公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05158,S04783,キリバス,オセアニア,主要な法令（分野別）,消費者,基本,消費者保護法（2001年）,Consumer Protection Act 2001,https://www.wipo.int/wipolex/en/legislation/details/7586,WIPO Lex の収録版。最新の改正を反映しているとは限らない。,国際機関,無料,英語ほか,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05159,S04784,グアム,オセアニア,法令を調べる,,,法令編纂局,Compiler of Laws,https://col.guamcourts.gov/,法典、行政規則、裁判所規則、行政命令、公法への入口。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05160,S04785,グアム,オセアニア,法令を調べる,,,グアム法典,Guam Code Annotated,https://col.guamcourts.gov/legal-publications/guam-code-annotated,2026年10月31日の法律まで反映。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05160,S04785,グアム,オセアニア,法令を調べる,,,グアム法典,Guam Code Annotated,https://col.guamcourts.gov/guam-code-annotated/guam-code-annotated,2026年10月31日の法律まで反映。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05161,S04786,グアム,オセアニア,法令を調べる,,,行政規則集,Guam Administrative Rules and Regulations,https://col.guamcourts.gov/guam-administrative-rules-regulations/guam-administrative-rules-and-regulations,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05162,S04787,グアム,オセアニア,法令を調べる,,,行政命令,Executive Orders,https://col.guamcourts.gov/other-guam-laws/executive-orders,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05163,S04788,グアム,オセアニア,主要な法令（分野別）,憲法,基本,グアム基本法,Organic Act of Guam,https://guamlegislature.gov/wp-content/uploads/2025/01/Organic-Act.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -5818,7 +5815,7 @@ E05173,S04798,グアム,オセアニア,主要な法令（分野別）,行政法
 E05174,S04799,クック諸島,オセアニア,法令を調べる,,,クック諸島法令集,Cook Islands Laws,https://cookislandslaws.gov.ck/#/,2024年6月24日に開設された公式サイト。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05175,S04800,クック諸島,オセアニア,法令を調べる,,,議会 法律の一覧,Acts Library,https://parliament.gov.ck/parliamentary-business/acts/acts-library/,1991年ごろから2026年までの法律。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05176,S04801,クック諸島,オセアニア,法令を調べる,,,規則の一覧,Regulations,https://parliament.gov.ck/parliamentary-business/regulations/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05177,S04802,クック諸島,オセアニア,主要な法令（分野別）,憲法,基本,憲法（議会のサイト）,Constitution,https://parliament.gov.ck/mandates/constitution-2/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05177,S04802,クック諸島,オセアニア,主要な法令（分野別）,憲法,基本,憲法（議会のサイト）,Constitution,https://parliament.gov.ck/constitution-2/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05178,S04803,クック諸島,オセアニア,主要な法令（分野別）,憲法,基本,クック諸島憲法法1964年（ニュージーランド法）,Cook Islands Constitution Act 1964,https://www.legislation.govt.nz/act/public/1964/69/en/latest,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05179,S04804,クック諸島,オセアニア,主要な法令（分野別）,商法・会社,関連,会社・団体・担保の登記所,"Companies, Incorporated Societies, and PPSR",https://registry.justice.gov.ck/,司法省。会社法そのものではなく登記の窓口。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05180,S04805,クック諸島,オセアニア,判例を調べる,,,一次資料の一覧（PacLII、判例を含む）,Cook Islands Primary Materials,https://paclii.org/countries/ck.html,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
@@ -6082,7 +6079,7 @@ E06195,S05811,バヌアツ,オセアニア,法令を調べる,,,議会 法案と
 E05426,S05048,バヌアツ,オセアニア,法令を調べる,,,2006年統合法令集のアルファベット順の索引,Alphabetical Table of Revised Acts,https://www.paclii.org/vu/indices/legis/consol_act2006/Consolidation2006_Alphabetical.html,PacLII。,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E05427,S05049,バヌアツ,オセアニア,主要な法令（分野別）,憲法,基本,憲法,Constitution of the Republic of Vanuatu,https://parliament.gov.vu/documents/Constitution_of_Vanuatu.pdf,議会。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05428,S05050,バヌアツ,オセアニア,主要な法令（分野別）,商法・会社,基本,会社法2012年（官報掲載版）,Companies Act No. 25 of 2012,https://www.vfsc.vu/wp-content/uploads/2025/06/Companies-Act-2012-Official-Gazetted-Version.pdf,金融サービス委員会。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05429,S05051,バヌアツ,オセアニア,判例を調べる,,,控訴裁判所 判決,Judgments – Court of Appeal,https://courts.gov.vu/court-activity/judgments/court-of-appeal?start=100,2017年以降の判決。それより前は PacLII にある。リンクは一覧の途中のページ。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05429,S05051,バヌアツ,オセアニア,判例を調べる,,,控訴裁判所 判決,Judgments – Court of Appeal,https://courts.gov.vu/court-activity/judgments,2017年以降の判決。それより前は PacLII にある。リンクは一覧の途中のページ。,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06196,S05812,バヌアツ,オセアニア,参考資料（法令ではないもの）,,,議会の仕事（議会の説明資料）,The Work of Parliament,https://parliament.gov.vu/documents/work-of-parliament.pdf,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05430,S05052,バヌアツ,オセアニア,参考資料（法令ではないもの）,,,バヌアツの刑法の法源（教科書の第1章）,Sources of Criminal Law in Vanuatu,https://www.paclii.org/libraries/criminal/vanuatu/1.pdf,,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E05431,S05053,バヌアツ,オセアニア,主要な法令（分野別）,民事訴訟,規則,民事訴訟規則 第1部,"Civil Procedure Rules, Part 1",https://www.paclii.org/vu/Vanuatu_Civil_Court_Practices/CivilProcedureRulesPart01.pdf,実務書の収録。,非公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
@@ -6424,7 +6421,7 @@ E05705,S05321,ウェストバージニア州,北アメリカ,主要な法令（�
 E05706,S05322,ウェストバージニア州,北アメリカ,主要な法令（分野別）,労働,関連,第21章 労働,Chapter 21. Labor,https://code.wvlegislature.gov/21/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01015,S00959,オクラホマ州,北アメリカ,法令を調べる,,,オクラホマ州 州憲法,Oklahoma Constitution,https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKCN&level=1,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E01016,S00960,オクラホマ州,北アメリカ,法令を調べる,,,オクラホマ州 州法典,Oklahoma code / statutes,https://www.oscn.net/applications/oscn/index.asp?level=1&ftdb=STOKST,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
-E01017,S00961,オクラホマ州,北アメリカ,法令を調べる,,,オクラホマ州 行政規則,Oklahoma regulations,https://www.sos.ok.gov/oar/online/viewCode.aspx,確認日には州務長官の表紙へ転送され、規則の本文は開けなかった。,公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
+E01017,S00961,オクラホマ州,北アメリカ,法令を調べる,,,オクラホマ州 行政規則,Oklahoma regulations,https://rules.ok.gov/home,確認日には州務長官の表紙へ転送され、規則の本文は開けなかった。,公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
 E01018,S00962,オクラホマ州,北アメリカ,判例を調べる,,,オクラホマ州 最上級審の判例,Supreme Court opinions,https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKCS&level=1,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E01019,S00963,オクラホマ州,北アメリカ,立法資料と官報,,,オクラホマ州 州議会,Oklahoma Legislature,https://www.oklegislature.gov/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01020,S00964,オクラホマ州,北アメリカ,裁判所と司法機関,,,オクラホマ州 裁判所,Oklahoma courts,https://www.oscn.net/,,公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
@@ -6512,7 +6509,7 @@ E05747,S05358,カンザス州,北アメリカ,主要な法令（分野別）,労
 E05748,S05359,カンザス州,北アメリカ,主要な法令（分野別）,行政法・行政訴訟,基本,第77章 制定法、行政規則、行政手続,Chapter 77. Statutes; Administrative Rules and Regulations and Procedure,https://www.ksrevisor.gov/statutes/ksa_ch77.html,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01061,S00999,ケンタッキー州,北アメリカ,法令を調べる,,,ケンタッキー州 州憲法,Kentucky Constitution,https://apps.legislature.ky.gov/law/constitution,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01062,S01000,ケンタッキー州,北アメリカ,法令を調べる,,,ケンタッキー州 州法典,Kentucky code / statutes,https://apps.legislature.ky.gov/law/statutes/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01063,S01001,ケンタッキー州,北アメリカ,法令を調べる,,,ケンタッキー州 行政規則,Kentucky regulations,https://apps.legislature.ky.gov/law/kar/titles.htm,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E01063,S01001,ケンタッキー州,北アメリカ,法令を調べる,,,ケンタッキー州 行政規則,Kentucky regulations,https://apps.legislature.ky.gov/law/kar/titles/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01064,S01002,ケンタッキー州,北アメリカ,判例を調べる,,,ケンタッキー州 最上級審の判例,Supreme Court opinions,https://www.kycourts.gov/Courts/Supreme-Court/Pages/default.aspx,確認日には自動の閲覧を受け付けなかった。,公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
 E01065,S01003,ケンタッキー州,北アメリカ,立法資料と官報,,,ケンタッキー州 州議会,Kentucky General Assembly,https://legislature.ky.gov/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01066,S01004,ケンタッキー州,北アメリカ,裁判所と司法機関,,,ケンタッキー州 裁判所,Kentucky courts,https://www.kycourts.gov/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -6572,26 +6569,26 @@ E05789,S05396,コロラド州,北アメリカ,主要な法令（分野別）,刑
 E05790,S05397,コロラド州,北アメリカ,主要な法令（分野別）,刑事訴訟,基本,第16編 刑事手続,Title 16. Criminal Proceedings,https://olls.info/crs/crs2026-title-16.htm,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05791,S05398,コロラド州,北アメリカ,主要な法令（分野別）,行政法・行政訴訟,関連,第24編 州の統治,Title 24. Government — State,https://olls.info/crs/crs2026-title-24.htm,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05792,S05399,コロラド州,北アメリカ,主要な法令（分野別）,労働,関連,第8編 労働・産業,Title 8. Labor and Industry,https://olls.info/crs/crs2026-title-08.htm,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01079,S01017,サウスカロライナ州,北アメリカ,法令を調べる,,,サウスカロライナ州 州憲法,South Carolina Constitution,https://www.scstatehouse.gov/scconstitution/scconst.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01080,S01018,サウスカロライナ州,北アメリカ,法令を調べる,,,サウスカロライナ州 州法典,South Carolina code / statutes,https://www.scstatehouse.gov/code/statmast.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01081,S01019,サウスカロライナ州,北アメリカ,法令を調べる,,,サウスカロライナ州 行政規則,South Carolina regulations,https://www.scstatehouse.gov/coderegs/statmast.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E01079,S01017,サウスカロライナ州,北アメリカ,法令を調べる,,,サウスカロライナ州 州憲法,South Carolina Constitution,https://www.scstatehouse.gov/scconstitution/scconst,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E01080,S01018,サウスカロライナ州,北アメリカ,法令を調べる,,,サウスカロライナ州 州法典,South Carolina code / statutes,https://www.scstatehouse.gov/code/statmast,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E01081,S01019,サウスカロライナ州,北アメリカ,法令を調べる,,,サウスカロライナ州 行政規則,South Carolina regulations,https://www.scstatehouse.gov/coderegs/statmast,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01082,S01020,サウスカロライナ州,北アメリカ,判例を調べる,,,サウスカロライナ州 最上級審の判例,Supreme Court opinions,https://www.sccourts.org/opinions-orders/opinions/published-opinions/supreme-court/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01083,S01021,サウスカロライナ州,北アメリカ,立法資料と官報,,,サウスカロライナ州 州議会,South Carolina General Assembly,https://www.scstatehouse.gov/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01084,S01022,サウスカロライナ州,北アメリカ,裁判所と司法機関,,,サウスカロライナ州 裁判所,South Carolina courts,https://www.sccourts.org/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05793,S05400,サウスカロライナ州,北アメリカ,主要な法令（分野別）,商法・会社,関連,第33編 会社、組合、団体,"Title 33. Corporations, Partnerships and Associations",https://www.scstatehouse.gov/code/title33.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05794,S05401,サウスカロライナ州,北アメリカ,主要な法令（分野別）,契約・債務,関連,第36編 商事法典,Title 36. Commercial Code,https://www.scstatehouse.gov/code/title36.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05795,S05402,サウスカロライナ州,北アメリカ,主要な法令（分野別）,消費者,基本,第37編 消費者保護法典,Title 37. Consumer Protection Code,https://www.scstatehouse.gov/code/title37.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05796,S05403,サウスカロライナ州,北アメリカ,主要な法令（分野別）,競争,関連,第39編 取引・商業,Title 39. Trade and Commerce,https://www.scstatehouse.gov/code/title39.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05797,S05404,サウスカロライナ州,北アメリカ,主要な法令（分野別）,民法・家族・相続,基本,第20編 家族関係,Title 20. Domestic Relations,https://www.scstatehouse.gov/code/title20.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05798,S05405,サウスカロライナ州,北アメリカ,主要な法令（分野別）,民法・家族・相続,関連,第62編 遺言検認法典,Title 62. South Carolina Probate Code,https://www.scstatehouse.gov/code/title62.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05799,S05406,サウスカロライナ州,北アメリカ,主要な法令（分野別）,民法・家族・相続,関連,第63編 児童法典,Title 63. South Carolina Children's Code,https://www.scstatehouse.gov/code/title63.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05800,S05407,サウスカロライナ州,北アメリカ,主要な法令（分野別）,民事訴訟,関連,第15編 民事救済・手続,Title 15. Civil Remedies and Procedures,https://www.scstatehouse.gov/code/title15.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05801,S05407,サウスカロライナ州,北アメリカ,主要な法令（分野別）,執行・倒産,関連,第15編 民事救済・手続,Title 15. Civil Remedies and Procedures,https://www.scstatehouse.gov/code/title15.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05802,S05408,サウスカロライナ州,北アメリカ,主要な法令（分野別）,刑法,関連,第16編 犯罪,Title 16. Crimes and Offenses,https://www.scstatehouse.gov/code/title16.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05803,S05409,サウスカロライナ州,北アメリカ,主要な法令（分野別）,刑事訴訟,基本,第17編 刑事手続,Title 17. Criminal Procedures,https://www.scstatehouse.gov/code/title17.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05804,S05410,サウスカロライナ州,北アメリカ,主要な法令（分野別）,裁判所・法曹,関連,第14編 裁判所,Title 14. Courts,https://www.scstatehouse.gov/code/title14.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05805,S05411,サウスカロライナ州,北アメリカ,主要な法令（分野別）,行政法・行政訴訟,関連,第1編 行政組織,Title 1. Administration of the Government,https://www.scstatehouse.gov/code/title1.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E05806,S05412,サウスカロライナ州,北アメリカ,主要な法令（分野別）,労働,関連,第41編 労働・雇用,Title 41. Labor and Employment,https://www.scstatehouse.gov/code/title41.php,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05793,S05400,サウスカロライナ州,北アメリカ,主要な法令（分野別）,商法・会社,関連,第33編 会社、組合、団体,"Title 33. Corporations, Partnerships and Associations",https://www.scstatehouse.gov/code/title33,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05794,S05401,サウスカロライナ州,北アメリカ,主要な法令（分野別）,契約・債務,関連,第36編 商事法典,Title 36. Commercial Code,https://www.scstatehouse.gov/code/title36,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05795,S05402,サウスカロライナ州,北アメリカ,主要な法令（分野別）,消費者,基本,第37編 消費者保護法典,Title 37. Consumer Protection Code,https://www.scstatehouse.gov/code/title37,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05796,S05403,サウスカロライナ州,北アメリカ,主要な法令（分野別）,競争,関連,第39編 取引・商業,Title 39. Trade and Commerce,https://www.scstatehouse.gov/code/title39,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05797,S05404,サウスカロライナ州,北アメリカ,主要な法令（分野別）,民法・家族・相続,基本,第20編 家族関係,Title 20. Domestic Relations,https://www.scstatehouse.gov/code/title20,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05798,S05405,サウスカロライナ州,北アメリカ,主要な法令（分野別）,民法・家族・相続,関連,第62編 遺言検認法典,Title 62. South Carolina Probate Code,https://www.scstatehouse.gov/code/title62,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05799,S05406,サウスカロライナ州,北アメリカ,主要な法令（分野別）,民法・家族・相続,関連,第63編 児童法典,Title 63. South Carolina Children's Code,https://www.scstatehouse.gov/code/title63,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05800,S05407,サウスカロライナ州,北アメリカ,主要な法令（分野別）,民事訴訟,関連,第15編 民事救済・手続,Title 15. Civil Remedies and Procedures,https://www.scstatehouse.gov/code/title15,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05801,S05407,サウスカロライナ州,北アメリカ,主要な法令（分野別）,執行・倒産,関連,第15編 民事救済・手続,Title 15. Civil Remedies and Procedures,https://www.scstatehouse.gov/code/title15,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05802,S05408,サウスカロライナ州,北アメリカ,主要な法令（分野別）,刑法,関連,第16編 犯罪,Title 16. Crimes and Offenses,https://www.scstatehouse.gov/code/title16,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05803,S05409,サウスカロライナ州,北アメリカ,主要な法令（分野別）,刑事訴訟,基本,第17編 刑事手続,Title 17. Criminal Procedures,https://www.scstatehouse.gov/code/title17,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05804,S05410,サウスカロライナ州,北アメリカ,主要な法令（分野別）,裁判所・法曹,関連,第14編 裁判所,Title 14. Courts,https://www.scstatehouse.gov/code/title14,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05805,S05411,サウスカロライナ州,北アメリカ,主要な法令（分野別）,行政法・行政訴訟,関連,第1編 行政組織,Title 1. Administration of the Government,https://www.scstatehouse.gov/code/title1,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
+E05806,S05412,サウスカロライナ州,北アメリカ,主要な法令（分野別）,労働,関連,第41編 労働・雇用,Title 41. Labor and Employment,https://www.scstatehouse.gov/code/title41,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01085,S01023,サウスダコタ州,北アメリカ,法令を調べる,,,サウスダコタ州 州憲法,South Dakota Constitution,https://sdlegislature.gov/Constitution,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01086,S01024,サウスダコタ州,北アメリカ,法令を調べる,,,サウスダコタ州 州法典,South Dakota code / statutes,https://sdlegislature.gov/Statutes,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01087,S01025,サウスダコタ州,北アメリカ,法令を調べる,,,サウスダコタ州 行政規則,South Dakota regulations,https://sdlegislature.gov/Rules/Administrative,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
@@ -6848,9 +6845,9 @@ E05960,S05555,バージニア州,北アメリカ,主要な法令（分野別）,
 E01184,S01118,バーモント州,北アメリカ,法令を調べる,,,バーモント州 州憲法,Vermont Constitution,https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E01185,S01119,バーモント州,北アメリカ,法令を調べる,,,バーモント州 州法典,Vermont code / statutes,https://legislature.vermont.gov/statutes/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01186,S01120,バーモント州,北アメリカ,法令を調べる,,,バーモント州 行政規則,Vermont regulations,https://secure.vermont.gov/SOS/rules/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01187,S01121,バーモント州,北アメリカ,判例を調べる,,,バーモント州 最上級審の判例,Supreme Court opinions,https://www.vermontjudiciary.org/opinions-decisions,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
+E01187,S01121,バーモント州,北アメリカ,判例を調べる,,,バーモント州 最上級審の判例,Supreme Court opinions,https://www.vtcourts.gov/opinions-decisions,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01188,S01122,バーモント州,北アメリカ,立法資料と官報,,,バーモント州 州議会,Vermont General Assembly,https://legislature.vermont.gov/,,公式,無料,英語,要手動確認,2026-12-25,,2026-12-25
-E01189,S01123,バーモント州,北アメリカ,裁判所と司法機関,,,バーモント州 裁判所,Vermont courts,https://www.vermontjudiciary.org/,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
+E01189,S01123,バーモント州,北アメリカ,裁判所と司法機関,,,バーモント州 裁判所,Vermont courts,https://www.vtcourts.gov/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E05961,S05556,バーモント州,北アメリカ,主要な法令（分野別）,商法・会社,関連,第11A編 事業会社,Title 11A. Vermont Business Corporations,https://legislature.vermont.gov/statutes/title/11A,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E05962,S05557,バーモント州,北アメリカ,主要な法令（分野別）,商法・会社,関連,第11編 会社、組合、団体,"Title 11. Corporations, Partnerships, and Associations",https://legislature.vermont.gov/statutes/title/11,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E05963,S05558,バーモント州,北アメリカ,主要な法令（分野別）,契約・債務,基本,第9A編 統一商事法典,Title 9A. Uniform Commercial Code,https://legislature.vermont.gov/statutes/title/09A,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
@@ -7079,7 +7076,7 @@ E06107,S05683,ルイジアナ州,北アメリカ,主要な法令（分野別）,
 E06108,S05683,ルイジアナ州,北アメリカ,主要な法令（分野別）,刑法,関連,改訂制定法（会社は第12編、刑法は第14編、労働は第23編）,Revised Statutes,https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=75&level=Parent,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06109,S05683,ルイジアナ州,北アメリカ,主要な法令（分野別）,労働,関連,改訂制定法（会社は第12編、刑法は第14編、労働は第23編）,Revised Statutes,https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=75&level=Parent,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E06110,S05684,ルイジアナ州,北アメリカ,主要な法令（分野別）,憲法,基本,州憲法,Constitution,https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=72&level=Parent,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
-E01267,S01201,ロードアイランド州,北アメリカ,法令を調べる,,,ロードアイランド州 州憲法,Rhode Island Constitution,https://www.rilegislature.gov/riconstitution/Pages/Constfull.aspx,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
+E01267,S01201,ロードアイランド州,北アメリカ,法令を調べる,,,ロードアイランド州 州憲法,Rhode Island Constitution,https://www.rilegislature.gov/riconstitution/Constitution/ConstFull.aspx,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E01268,S01202,ロードアイランド州,北アメリカ,法令を調べる,,,ロードアイランド州 州法典,Rhode Island code / statutes,https://webserver.rilegislature.gov/statutes/Statutes.html,,公式,無料,英語,題名照合済み,2026-12-25,,2026-12-25
 E01269,S01203,ロードアイランド州,北アメリカ,法令を調べる,,,ロードアイランド州 行政規則,Rhode Island regulations,https://rules.sos.ri.gov/,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25
 E01270,S01204,ロードアイランド州,北アメリカ,判例を調べる,,,ロードアイランド州 最上級審の判例,Supreme Court opinions,https://www.courts.ri.gov/Search/Pages/supreme-court-opinions.aspx,,公式,無料,英語,接続確認済み,2026-12-25,2026-12-25,2026-12-25

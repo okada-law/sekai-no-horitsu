@@ -593,8 +593,8 @@
 {"id":"E06201","src":"S05817","j":"ph","sec":"acts","field":"消費者","role":"基本","ja":"消費者法（共和国法7394号）","orig":"The Consumer Act of the Philippines (R.A. 7394)","note":"最高裁判所電子図書館。","off":"公式","fee":"無料","lang":"英語","top":0}
 {"id":"E01490","src":"S01418","j":"ph","sec":"acts","field":"裁判所・法曹","role":"関連","ja":"司法再編法（国会法129号）","orig":"Judiciary Reorganization Act of 1980 (B.P. 129)","note":"Lawphil。","off":"非公式","fee":"無料","lang":"英語","top":0}
 {"id":"E01489","src":"S01417","j":"ph","sec":"acts","field":"国際私法","role":"関連","ja":"家族法典（行政命令209号）","orig":"The Family Code of the Philippines (E.O. 209)","note":"民間の法令サイト Lawphil。国外での婚姻や離婚の扱いの規定を含む。","off":"非公式","fee":"無料","lang":"英語","top":0}
-{"id":"E01491","src":"S01419","j":"bn","sec":"law","field":"","role":"","ja":"ブルネイ法令集","orig":"Laws of Brunei","note":"法務長官府。章番号順の一覧。","off":"公式","fee":"無料","lang":"英語","top":1}
-{"id":"E06162","src":"S05780","j":"bn","sec":"law","field":"","role":"","ja":"法令集 BRULAW","orig":"BRULAW","note":"自動では開けない。","off":"公式","fee":"無料","lang":"英語","top":0}
+{"id":"E01491","src":"S01419","j":"bn","sec":"law","field":"","role":"","ja":"ブルネイ法令集","orig":"Laws of Brunei","note":"法務長官府。章番号順の一覧。","off":"公式","fee":"無料","lang":"英語","top":1,"end":"2026-12-25"}
+{"id":"E06162","src":"S05780","j":"bn","sec":"law","field":"","role":"","ja":"法令集 BRULAW","orig":"BRULAW","note":"官報・法令集。アルファベット順の一覧。","off":"公式","fee":"無料","lang":"英語","top":1}
 {"id":"E01492","src":"S01420","j":"bn","sec":"acts","field":"憲法","role":"基本","ja":"憲法（2022年版）","orig":"Constitution of Brunei Darussalam","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
 {"id":"E01493","src":"S01421","j":"bn","sec":"acts","field":"刑法","role":"基本","ja":"刑法典","orig":"Penal Code (Chapter 22)","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
 {"id":"E01494","src":"S01422","j":"bn","sec":"acts","field":"刑法","role":"基本","ja":"シャリーア刑法典（2024年版）","orig":"Syariah Penal Code (Chapter 275)","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
@@ -2010,7 +2010,7 @@
 {"id":"E02636","src":"S02377","j":"ne","sec":"law","field":"","role":"","ja":"司法省 分野別法令集（2020年版）","orig":"Recueil thématique des lois et règlements","note":"","off":"公式","fee":"無料","lang":"フランス語","top":1}
 {"id":"E02637","src":"S02378","j":"ne","sec":"acts","field":"憲法","role":"関連","ja":"再建憲章（2025年）","orig":"Charte de la Refondation","note":"2025年3月公布。","off":"国際機関","fee":"無料","lang":"フランス語","top":1}
 {"id":"E02638","src":"S02379","j":"ne","sec":"acts","field":"憲法","role":"関連","ja":"2023年の政変後の憲法文書","orig":"Niger: ordonnance de 2023","note":"ペルピニャン大学の収録。","off":"非公式","fee":"無料","lang":"フランス語","top":0}
-{"id":"E02639","src":"S02380","j":"ne","sec":"acts","field":"憲法","role":"基本","ja":"2010年憲法（停止中）","orig":"Constitution du 25 novembre 2010","note":"","off":"公式","fee":"無料","lang":"フランス語","top":0}
+{"id":"E02639","src":"S02380","j":"ne","sec":"acts","field":"憲法","role":"基本","ja":"2010年憲法（停止中）","orig":"Constitution du 25 novembre 2010","note":"","off":"国際機関","fee":"無料","lang":"フランス語","top":0}
 {"id":"E02640","src":"S02381","j":"ne","sec":"acts","field":"民法・家族・相続","role":"基本","ja":"民法典","orig":"Code civil","note":"","off":"国際機関","fee":"無料","lang":"フランス語","top":0}
 {"id":"E02641","src":"S02382","j":"ne","sec":"acts","field":"民事訴訟","role":"基本","ja":"民事訴訟法典","orig":"Code de procédure civile","note":"","off":"公式","fee":"無料","lang":"フランス語","top":0}
 {"id":"E02642","src":"S02383","j":"ne","sec":"acts","field":"刑法","role":"基本","ja":"刑法典","orig":"Code pénal","note":"2026年より前の版。","off":"国際機関","fee":"無料","lang":"フランス語","top":0}
@@ -2493,7 +2493,7 @@
 {"id":"E03008","src":"S02733","j":"so","sec":"eng","field":"","role":"","ja":"WIPO Lex ソマリア","orig":"WIPO Lex: Member Profile","note":"知的財産を中心とした法令集。","off":"国際機関","fee":"無料","lang":"英語ほか","top":0}
 {"id":"E03009","src":"S02734","j":"so","sec":"acts","field":"労働","role":"基本","ja":"労働法典（1972年65号）","orig":"Law No. 65 to promulgate the Labour Code","note":"","off":"国際機関","fee":"無料","lang":"英語","top":0}
 {"id":"E03010","src":"S02735","j":"so","sec":"acts","field":"外国人法","role":"基本","ja":"市民権法（1962年28号）","orig":"Law No. 28: Somali Citizenship","note":"","off":"国際機関","fee":"無料","lang":"英語","top":0}
-{"id":"E03011","src":"S02736","j":"so","sec":"acts","field":"商法・会社","role":"規則","ja":"会社法規則（政府の事業登録サイト）","orig":"Company Law Regulations","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
+{"id":"E03011","src":"S02736","j":"so","sec":"acts","field":"商法・会社","role":"規則","ja":"会社法規則（政府の事業登録サイト）","orig":"Company Law Regulations","note":"","off":"公式","fee":"無料","lang":"英語","top":0,"end":"2026-12-25"}
 {"id":"E03012","src":"S02737","j":"so","sec":"ref","field":"","role":"","ja":"1963年までの改正を含む旧憲法","orig":"The Constitution of the Somali Republic","note":"歴史資料。","off":"国際機関","fee":"無料","lang":"英語","top":0}
 {"id":"E03013","src":"S02738","j":"so","sec":"acts","field":"商法・会社","role":"基本","ja":"会社法（商工省、改訂英訳）","orig":"Company Law (Revised English Translation)","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
 {"id":"E03014","src":"S02739","j":"so","sec":"acts","field":"個人データ","role":"基本","ja":"データ保護法（2023年、UNHCR）","orig":"Data Protection Act 2023","note":"","off":"国際機関","fee":"無料","lang":"英語","top":0}
@@ -3293,7 +3293,7 @@
 {"id":"E03526","src":"S03228","j":"ee","sec":"acts","field":"外国人法","role":"基本","ja":"外国人法（英訳）","orig":"Aliens Act","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
 {"id":"E03527","src":"S03229","j":"ee","sec":"law","field":"","role":"","ja":"官報法（英訳）","orig":"Riigi Teataja Act","note":"官報と法令公開のしくみを定める。表示にJavaScriptが要り、自動閲覧では中身を確認できず（2026-12-25）。","off":"公式","fee":"無料","lang":"英語","top":0}
 {"id":"E03528","src":"S03230","j":"ee","sec":"case","field":"","role":"","ja":"最高裁判所の判決（英語）","orig":"Judgments of the Supreme Court","note":"","off":"公式","fee":"無料","lang":"英語","top":1}
-{"id":"E03529","src":"S03231","j":"ee","sec":"case","field":"","role":"","ja":"憲法審査の判決（英訳）","orig":"Constitutional judgments","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
+{"id":"E03529","src":"S03231","j":"ee","sec":"case","field":"","role":"","ja":"憲法審査の判決（英訳）","orig":"Constitutional judgments","note":"","off":"公式","fee":"無料","lang":"英語","top":0,"end":"2026-12-25"}
 {"id":"E03530","src":"S03232","j":"ee","sec":"case","field":"","role":"","ja":"裁判例の分類検索","orig":"Kohtulahendite liigitus","note":"官報サイトの中にある。項目別に裁判例をたどれる。","off":"公式","fee":"無料","lang":"エストニア語","top":0}
 {"id":"E03531","src":"S03233","j":"ee","sec":"leg","field":"","role":"","ja":"国会の法案","orig":"Eelnõud","note":"","off":"公式","fee":"無料","lang":"エストニア語","top":1}
 {"id":"E03532","src":"S03234","j":"ee","sec":"stat","field":"","role":"","ja":"最高裁判所 年報（2024年の事件の概観、英語）","orig":"Review of Supreme Court matters in 2024","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
@@ -3772,7 +3772,7 @@
 {"id":"E03745","src":"S03442","j":"im","sec":"law","field":"","role":"","ja":"法令の主題別索引","orig":"By Subject","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
 {"id":"E03746","src":"S03443","j":"im","sec":"acts","field":"商法・会社","role":"基本","ja":"会社法（2006年）","orig":"Companies Act 2006","note":"","off":"公式","fee":"無料","lang":"英語","top":1}
 {"id":"E03747","src":"S03444","j":"im","sec":"acts","field":"労働","role":"参考","ja":"労働法令の案内","orig":"Employment legislation","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
-{"id":"E03748","src":"S03445","j":"im","sec":"acts","field":"労働","role":"基本","ja":"雇用法（2006年、制定時の条文）","orig":"Employment Act 2006","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
+{"id":"E03748","src":"S03445","j":"im","sec":"acts","field":"労働","role":"基本","ja":"雇用法（2006年）","orig":"Employment Act 2006","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
 {"id":"E03749","src":"S03446","j":"im","sec":"case","field":"","role":"","ja":"判決サイト（個別の判決）","orig":"Isle of Man Judgments Online","note":"自動閲覧ではエラーで開けず（2026-12-25）。","off":"公式","fee":"無料","lang":"英語","top":1}
 {"id":"E03750","src":"S03447","j":"im","sec":"leg","field":"","role":"","ja":"立法の過程（議会）","orig":"Making Legislation","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
 {"id":"E03751","src":"S03448","j":"im","sec":"leg","field":"","role":"","ja":"法令月報（2026年2月）","orig":"Legislation Newsletter","note":"","off":"公式","fee":"無料","lang":"英語","top":0}
