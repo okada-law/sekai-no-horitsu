@@ -21,43 +21,31 @@ const J=D.J,nm=v=>{const e=v.target[0]==='E'?E.get(v.target):D.E.find(e=>e.src==
  for(const g of Object.values(Object.groupBy(x,v=>v.class+'|'+v.reason))){if(g.length<5){out.push(g.map(one).join('\n'));continue}
   const by=Object.entries(Object.groupBy(g,v=>nm(v).split('「')[0]));out.push(`${g[0].class}：国・地域と州で${by.length}、${g.length}件。${g[0].reason}。確認日は${[...new Set(g.map(v=>v.date))].join('、')}。\n\n${by.map(([j,l])=>`- ${j}：${l.slice(0,3).map(v=>`${nm(v).slice(j.length)}（${v.evidence?`[根拠](${v.evidence})、`:''}${v.ev}）`).join('、')}${l.length>3?`、ほか${l.length-3}件`:''}`).join('\n')}\n`)}
  return out.length?out.join('\n').trim():none};
+// 主な変化は5件まで。残りは件数だけを書き、変更記録へ案内する
+const dd=x=>x.split('-').map(Number).reduce((a,x,i)=>a+x+'年月日'[i],''),seen=new Set(),W=V.filter(v=>WORLD.includes(v.class)&&!seen.has(tid(v))&&seen.add(tid(v))).sort((a,b)=>rank(a)-rank(b));
+function rank(v){return['廃止','縮小','新設','拡充','移転'].indexOf(v.class)}
+const n=x=>Number(x).toLocaleString('en-US'),sum=ks=>ks.reduce((a,k)=>a+(C.results[k]||0),0),val=k=>{const i=main.findIndex(x=>x[0]===k);return`| ${k} | ${n(main[i][1])} | ${dif(a,i)} |`};
 fs.writeFileSync(p(f),`# 『世界の法情報』${y}年${m}月号
 
-集計日は${day.split('-').map(Number).reduce((a,x,i)=>a+x+'年月日'[i],'')}。観測の方法と用語の意味は[判定と分類の基準](method.html)にある。
+集計日は${dd(day)}。観測の方法と用語の意味は[判定と分類の基準](method.html)にある。
 
 ## 1 今月の概況
 
-（ここに概況を書く）
+（二、三文で書く。変化がなければ、そう書く）
 
-## 2 データベースの更新実績
+## 2 点検の件数
 
-| 項目 | 今月 | 前月との差 | 前年同月との差 |
-|---|---|---|---|
-${main.map((x,i)=>[x,i]).filter(([x],i)=>i>1&&!/^(分類|接続)：/.test(x[0])).map(([x,i])=>`| ${x[0]} | ${Number(x[1]).toLocaleString('en-US')} | ${dif(a,i)} | ${dif(b,i)} |`).join('\n')}
+| 項目 | 今月 | 前月との差 |
+|---|---|---|
+${['情報源（重複を除く）','新規収録','変更','掲載終了','接続確認済み','題名照合済み','要手動確認'].map(val).join('\n')}
 
-${C?`### 接続の点検\n\n| 結果 | 件数 |\n|---|---|\n${Object.entries(C.results).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`| ${k} | ${n.toLocaleString('en-US')} |`).join('\n')}\n\n点検日は${C.date}。「閲覧拒否」「サイト障害」「証明書」「接続不可」はリンク切れを意味しない。変化の有無を確認できなかったものとして扱う。`:'今月の接続の点検は行っていない。'}
+${C?`${dd(C.date)}に全情報源へ接続した。取得できたもの${n(sum(['成功','転送']))}件、見つからないか表紙へ送られたもの${n(sum(['見つからない','表紙へ転送']))}件、変化の有無を確認できなかったもの${n(C.unable)}件であった。`:'今月の接続の点検は行っていない。'}
 
-## 3 新たに公開された法情報
+## 3 主な変化
 
-${ls(['新設','拡充'],'確認したものはない。')}
+${W.length?W.slice(0,5).map(v=>`- ${v.class}：${nm(v)}。${v.reason}（[根拠](${v.evidence})、記録 ${v.ev}）`).join('\n')+(W.length>5?`\n\nほかに${W.length-5}件ある。すべての変化は[変更の記録](https://github.com/okada-law/sekai-no-horitsu/tree/main/history/events)にある。`:''):'確認したものはない。'}
 
-## 4 新たに発見・収録した既存の法情報
+## 4 確認できなかったもの
 
-${added.size?`${added.size}件を加えた。`:'加えたものはない。'}
-
-## 5 移転・廃止・公開範囲の縮小等
-
-${ls(['移転','縮小','廃止'],'確認したものはない。')}
-
-## 6 注目すべき国・地域の動向
-
-（特筆すべき変化がなければ、その旨を書く）
-
-## 7 複数の国・地域に共通する傾向
-
-（十分な事例がなければ書かない。その旨を記す）
-
-## 8 未確認事項と今後の調査課題
-
-${ls(['未確定','一時的障害'],'（ここに書く）')}
+${ls(['未確定','一時的障害'],'未確定として記録したものはない。')}
 `);console.log(main.map(x=>x.join('=')).join(' '),'\n下書き',f);
