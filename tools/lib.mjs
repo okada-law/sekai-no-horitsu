@@ -14,7 +14,7 @@ export const load=(d='data/',gz='')=>({S:jsonl(d+'sources.jsonl'+gz),E:jsonl(d+'
 export const save=D=>{writeJsonl('data/sources.jsonl',D.S);writeJsonl('data/entries.jsonl',D.E);writeJsonl('data/openness.jsonl',D.O);
  fs.writeFileSync(p('data/jurisdictions.json'),'{\n'+Object.entries(D.J).map(([k,v])=>JSON.stringify(k)+':'+JSON.stringify(v)).join(',\n')+'\n}\n')};
 export const site=()=>JSON.parse(read('data/site.json'));
-export const events=()=>fs.readdirSync(p('history/events')).filter(f=>f.endsWith('.jsonl')).sort().flatMap(f=>jsonl('history/events/'+f));
+export const events=()=>(fs.existsSync(p('history/events'))?fs.readdirSync(p('history/events')):[]).filter(f=>f.endsWith('.jsonl')).sort().flatMap(f=>jsonl('history/events/'+f));
 // 対象の記号から、データの中の実物を取り出す。 S00001=情報源、E00001=掲載、J:tr=法域、O:tr:司法統計=公開状況
 export const finder=D=>{const s=new Map(D.S.map(x=>[x.id,x])),e=new Map(D.E.map(x=>[x.id,x])),o=new Map(D.O.map(x=>[`O:${x.j}:${x.item}`,x]));
  return{s,e,o,get:t=>t[0]==='S'?s.get(t):t[0]==='E'?e.get(t):t[0]==='O'?o.get(t):t[0]==='J'?D.J[t.slice(2)]:undefined}};
