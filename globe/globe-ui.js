@@ -16,14 +16,14 @@ export async function mount(root,{data,map,site='',layers=[]}){
   root.innerHTML=`<div class="g-modes" role="radiogroup" aria-label="地球儀の色分け">${modes.map((m,i)=>`<button type="button" role="radio" data-m="${i}" aria-checked="${!i}" tabindex="${i?-1:0}">${E(m.label)}</button>`).join('')}</div>
 <div class="g-main"><div class="g-stage"><canvas tabindex="0" role="application" aria-label="地球儀。矢印キーで回転、プラスとマイナスで拡大と縮小、0で最初の位置に戻る。国を選ぶには国名の検索欄も使える"> </canvas><canvas class="g-top" aria-hidden="true"></canvas><div class="g-tip" hidden></div><p class="g-hint" hidden>地球儀を一度押すと、ホイールで拡大できる</p>
 <div class="g-now" hidden><b></b><button type="button" data-a="card">概要を見る</button></div>
-<div class="g-tools"><button type="button" data-a="in" aria-label="拡大">＋</button><button type="button" data-a="out" aria-label="縮小">－</button><button type="button" data-a="spin" aria-pressed="false">自転</button><button type="button" data-a="flat" aria-pressed="false">平面図</button><button type="button" data-a="home">最初の位置</button></div></div>
+<div class="g-tools"><button type="button" data-a="in" aria-label="拡大">＋</button><button type="button" data-a="out" aria-label="縮小">－</button><button type="button" data-a="spin">自転させる</button><button type="button" data-a="flat" aria-pressed="false">平面図</button><button type="button" data-a="home">最初の位置</button></div></div>
 <div class="g-side"><div class="g-find"><label for="g-q">国・地域を探す</label><input id="g-q" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="g-l" aria-autocomplete="list" placeholder="例：ツバル、Tuvalu、tv"><ul id="g-l" role="listbox" hidden></ul></div><div class="g-card" aria-live="polite"></div></div></div>
 <div class="g-key"></div>`;
   const tip=$('.g-tip'),card=$('.g-card'),input=$('#g-q'),list=$('#g-l');let mode=0,cur=null,hintT;
   const code=(j,i)=>J[j]?.open?.[i]??'',usState=j=>/^us-/.test(j);
   const catLabel=(m,j)=>m.v?m.cats[m.v[j]]?.label||'':STATE[code(j,m.i)]||'';
   const G=new Globe($('canvas'),{top:$('.g-top'),still,name,family:j=>!!j&&(j==='us'||j==='gb'||usState(j)||/^gb-/.test(j)||j==='tz-znz'),
-    onpick:g=>pick(g),onspin:b=>$('[data-a=spin]').setAttribute('aria-pressed',b),
+    onpick:g=>pick(g),onspin:b=>$('[data-a=spin]').textContent=b?'自転を止める':'自転させる',
     onhint(){const h=$('.g-hint');h.hidden=false;clearTimeout(hintT);hintT=setTimeout(()=>h.hidden=true,1800)},
     onhover(g,q){if(!g){tip.hidden=true;return}const m=modes[mode],l=mode&&g.t==='j'?catLabel(m,g.j):'';
       tip.innerHTML=`<b>${E(g.t==='j'?J[g.j]?.ja:g.n)}</b>${g.t==='d'?'<span>帰属に争いのある地域</span>':g.t==='u'?'<span>未収録</span>':l?`<span>${E(l)}</span>`:mode?'':`<span>${J[g.j]?.n??0}件</span>`}`;
@@ -80,7 +80,8 @@ ${d.p&&J[d.p]?chips('関係のある法域',[d.p]):''}${chips(j==='us'?'州な�
   G.o.ondraw=g=>{if(g.v.k>2)sub()};
   G.setMap('coarse',await get(map+'globe-map-coarse.json'));
   const byHash=()=>{const h=location.hash.slice(1);if(J[h]&&h!==cur){choose(h,{hash:false});return true}};
-  if(!byHash()&&!still)G.setSpin(true);addEventListener('hashchange',byHash);
+  // 開いたときから自転させる。動きを減らす設定の端末では、半分の速さにする（globe.js の tick）
+  if(!byHash())G.setSpin(true);addEventListener('hashchange',byHash);
   // 細かい地図は、最初の表示のあとで読む
   setTimeout(()=>get(map+'globe-map-fine.json').then(t=>G.setMap('fine',t)).catch(()=>{}),400);
   return{choose,setMode,globe:G};

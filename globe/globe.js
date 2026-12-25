@@ -94,13 +94,16 @@ export class Globe{
   wake(){this.dirty=true;if(!this.raf&&this.visible&&!document.hidden)this.raf=requestAnimationFrame(t=>this.tick(t))}
   tick(t){
     this.raf=0;if(!this.visible||document.hidden)return;
-    const dt=this.last?Math.min(60,t-this.last):16;this.last=t;
+    // 自転だけのときは、こま数を抑える。描画に時間がかかる端末ほど間を空け、角度は経った時間から決めるので速さは変わらない
+    const only=this.spin&&!this.anim&&!this.glide&&!this.drag&&this.moving<performance.now();
+    if(only&&this.last&&t-this.last<(this.rest||30)){this.raf=requestAnimationFrame(t=>this.tick(t));return}
+    const dt=this.last?Math.min(only?500:60,t-this.last):16;this.last=t;
     if(this.anim){this.anim.t0||=t;const u=Math.min(1,(t-this.anim.t0)/this.anim.ms),a=this.anim;a.f(u);if(u===1&&this.anim===a)this.anim=null;this.dirty=true}
     else if(this.glide&&!this.drag){const g=this.glide;this.v.lon=wrap(this.v.lon-g.x*dt/this.R*D);this.v.lat=clamp(this.v.lat+g.y*dt/this.R*D,-88,88);const f=Math.exp(-dt/220);g.x*=f;g.y*=f;if(Math.hypot(g.x,g.y)<.02)this.glide=null;this.touchMove()}
-    else if(this.spin){this.v.lon=wrap(this.v.lon+dt*.005);this.dirty=true}
+    else if(this.spin&&!this.drag){this.v.lon=wrap(this.v.lon-dt*.005*(this.o.still?.5:1));this.dirty=true} // 東向き（北を上にして左から右へ）
     if(this.dirty){this.dirty=false;const a=performance.now();this.draw();const c=performance.now()-a;
-      // 描画に時間がかかる端末では、動く間だけ粗く描く。それでも遅ければ自転を止める
-      if(this.busy()){this.costs.push(c);if(this.costs.length>20){const s=[...this.costs].sort((x,y)=>x-y)[10];if(this.slow&&s>34){this.slow=2;if(this.spin)this.setSpin(false)}else if(s>14&&!this.slow)this.slow=1;this.costs=[]}}}
+      // 描画に時間がかかる端末では、動く間だけ粗く描く。それでも遅ければ、自転のこまの間を空ける
+      if(this.busy()){this.costs.push(c);if(this.costs.length>20){const s=[...this.costs].sort((x,y)=>x-y)[10];if(this.slow&&s>34){this.slow=2;this.rest=Math.min(400,s*3)}else if(s>14&&!this.slow)this.slow=1;this.costs=[]}}}
     if(this.anim||this.glide||this.spin||this.dirty)this.raf||=requestAnimationFrame(t=>this.tick(t));else this.last=0;
   }
   // 球の投影を自前で計算する（毎こま数万点になるため）。裏側の点は円の外へ逃がし、円で切り抜く
