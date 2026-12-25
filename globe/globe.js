@@ -10,9 +10,12 @@ export const COLORS={sea0:'#1f4a73',sea1:'#0f2942',grid:'rgba(170,205,235,.10)',
 const pack=ring=>{const o=[];const put=(l,b)=>{l/=D;b/=D;o.push(Math.cos(b)*Math.cos(l),Math.cos(b)*Math.sin(l),Math.sin(b))};
   ring.forEach((q,i)=>{if(i){const p=ring[i-1],n=Math.ceil(Math.max(Math.abs(q[0]-p[0]),Math.abs(q[1]-p[1]))/2);if(Math.abs(q[0]-p[0])<180)for(let k=1;k<n;k++)put(p[0]+(q[0]-p[0])*k/n,p[1]+(q[1]-p[1])*k/n)}put(q[0],q[1])});return new Float32Array(o)};
 
+// Firefoxでは、画像処理装置（GPU）に描かせたcanvasが丸ごと消えることがある。willReadFrequently を付けると装置を使わずに描く
+const CTX=globalThis.CSS?.supports('-moz-appearance','none')?{willReadFrequently:true}:undefined;
+
 export class Globe{
   constructor(canvas,opt){
-    this.cv=canvas;this.top=opt.top;this.cx=canvas.getContext('2d');this.o=opt;
+    this.cv=canvas;this.top=opt.top;this.cx=canvas.getContext('2d',CTX);this.o=opt;
     this.v={lon:135,lat:22,k:1};this.flat=false;this.spin=false;this.sel='';this.hov=null;this.group=new Set;this.value=null;
     this.coarse=null;this.fine=null;this.sub=null;this.points=[];this.dirty=true;this.visible=true;this.moving=0;this.slow=0;this.costs=[];
     this.patterns={};this.initPointer();
@@ -86,7 +89,7 @@ export class Globe{
   home(){this.setSpin(false);const f={...this.v},t={lon:135,lat:22,k:1},dl=wrap(t.lon-f.lon);
     if(this.o.still){this.v=t;return this.wake()}
     this.anim={t0:0,ms:800,f:u=>{const e=1-(1-u)**3;this.v={lon:wrap(f.lon+dl*e),lat:f.lat+(t.lat-f.lat)*e,k:Math.exp(Math.log(f.k)*(1-e))}}};this.wake()}
-  zoom(m){this.setSpin(false);this.anim=null;this.v.k=clamp(this.v.k*m,1,60);this.touchMove()}
+  zoom(m){if(!(m>0&&m<1e3))return;this.setSpin(false);this.anim=null;this.v.k=clamp(this.v.k*m,1,60);this.touchMove()}
   turn(dx,dy){this.setSpin(false);this.anim=null;this.v.lon=wrap(this.v.lon-dx/this.R*D);this.v.lat=clamp(this.v.lat+dy/this.R*D,-88,88);this.touchMove()}
   touchMove(){this.moving=performance.now()+140;clearTimeout(this.mt);this.mt=setTimeout(()=>this.wake(),160);this.wake()}
 
@@ -117,7 +120,7 @@ export class Globe{
     const back=[wrap(this.v.lon+180),-this.v.lat];let turned=false;
     for(const g of gs){for(const r of g.rings)this.run(r,true);if(geoDistance(back,g.c)<=g.r&&geoContains(g.f,back))turned=!turned}
     // 真裏の点を含む国は内と外が逆になるので、外枠を足して戻す
-    if(turned){const Q=this.R*1e5;this.cx.rect(-Q,-Q,2*Q,2*Q)}}
+    if(turned){const Q=this.R*100;this.cx.rect(-Q,-Q,2*Q,2*Q)}}
   hatch(c,cat,dpr){const k=cat+dpr;return this.patterns[k]||=(()=>{const n=7*dpr|0,p=document.createElement('canvas');p.width=p.height=n;const x=p.getContext('2d');
     x.fillStyle=COLORS[cat];x.fillRect(0,0,n,n);x.strokeStyle='#8ba4b9';x.lineWidth=1.1*dpr;x.beginPath();
     if(cat==='n'){x.moveTo(-1,n+1);x.lineTo(n+1,-1);x.moveTo(-1,1);x.lineTo(1,-1);x.moveTo(n-1,n+1);x.lineTo(n+1,n-1);x.stroke()}
@@ -158,7 +161,7 @@ export class Globe{
   }
   // 指している国の縁取りは、重い地図を描き直さずに済むよう別の層に描く
   mark(){const t=this.top,g=this.hov;if(!t)return;if(!g&&!this.marked)return;this.marked=!!g;const d=Math.min(devicePixelRatio||1,2),W=Math.round(this.w*d),H=Math.round(this.h*d);if(t.width!==W||t.height!==H){t.width=W;t.height=H}
-    const c=t.getContext('2d'),old=this.cx;c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,this.w,this.h);if(!g||!this.p)return;
+    const c=t.getContext('2d',CTX),old=this.cx;c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,this.w,this.h);if(!g||!this.p)return;
     c.strokeStyle=COLORS.hover;c.lineWidth=1.8;const q=g.f?null:this.shown?.find(s=>s.j===g.j);
     if(q){c.lineWidth=2;c.beginPath();c.arc(q.x,q.y,7,0,7);c.stroke();return}
     if(!g.f)return;c.save();c.beginPath();if(!this.flat){c.arc(this.w/2,this.h/2,this.R,0,7);c.clip();c.beginPath()}
@@ -214,7 +217,8 @@ export class Globe{
     c.addEventListener('pointerup',up);c.addEventListener('pointercancel',up);
     c.addEventListener('pointerleave',()=>{this.pend=null;this.hover(null);if(!ps.size)this.active=false});
     // 画面の縦送りを奪わないよう、地球儀に触れるまではホイールで拡大しない
-    c.addEventListener('wheel',e=>{if(!this.active&&!e.ctrlKey){this.o.onhint?.();return}e.preventDefault();this.zoom(Math.exp(-e.deltaY*(e.deltaMode?.05:e.ctrlKey?.01:.0016)))},{passive:false});
+    c.addEventListener('wheel',e=>{if(!this.active&&!e.ctrlKey){this.o.onhint?.();return}e.preventDefault();this.pend=null;this.hover(null); // 拡大の間は国の縁取りを消す。次に指したときに付け直す
+      this.zoom(Math.exp(clamp(-e.deltaY*(e.deltaMode?.05:e.ctrlKey?.01:.0016),-.7,.7)))},{passive:false});
     c.addEventListener('keydown',e=>{const s=60,k={ArrowLeft:()=>this.turn(s,0),ArrowRight:()=>this.turn(-s,0),ArrowUp:()=>this.turn(0,s),ArrowDown:()=>this.turn(0,-s),'+':()=>this.zoom(1.3),'=':()=>this.zoom(1.3),'-':()=>this.zoom(1/1.3),'0':()=>this.home()}[e.key];if(k&&!e.ctrlKey&&!e.metaKey){e.preventDefault();k()}});
   }
   hover(g,q){if(this.anim&&g)return;const same=(g?.j||g?.n||'')===(this.hov?.j||this.hov?.n||'');this.hov=g;this.cv.style.cursor=g?'pointer':'grab';this.o.onhover?.(g,q);if(!same)this.mark()}
