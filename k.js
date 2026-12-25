@@ -14,7 +14,7 @@ const pdf=async(id,o,r)=>{try{if(+r.headers.get('content-length')>2e7){r.body?.c
  d.destroy();t.trim().length<40?b(id,'P','scan'):J(o,t)?ok++:b(id,'P',t)}catch(e){b(id,'P',e.message)}};
 await new Promise(r=>setTimeout(r,1200));
 const f=async()=>{for(let l;l=Q.shift();){const[id,o,u]=l;if(Date.now()-T0>38e3){b(id,'T');continue}try{
- if(D(u)==D(location.href)&&/html/.test(document.contentType)){
+ if(D(u)==D(location.href)&&/html/.test(document.contentType)){const S=performance.getEntriesByType('navigation')[0]?.responseStatus;if(S>=400){b(id,S);continue}
   J(o,document.title+' '+document.body.innerText+' '+document.body.textContent)?ok++:b(id,'?',document.title+'|'+document.body.innerText);continue}
  const r=await fetch(u.replace(/^https?:\/\/[^\/]+/,location.origin),{signal:AbortSignal.timeout(14000)}),c=r.headers.get('content-type')||'';
  if(!r.ok){b(id,r.status);r.body?.cancel();continue}
