@@ -22828,8 +22828,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "中国語（簡体字）",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -22908,8 +22908,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "中国語（簡体字）",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -23004,8 +23004,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "中国語（簡体字）",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -23116,8 +23116,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -25020,8 +25020,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -25324,8 +25324,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ベトナム語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -25436,8 +25436,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ウズベク語・ロシア語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 1
   },
   {
@@ -26604,8 +26604,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -27612,8 +27612,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -28172,8 +28172,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -28940,8 +28940,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語・フランス語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -28956,8 +28956,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語・フランス語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -29320,11 +29320,11 @@
    "ja": "最高裁判所 総合法律検索",
    "orig": "Buscador Jurídico",
    "url": "https://bj.scjn.gob.mx",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-24",
    "top": 0
   },
@@ -30620,8 +30620,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -30908,8 +30908,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 1
   },
   {
@@ -31132,8 +31132,8 @@
    "off": "公式",
    "fee": "未確認",
    "lang": "アラビア語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 1
   },
   {
@@ -31208,11 +31208,11 @@
    "ja": "会社法",
    "orig": "Companies and Allied Matters Act, 2020",
    "url": "https://www.cac.gov.ng/wp-content/uploads/2020/12/CAMA-NOTE-BOOK-FULL-VERSION.pdf",
-   "note": "会社登記委員会。",
+   "note": "会社登記委員会。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-24",
    "top": 0
   },
@@ -31244,8 +31244,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -31308,8 +31308,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -31324,8 +31324,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -31356,8 +31356,8 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-24",
+   "status": "確認済み",
+   "checked": "2026-12-25",
    "top": 0
   },
   {
@@ -31852,7 +31852,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -31960,11 +31960,11 @@
    "ja": "アラスカ州 州憲法",
    "orig": "Alaska Constitution",
    "url": "https://ltgov.alaska.gov/information/alaskas-constitution/",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -32300,7 +32300,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -32348,7 +32348,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -32588,7 +32588,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -32620,7 +32620,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -32632,11 +32632,11 @@
    "ja": "ジョージア州 州憲法",
    "orig": "Georgia Constitution",
    "url": "https://sos.ga.gov/sites/default/files/forms/Georgia%20Constitution.pdf",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -32684,7 +32684,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -32712,11 +32712,11 @@
    "ja": "ジョージア州 裁判所",
    "orig": "Georgia courts",
    "url": "https://georgiacourts.gov/",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33116,7 +33116,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33244,7 +33244,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33256,11 +33256,11 @@
    "ja": "カンザス州 最上級審の判例",
    "orig": "Supreme Court opinions",
    "url": "https://searchdro.kscourts.gov/Data/decisionsList",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33292,7 +33292,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33352,11 +33352,11 @@
    "ja": "ケンタッキー州 最上級審の判例",
    "orig": "Supreme Court opinions",
    "url": "https://www.kycourts.gov/Courts/Supreme-Court/Pages/default.aspx",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33404,7 +33404,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33500,7 +33500,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33532,7 +33532,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33740,7 +33740,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33836,7 +33836,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33932,7 +33932,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -33992,11 +33992,11 @@
    "ja": "ミシシッピ州 州法典",
    "orig": "Mississippi code / statutes",
    "url": "https://www.lexisnexis.com/hottopics/mscode/",
-   "note": "LexisNexisによる無料公開。",
+   "note": "LexisNexisによる無料公開。確認日にはこの頁を開けなかった。",
    "off": "民間運営",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -34120,11 +34120,11 @@
    "ja": "ミズーリ州 最上級審の判例",
    "orig": "Supreme Court opinions",
    "url": "https://www.courts.mo.gov/page.jsp?id=1944",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -34220,7 +34220,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -34588,7 +34588,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -34600,11 +34600,11 @@
    "ja": "ニュージャージー州 最上級審の判例",
    "orig": "Supreme Court opinions",
    "url": "https://www.njcourts.gov/attorneys/opinions/supreme",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -34652,7 +34652,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -34792,11 +34792,11 @@
    "ja": "ノースカロライナ州 最上級審の判例",
    "orig": "Supreme Court opinions",
    "url": "https://appellate.nccourts.org/opinion-filings/",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -35164,7 +35164,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -35228,7 +35228,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -35260,7 +35260,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -35272,11 +35272,11 @@
    "ja": "ペンシルベニア州 最上級審の判例",
    "orig": "Supreme Court opinions",
    "url": "https://www.pacourts.us/courts/supreme-court/court-opinions",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -35372,7 +35372,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -35608,11 +35608,11 @@
    "ja": "テネシー州 州憲法",
    "orig": "Tennessee Constitution",
    "url": "https://publications.tnsosfiles.com/pub/2023%20TN%20Constitution.pdf",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -36040,11 +36040,11 @@
    "ja": "バージニア州 最上級審の判例",
    "orig": "Supreme Court opinions",
    "url": "https://www.vacourts.gov/opinions/home",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -36380,7 +36380,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -36428,7 +36428,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -47052,7 +47052,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -47196,7 +47196,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -47212,7 +47212,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -47804,7 +47804,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ウズベク語・ロシア語ほか",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -47880,11 +47880,11 @@
    "ja": "出国入国管理法",
    "orig": "中华人民共和国出境入境管理法",
    "url": "https://www.mfa.gov.cn/ce/cgsf//chn/qianzhen/t1067162.htm",
-   "note": "外交部のサイトに載る全文。",
+   "note": "外交部のサイトに載る全文。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "中国語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -47900,7 +47900,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "中国語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -47932,7 +47932,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "中国語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48028,7 +48028,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "韓国語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48040,11 +48040,11 @@
    "ja": "判決書インターネット閲覧制度",
    "orig": "판결서 인터넷 열람",
    "url": "https://www.scourt.go.kr/portal/information/finalruling/guide/index.html",
-   "note": "下級審を含む確定判決などの閲覧の案内。",
+   "note": "下級審を含む確定判決などの閲覧の案内。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "韓国語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48172,7 +48172,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48444,7 +48444,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48636,7 +48636,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48684,7 +48684,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48716,7 +48716,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ポルトガル語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48728,11 +48728,11 @@
    "ja": "高等司法裁判所（STJ）判例検索",
    "orig": "Pesquisa de Jurisprudência",
    "url": "https://www.stj.jus.br/sites/portalp/paginas/Sob-medida/Advogado/Jurisprudencia/Pesquisa-de-Jurisprudencia.aspx",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "ポルトガル語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48924,7 +48924,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語・中国語（繁体字）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -48972,7 +48972,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語・中国語（繁体字）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49068,7 +49068,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語・中国語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49084,7 +49084,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語・中国語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49100,7 +49100,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語・中国語（繁体字）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49116,7 +49116,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語・中国語（繁体字）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49272,11 +49272,11 @@
    "ja": "立法会",
    "orig": "澳門特別行政區立法會",
    "url": "https://www.al.gov.mo/zh/compilation",
-   "note": "法律の編集資料。自動では開けない。",
+   "note": "法律の編集資料。自動では開けない。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "中国語（繁体字）",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49372,7 +49372,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49580,7 +49580,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "モンゴル語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49676,7 +49676,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "モンゴル語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -49724,7 +49724,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49964,7 +49964,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -49996,7 +49996,7 @@
    "off": "日本の公的機関",
    "fee": "無料",
    "lang": "日本語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -50028,7 +50028,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "朝鮮語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -50076,7 +50076,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -50236,7 +50236,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "マレー語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -50552,11 +50552,11 @@
    "ja": "刑事訴訟法典（注釈付き、国連人権高等弁務官事務所）",
    "orig": "Cambodia Annotated Code of Criminal Procedure",
    "url": "https://cambodia.ohchr.org/en/rule-of-law/cambodia-annotated-code-criminal-procedure",
-   "note": "",
+   "note": "確認日にはこの頁を開けなかった。",
    "off": "国際機関",
    "fee": "無料",
    "lang": "英語（参考訳）",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -50700,7 +50700,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語（参考訳）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -51340,7 +51340,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -51548,7 +51548,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -51596,7 +51596,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ミャンマー語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -51612,7 +51612,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ミャンマー語・英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -51736,11 +51736,11 @@
    "ja": "労働争議解決法2012年（英訳）",
    "orig": "Settlement of Labour Dispute Law 2012",
    "url": "https://www.dica.gov.mm/sites/dica.gov.mm/files/document-files/labour_dispute_settlement_law_2012_eng.pdf",
-   "note": "投資企業管理局。",
+   "note": "投資企業管理局。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -51804,7 +51804,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語・ビルマ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52092,7 +52092,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52136,11 +52136,11 @@
    "ja": "消費者法（共和国法7394号）",
    "orig": "The Consumer Act of the Philippines (R.A. 7394)",
    "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/3302",
-   "note": "最高裁判所電子図書館。",
+   "note": "最高裁判所電子図書館。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52236,7 +52236,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52252,7 +52252,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52284,7 +52284,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52296,11 +52296,11 @@
    "ja": "最高裁判所 判決検索の案内",
    "orig": "ระบบสืบค้นคำพิพากษา คำสั่งคำร้องและคำวินิจฉัยศาลฎีกา",
    "url": "https://iprd.coj.go.th/th/content/category/detail/id/9484/iid/187601",
-   "note": "自動では開けない。",
+   "note": "自動では開けない。確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "タイ語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -52316,7 +52316,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "タイ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52396,7 +52396,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "タイ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52408,11 +52408,11 @@
    "ja": "憲法裁判所",
    "orig": "Constitutional Court of the Kingdom of Thailand",
    "url": "https://www.constitutionalcourt.or.th/en/occ_en/index.php",
-   "note": "",
+   "note": "確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52424,11 +52424,11 @@
    "ja": "司法省",
    "orig": "กระทรวงยุติธรรม",
    "url": "https://www.moj.go.th/",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "タイ語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52444,7 +52444,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52796,7 +52796,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語ほか",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52812,7 +52812,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ポルトガル語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -52892,7 +52892,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ポルトガル語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -53036,7 +53036,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -53500,7 +53500,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ベンガル語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -53564,7 +53564,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ベンガル語・英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -54140,7 +54140,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ディベヒ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -54156,7 +54156,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -54668,7 +54668,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -54748,7 +54748,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -54796,7 +54796,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -54984,11 +54984,11 @@
    "ja": "最高裁判所 判決",
    "orig": "Judgements – Supreme Court",
    "url": "https://supremecourt.lk/wp-content/uploads/judgements/",
-   "note": "判決PDFの一覧。自動では開けない。",
+   "note": "判決PDFの一覧。自動では開けない。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -55020,7 +55020,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -55100,7 +55100,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -55116,7 +55116,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -55772,7 +55772,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "キルギス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -56360,11 +56360,11 @@
    "ja": "刑法典（1998年施行の旧版）",
    "orig": "Уголовный Кодекс Туркменистана",
    "url": "https://legislationline.org/taxonomy/term/16467",
-   "note": "欧州安全保障協力機構の収録。現行版は議会の法典一覧で確かめる。",
+   "note": "欧州安全保障協力機構の収録。現行版は議会の法典一覧で確かめる。確認日にはこの頁を開けなかった。",
    "off": "国際機関",
    "fee": "無料",
    "lang": "ロシア語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -56652,7 +56652,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -56764,7 +56764,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -57020,7 +57020,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -57128,11 +57128,11 @@
    "ja": "イラク法令データベース",
    "orig": "قاعدة التشريعات العراقية",
    "url": "https://iraqld.hjc.iq/LoadLawBook.aspx?SC=010420109961534",
-   "note": "最高司法評議会。リンクは法令ページの例。",
+   "note": "最高司法評議会。リンクは法令ページの例。確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -57144,11 +57144,11 @@
    "ja": "憲法（2005年）",
    "orig": "دستور جمهورية العراق لعام 2005",
    "url": "https://www.sjc.iq/view.77/",
-   "note": "最高司法評議会。",
+   "note": "最高司法評議会。確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -58348,7 +58348,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -58380,7 +58380,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -58632,11 +58632,11 @@
    "ja": "消費者保護法（2005年659号）",
    "orig": "قانون حماية المستهلك رقم 659",
    "url": "https://economy.gov.lb/media/3916/8282_2393_9984.pdf",
-   "note": "経済・貿易省。",
+   "note": "経済・貿易省。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -58748,7 +58748,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -59388,7 +59388,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -59436,7 +59436,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -59464,11 +59464,11 @@
    "ja": "執行法（2005年23号）",
    "orig": "قانون التنفيذ رقم (23) لسنة 2005م",
    "url": "https://info.wafa.ps/ar_page.aspx?id=6071",
-   "note": "通信社WAFAの情報センター。",
+   "note": "通信社WAFAの情報センター。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -59480,11 +59480,11 @@
    "ja": "裁判と裁判所に関する法律の一覧",
    "orig": "قوانين تتعلق بالقضاء والمحاكم",
    "url": "https://info.wafa.ps/ar_page.aspx?id=2750",
-   "note": "通信社WAFAの情報センター。",
+   "note": "通信社WAFAの情報センター。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -59852,7 +59852,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アラビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -60504,11 +60504,11 @@
    "ja": "司法省 統計",
    "orig": "Statistics – Ministry of Justice",
    "url": "https://www.moj.gov.ae/en/open-data/statistics.aspx",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -60552,11 +60552,11 @@
    "ja": "司法省",
    "orig": "Ministry of Justice",
    "url": "https://www.moj.gov.ae/en/home.aspx",
-   "note": "",
+   "note": "確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61260,7 +61260,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -61276,7 +61276,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61308,7 +61308,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61324,7 +61324,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61740,7 +61740,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61852,7 +61852,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61868,7 +61868,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61884,7 +61884,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61900,7 +61900,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61912,11 +61912,11 @@
    "ja": "子どもの保護に関する法（2015年）",
    "orig": "Lukautim Pikinini Act 2015",
    "url": "https://www.parliament.gov.pg/index.php/bills-and-legislation/view/lukautim-pikinini-act-2015",
-   "note": "国民議会の法案と法律のページ。",
+   "note": "国民議会の法案と法律のページ。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -61932,7 +61932,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -62028,7 +62028,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -62236,7 +62236,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -62332,7 +62332,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -62428,7 +62428,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -62444,7 +62444,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -62856,11 +62856,11 @@
    "ja": "議会議事録",
    "orig": "Hansard",
    "url": "https://www.palemene.ws/parliament-business/daily-hansard/",
-   "note": "立法議会。自動では開けない。",
+   "note": "立法議会。自動では開けない。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -62892,7 +62892,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -64568,11 +64568,11 @@
    "ja": "裁判所 事件と判決",
    "orig": "Cases & Judgments",
    "url": "http://www.palausupremecourt.net/upload-1.cshtml",
-   "note": "",
+   "note": "確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -64700,7 +64700,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -65260,7 +65260,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -65308,7 +65308,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -65388,7 +65388,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -66028,7 +66028,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語・カナック諸語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -66108,7 +66108,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語・カナック諸語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -66460,7 +66460,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語・タヒチ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -66476,7 +66476,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語・タヒチ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -66492,7 +66492,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語・タヒチ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -66552,11 +66552,11 @@
    "ja": "環境法典",
    "orig": "Code de l'environnement",
    "url": "https://www.service-public.pf/diren/partager/code/",
-   "note": "環境局。",
+   "note": "環境局。確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語・タヒチ語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -66568,11 +66568,11 @@
    "ja": "商事・会社・競争に関する法令の一覧",
    "orig": "Droit commercial, sociétés, concurrence et relations entre professionnels",
    "url": "https://www.service-public.pf/dgae/reglementations/textes-reglementaires/droit-commercial-societes-concurrence-et-relations-entre-professionnels/",
-   "note": "経済総局。",
+   "note": "経済総局。確認日には自動の閲覧を受け付けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語・タヒチ語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -67180,7 +67180,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -67372,7 +67372,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -67436,7 +67436,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -67804,7 +67804,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "アラビア語・英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -68156,7 +68156,7 @@
    "off": "国際機関",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -68236,7 +68236,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -68252,7 +68252,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -69548,7 +69548,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -69580,7 +69580,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -70780,7 +70780,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -71052,7 +71052,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -71292,7 +71292,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -71916,7 +71916,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -71932,7 +71932,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -72860,7 +72860,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -72876,7 +72876,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -76988,7 +76988,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -77004,7 +77004,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -77404,7 +77404,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -77420,7 +77420,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -77772,7 +77772,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -77788,7 +77788,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -78604,7 +78604,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -78748,7 +78748,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -79772,7 +79772,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -79900,7 +79900,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -79976,11 +79976,11 @@
    "ja": "会社規則（商工省）",
    "orig": "Company Regulation",
    "url": "https://moci.gov.so/wp-content/uploads/2024/08/Company-Regulation-2.pdf",
-   "note": "",
+   "note": "確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -80012,7 +80012,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -80124,7 +80124,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -80492,7 +80492,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -80572,7 +80572,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -82716,7 +82716,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -82732,7 +82732,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -83532,7 +83532,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -83548,7 +83548,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -83612,7 +83612,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -83804,7 +83804,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -85100,7 +85100,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ドイツ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -85212,7 +85212,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ドイツ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -85228,7 +85228,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ドイツ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -85372,7 +85372,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語、オランダ語、ドイツ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -85388,7 +85388,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語、オランダ語、ドイツ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -85420,7 +85420,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -85612,7 +85612,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "オランダ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -85628,7 +85628,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "オランダ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -85852,7 +85852,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語（ほかにドイツ語、ルクセンブルク語）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -85868,7 +85868,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語（ほかにドイツ語、ルクセンブルク語）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -86252,7 +86252,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ノルウェー語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -86540,7 +86540,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -86588,7 +86588,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -86600,11 +86600,11 @@
    "ja": "裁判所の判決案内（英語）",
    "orig": "Judgements – Tuomioistuinlaitos",
    "url": "https://tuomioistuimet.fi/en/index/ratkaisut.html",
-   "note": "",
+   "note": "確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -87276,7 +87276,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語、オランダ語、ドイツ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -87324,7 +87324,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "オランダ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -87416,11 +87416,11 @@
    "ja": "データ保護の国内法の案内",
    "orig": "Droit luxembourgeois – CNPD",
    "url": "https://cnpd.public.lu/fr/legislation/droit-lux.html",
-   "note": "",
+   "note": "確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語（ほかにドイツ語、ルクセンブルク語）",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -87820,7 +87820,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -87916,7 +87916,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -88716,7 +88716,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "ギリシャ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -88732,7 +88732,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "ギリシャ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -88748,7 +88748,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ギリシャ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -88764,7 +88764,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -88876,7 +88876,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ギリシャ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -88972,7 +88972,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ギリシャ語（憲法上はトルコ語も）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -89004,7 +89004,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -89324,7 +89324,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "マルタ語、英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -89612,7 +89612,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "フランス語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -90140,7 +90140,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -90508,7 +90508,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "カタルーニャ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -90556,7 +90556,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "カタルーニャ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -90604,7 +90604,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "カタルーニャ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -91276,7 +91276,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "チェコ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -91324,7 +91324,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "チェコ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -91484,7 +91484,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スロバキア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -91500,7 +91500,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スロバキア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -91564,7 +91564,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ハンガリー語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -92124,7 +92124,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スロベニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -92348,7 +92348,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -92508,7 +92508,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "セルビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -92524,7 +92524,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "セルビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -92540,7 +92540,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "セルビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -92652,7 +92652,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -92684,7 +92684,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "マケドニア語（アルバニア語も公用）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -92892,7 +92892,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "チェコ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -92940,7 +92940,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "チェコ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -93068,7 +93068,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -93100,7 +93100,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -93388,7 +93388,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "ブルガリア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -93404,7 +93404,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ブルガリア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -93420,7 +93420,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ブルガリア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -93468,7 +93468,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ブルガリア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -93532,7 +93532,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スロベニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -93900,7 +93900,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "セルビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -93996,7 +93996,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ボスニア語、セルビア語、クロアチア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94044,7 +94044,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ボスニア語、セルビア語、クロアチア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94060,7 +94060,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ボスニア語、セルビア語、クロアチア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94092,7 +94092,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ボスニア語、セルビア語、クロアチア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94108,7 +94108,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ボスニア語、セルビア語、クロアチア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94124,7 +94124,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ボスニア語、セルビア語、クロアチア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94236,7 +94236,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "マケドニア語（アルバニア語も公用）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94252,7 +94252,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "マケドニア語（アルバニア語も公用）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94284,7 +94284,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "マケドニア語（アルバニア語も公用）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94332,7 +94332,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "マケドニア語（アルバニア語も公用）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94364,7 +94364,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "マケドニア語（アルバニア語も公用）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94396,7 +94396,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "マケドニア語（アルバニア語も公用）",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94444,7 +94444,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アルバニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94460,7 +94460,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アルバニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94508,7 +94508,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アルバニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94652,7 +94652,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "アルバニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94876,7 +94876,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -94924,7 +94924,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "エストニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -94940,7 +94940,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -94956,7 +94956,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -95180,7 +95180,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ラトビア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -95532,7 +95532,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ルーマニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -95900,7 +95900,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -96076,7 +96076,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -96092,7 +96092,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -96108,7 +96108,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -96133,13 +96133,13 @@
    "j": "ua",
    "sec": "acts",
    "field": "憲法",
-   "ja": "憲法（英訳、2019年までの改正）",
-   "orig": "Constitution of Ukraine",
-   "url": "https://ccu.gov.ua/sites/default/files/constitution_2019_eng.pdf",
-   "note": "憲法裁判所の掲載。2019年2月7日の改正までを反映。",
+   "ja": "憲法（254к/96-ВР）",
+   "orig": "Конституція України",
+   "url": "https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80",
+   "note": "2019年までの改正を反映した現行版。頁内に英語版（ENG）への切替がある。",
    "off": "公式",
    "fee": "無料",
-   "lang": "英語",
+   "lang": "ウクライナ語",
    "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
@@ -96321,22 +96321,6 @@
    "top": 0
   },
   {
-   "id": "ua-5013",
-   "j": "ua",
-   "sec": "case",
-   "field": "",
-   "ja": "憲法裁判所の決定（英語）",
-   "orig": "Decisions of the Constitutional Court",
-   "url": "https://ccu.gov.ua/en/docs/282",
-   "note": "",
-   "off": "公式",
-   "fee": "無料",
-   "lang": "英語",
-   "status": "題名で照合",
-   "checked": "2026-12-25",
-   "top": 0
-  },
-  {
    "id": "ua-5014",
    "j": "ua",
    "sec": "leg",
@@ -96375,12 +96359,12 @@
    "field": "",
    "ja": "最高裁判所",
    "orig": "Верховний Суд",
-   "url": "https://court.gov.ua/supreme/",
+   "url": "https://supreme.court.gov.ua/supreme/",
    "note": "",
    "off": "公式",
    "fee": "無料",
    "lang": "ウクライナ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -96556,7 +96540,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -96572,7 +96556,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アゼルバイジャン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -96604,7 +96588,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -96732,7 +96716,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -96972,7 +96956,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "モンテネグロ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -97004,7 +96988,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "モンテネグロ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -97016,11 +97000,11 @@
    "ja": "憲法裁判所 新しい決定",
    "orig": "Nove odluke",
    "url": "https://www.ustavnisud.me/ustavnisud/objave_spisak/blog/8/nove-odluke",
-   "note": "自動閲覧ではエラーで開けず（2026-12-25）。",
+   "note": "自動閲覧ではエラーで開けず（2026-12-25）。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "モンテネグロ語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -97052,7 +97036,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "モンテネグロ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -97260,7 +97244,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "リトアニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -97340,7 +97324,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "ルーマニア語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -97964,7 +97948,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アゼルバイジャン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -97996,7 +97980,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "アゼルバイジャン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -98588,7 +98572,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -98844,7 +98828,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -98860,7 +98844,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -98924,7 +98908,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -98988,7 +98972,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -99020,7 +99004,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -99180,7 +99164,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -99308,7 +99292,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語・グアラニー語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -99580,7 +99564,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -101100,7 +101084,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -101116,7 +101100,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -101436,7 +101420,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -101452,7 +101436,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -101528,11 +101512,11 @@
    "ja": "裁判所 最近の判決",
    "orig": "Recent Judgments Archive",
    "url": "https://www.ttlawcourts.org/index.php/recent-judgments-archive/archive/Itemid?itemid=+&start=390",
-   "note": "自動閲覧ではエラーで開けず（2026-12-25）。",
+   "note": "自動閲覧ではエラーで開けず（2026-12-25）。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -101576,11 +101560,11 @@
    "ja": "司法府の図書館",
    "orig": "Judiciary Law Library",
    "url": "https://www.ttlawcourts.org/index.php/law-library/search-librarys-holdings",
-   "note": "",
+   "note": "確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -103692,7 +103676,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -103708,7 +103692,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -104172,7 +104156,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -104188,7 +104172,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -104668,7 +104652,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -104684,7 +104668,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -104968,11 +104952,11 @@
    "ja": "判例の案内",
    "orig": "Jurisprudencia",
    "url": "https://cij.poder-judicial.go.cr/index.php/jurisprudencia",
-   "note": "",
+   "note": "確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -105500,7 +105484,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "フランス語・ハイチ語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -105516,7 +105500,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -105532,7 +105516,7 @@
    "off": "非公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -106136,11 +106120,11 @@
    "ja": "個人データの取扱いにおける人の保護に関する法律（8968号）",
    "orig": "Ley de Protección de la Persona frente al tratamiento de sus datos personales",
    "url": "https://cij.poder-judicial.go.cr/index.php/component/phocadownload/category/5-proteccion-de-datos?download=21%3Aley-8968-proteccin-de-la-persona-frente-al-tratamiento-de-sus-datos-personales",
-   "note": "司法府の法情報センターの掲載。",
+   "note": "司法府の法情報センターの掲載。確認日にはこの頁を開けなかった。",
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "要手動確認",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -106636,7 +106620,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -106652,7 +106636,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -106700,7 +106684,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "スペイン語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -107244,7 +107228,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -107676,7 +107660,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 1
   },
@@ -107692,7 +107676,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -109132,7 +109116,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -109212,7 +109196,7 @@
    "off": "公式",
    "fee": "無料",
    "lang": "英語",
-   "status": "題名で照合",
+   "status": "確認済み",
    "checked": "2026-12-25",
    "top": 0
   },
@@ -110065,7 +110049,7 @@
    "top": 0
   },
   {
-   "id": "bw-5870",
+   "id": "bw-5869",
    "j": "bw",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -110081,7 +110065,7 @@
    "top": 0
   },
   {
-   "id": "bw-5871",
+   "id": "bw-5870",
    "j": "bw",
    "sec": "acts",
    "field": "外国人法",
@@ -110097,7 +110081,7 @@
    "top": 0
   },
   {
-   "id": "bw-5872",
+   "id": "bw-5871",
    "j": "bw",
    "sec": "acts",
    "field": "外国人法",
@@ -110113,7 +110097,7 @@
    "top": 0
   },
   {
-   "id": "bw-5873",
+   "id": "bw-5872",
    "j": "bw",
    "sec": "acts",
    "field": "消費者",
@@ -110129,7 +110113,7 @@
    "top": 0
   },
   {
-   "id": "bw-5874",
+   "id": "bw-5873",
    "j": "bw",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -110145,7 +110129,7 @@
    "top": 0
   },
   {
-   "id": "bw-5875",
+   "id": "bw-5874",
    "j": "bw",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -110161,7 +110145,7 @@
    "top": 0
   },
   {
-   "id": "bw-5876",
+   "id": "bw-5875",
    "j": "bw",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -110177,7 +110161,7 @@
    "top": 0
   },
   {
-   "id": "bw-5877",
+   "id": "bw-5876",
    "j": "bw",
    "sec": "acts",
    "field": "知的財産",
@@ -110193,7 +110177,7 @@
    "top": 0
   },
   {
-   "id": "bw-5878",
+   "id": "bw-5877",
    "j": "bw",
    "sec": "acts",
    "field": "労働",
@@ -110209,7 +110193,7 @@
    "top": 0
   },
   {
-   "id": "bw-5879",
+   "id": "bw-5878",
    "j": "bw",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110225,7 +110209,7 @@
    "top": 0
   },
   {
-   "id": "bw-5880",
+   "id": "bw-5879",
    "j": "bw",
    "sec": "acts",
    "field": "契約・債務",
@@ -110241,7 +110225,7 @@
    "top": 0
   },
   {
-   "id": "bw-5881",
+   "id": "bw-5880",
    "j": "bw",
    "sec": "acts",
    "field": "憲法",
@@ -110257,7 +110241,7 @@
    "top": 0
   },
   {
-   "id": "nc-5882",
+   "id": "nc-5881",
    "j": "nc",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110273,7 +110257,7 @@
    "top": 0
   },
   {
-   "id": "nc-5883",
+   "id": "nc-5882",
    "j": "nc",
    "sec": "acts",
    "field": "消費者",
@@ -110289,7 +110273,7 @@
    "top": 0
   },
   {
-   "id": "nc-5884",
+   "id": "nc-5883",
    "j": "nc",
    "sec": "acts",
    "field": "知的財産",
@@ -110305,7 +110289,7 @@
    "top": 0
   },
   {
-   "id": "ck-5885",
+   "id": "ck-5884",
    "j": "ck",
    "sec": "acts",
    "field": "商法・会社",
@@ -110321,7 +110305,7 @@
    "top": 0
   },
   {
-   "id": "ck-5886",
+   "id": "ck-5885",
    "j": "ck",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110337,7 +110321,7 @@
    "top": 0
   },
   {
-   "id": "ck-5887",
+   "id": "ck-5886",
    "j": "ck",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110353,7 +110337,7 @@
    "top": 0
   },
   {
-   "id": "ck-5888",
+   "id": "ck-5887",
    "j": "ck",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110369,7 +110353,7 @@
    "top": 0
   },
   {
-   "id": "ck-5889",
+   "id": "ck-5888",
    "j": "ck",
    "sec": "acts",
    "field": "刑法",
@@ -110385,7 +110369,7 @@
    "top": 0
   },
   {
-   "id": "ck-5890",
+   "id": "ck-5889",
    "j": "ck",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -110401,7 +110385,7 @@
    "top": 0
   },
   {
-   "id": "ck-5891",
+   "id": "ck-5890",
    "j": "ck",
    "sec": "acts",
    "field": "民事訴訟",
@@ -110417,7 +110401,7 @@
    "top": 0
   },
   {
-   "id": "ck-5892",
+   "id": "ck-5891",
    "j": "ck",
    "sec": "acts",
    "field": "執行・倒産",
@@ -110433,7 +110417,7 @@
    "top": 0
   },
   {
-   "id": "ck-5893",
+   "id": "ck-5892",
    "j": "ck",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -110449,7 +110433,7 @@
    "top": 0
   },
   {
-   "id": "ck-5894",
+   "id": "ck-5893",
    "j": "ck",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -110465,7 +110449,7 @@
    "top": 0
   },
   {
-   "id": "ck-5895",
+   "id": "ck-5894",
    "j": "ck",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -110481,7 +110465,7 @@
    "top": 0
   },
   {
-   "id": "ck-5896",
+   "id": "ck-5895",
    "j": "ck",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -110497,7 +110481,7 @@
    "top": 0
   },
   {
-   "id": "ck-5897",
+   "id": "ck-5896",
    "j": "ck",
    "sec": "acts",
    "field": "労働",
@@ -110513,7 +110497,7 @@
    "top": 0
   },
   {
-   "id": "ck-5898",
+   "id": "ck-5897",
    "j": "ck",
    "sec": "acts",
    "field": "消費者",
@@ -110529,7 +110513,7 @@
    "top": 0
   },
   {
-   "id": "ck-5899",
+   "id": "ck-5898",
    "j": "ck",
    "sec": "acts",
    "field": "消費者",
@@ -110545,7 +110529,7 @@
    "top": 0
   },
   {
-   "id": "ck-5900",
+   "id": "ck-5899",
    "j": "ck",
    "sec": "acts",
    "field": "競争",
@@ -110561,7 +110545,7 @@
    "top": 0
   },
   {
-   "id": "ck-5901",
+   "id": "ck-5900",
    "j": "ck",
    "sec": "acts",
    "field": "知的財産",
@@ -110577,7 +110561,7 @@
    "top": 0
   },
   {
-   "id": "ck-5902",
+   "id": "ck-5901",
    "j": "ck",
    "sec": "acts",
    "field": "外国人法",
@@ -110593,7 +110577,7 @@
    "top": 0
   },
   {
-   "id": "nu-5903",
+   "id": "nu-5902",
    "j": "nu",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110609,7 +110593,7 @@
    "top": 0
   },
   {
-   "id": "nu-5904",
+   "id": "nu-5903",
    "j": "nu",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110625,7 +110609,7 @@
    "top": 0
   },
   {
-   "id": "nu-5905",
+   "id": "nu-5904",
    "j": "nu",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110641,7 +110625,7 @@
    "top": 0
   },
   {
-   "id": "nu-5906",
+   "id": "nu-5905",
    "j": "nu",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110657,7 +110641,7 @@
    "top": 0
   },
   {
-   "id": "nu-5907",
+   "id": "nu-5906",
    "j": "nu",
    "sec": "acts",
    "field": "契約・債務",
@@ -110673,7 +110657,7 @@
    "top": 0
   },
   {
-   "id": "nu-5908",
+   "id": "nu-5907",
    "j": "nu",
    "sec": "acts",
    "field": "契約・債務",
@@ -110689,7 +110673,7 @@
    "top": 0
   },
   {
-   "id": "nu-5909",
+   "id": "nu-5908",
    "j": "nu",
    "sec": "acts",
    "field": "商法・会社",
@@ -110705,7 +110689,7 @@
    "top": 0
   },
   {
-   "id": "nu-5910",
+   "id": "nu-5909",
    "j": "nu",
    "sec": "acts",
    "field": "民事訴訟",
@@ -110721,7 +110705,7 @@
    "top": 0
   },
   {
-   "id": "nu-5911",
+   "id": "nu-5910",
    "j": "nu",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -110737,7 +110721,7 @@
    "top": 0
   },
   {
-   "id": "nu-5912",
+   "id": "nu-5911",
    "j": "nu",
    "sec": "acts",
    "field": "外国人法",
@@ -110753,7 +110737,7 @@
    "top": 0
   },
   {
-   "id": "tk-5913",
+   "id": "tk-5912",
    "j": "tk",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110769,7 +110753,7 @@
    "top": 0
   },
   {
-   "id": "tk-5914",
+   "id": "tk-5913",
    "j": "tk",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110785,7 +110769,7 @@
    "top": 0
   },
   {
-   "id": "tk-5915",
+   "id": "tk-5914",
    "j": "tk",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110801,7 +110785,7 @@
    "top": 0
   },
   {
-   "id": "tk-5916",
+   "id": "tk-5915",
    "j": "tk",
    "sec": "acts",
    "field": "契約・債務",
@@ -110817,7 +110801,7 @@
    "top": 0
   },
   {
-   "id": "tk-5917",
+   "id": "tk-5916",
    "j": "tk",
    "sec": "acts",
    "field": "商法・会社",
@@ -110833,7 +110817,7 @@
    "top": 0
   },
   {
-   "id": "tk-5918",
+   "id": "tk-5917",
    "j": "tk",
    "sec": "acts",
    "field": "民事訴訟",
@@ -110849,10 +110833,26 @@
    "top": 0
   },
   {
-   "id": "tk-5919",
+   "id": "tk-5918",
    "j": "tk",
    "sec": "acts",
    "field": "刑法",
+   "ja": "犯罪・手続・証拠規則（2003年）",
+   "orig": "Crimes, Procedure and Evidence Rules 2003",
+   "url": "https://www.paclii.org/tk/legis/consol_act_2016/cpaer2003302/",
+   "note": "2016年版の法令集による。",
+   "off": "非公式",
+   "fee": "無料",
+   "lang": "英語",
+   "status": "確認済み",
+   "checked": "2026-12-25",
+   "top": 0
+  },
+  {
+   "id": "tk-5919",
+   "j": "tk",
+   "sec": "acts",
+   "field": "刑事訴訟",
    "ja": "犯罪・手続・証拠規則（2003年）",
    "orig": "Crimes, Procedure and Evidence Rules 2003",
    "url": "https://www.paclii.org/tk/legis/consol_act_2016/cpaer2003302/",
@@ -110868,22 +110868,6 @@
    "id": "tk-5920",
    "j": "tk",
    "sec": "acts",
-   "field": "刑事訴訟",
-   "ja": "犯罪・手続・証拠規則（2003年）",
-   "orig": "Crimes, Procedure and Evidence Rules 2003",
-   "url": "https://www.paclii.org/tk/legis/consol_act_2016/cpaer2003302/",
-   "note": "2016年版の法令集による。",
-   "off": "非公式",
-   "fee": "無料",
-   "lang": "英語",
-   "status": "確認済み",
-   "checked": "2026-12-25",
-   "top": 0
-  },
-  {
-   "id": "tk-5921",
-   "j": "tk",
-   "sec": "acts",
    "field": "外国人法",
    "ja": "出入国規則（1991年）",
    "orig": "Immigration Rules 1991",
@@ -110897,7 +110881,7 @@
    "top": 0
   },
   {
-   "id": "ki-5922",
+   "id": "ki-5921",
    "j": "ki",
    "sec": "acts",
    "field": "商法・会社",
@@ -110913,7 +110897,7 @@
    "top": 0
   },
   {
-   "id": "ki-5923",
+   "id": "ki-5922",
    "j": "ki",
    "sec": "acts",
    "field": "民事訴訟",
@@ -110929,7 +110913,7 @@
    "top": 0
   },
   {
-   "id": "ki-5924",
+   "id": "ki-5923",
    "j": "ki",
    "sec": "acts",
    "field": "外国人法",
@@ -110945,7 +110929,7 @@
    "top": 0
   },
   {
-   "id": "ki-5925",
+   "id": "ki-5924",
    "j": "ki",
    "sec": "acts",
    "field": "知的財産",
@@ -110961,7 +110945,7 @@
    "top": 0
   },
   {
-   "id": "ki-5926",
+   "id": "ki-5925",
    "j": "ki",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110977,7 +110961,7 @@
    "top": 0
   },
   {
-   "id": "ki-5927",
+   "id": "ki-5926",
    "j": "ki",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -110993,7 +110977,7 @@
    "top": 0
   },
   {
-   "id": "ki-5928",
+   "id": "ki-5927",
    "j": "ki",
    "sec": "acts",
    "field": "刑法",
@@ -111009,7 +110993,7 @@
    "top": 0
   },
   {
-   "id": "ki-5929",
+   "id": "ki-5928",
    "j": "ki",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -111025,7 +111009,7 @@
    "top": 0
   },
   {
-   "id": "ki-5930",
+   "id": "ki-5929",
    "j": "ki",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -111041,7 +111025,7 @@
    "top": 0
   },
   {
-   "id": "ki-5931",
+   "id": "ki-5930",
    "j": "ki",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -111057,7 +111041,7 @@
    "top": 0
   },
   {
-   "id": "sb-5932",
+   "id": "sb-5931",
    "j": "sb",
    "sec": "acts",
    "field": "民事訴訟",
@@ -111073,7 +111057,7 @@
    "top": 0
   },
   {
-   "id": "sb-5933",
+   "id": "sb-5932",
    "j": "sb",
    "sec": "acts",
    "field": "執行・倒産",
@@ -111089,7 +111073,7 @@
    "top": 0
   },
   {
-   "id": "sb-5934",
+   "id": "sb-5933",
    "j": "sb",
    "sec": "acts",
    "field": "執行・倒産",
@@ -111105,7 +111089,7 @@
    "top": 0
   },
   {
-   "id": "sb-5935",
+   "id": "sb-5934",
    "j": "sb",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -111121,7 +111105,7 @@
    "top": 0
   },
   {
-   "id": "sb-5936",
+   "id": "sb-5935",
    "j": "sb",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111137,7 +111121,7 @@
    "top": 0
   },
   {
-   "id": "sb-5937",
+   "id": "sb-5936",
    "j": "sb",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -111153,7 +111137,7 @@
    "top": 0
   },
   {
-   "id": "sb-5938",
+   "id": "sb-5937",
    "j": "sb",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -111169,7 +111153,7 @@
    "top": 0
   },
   {
-   "id": "sb-5939",
+   "id": "sb-5938",
    "j": "sb",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -111185,7 +111169,7 @@
    "top": 0
   },
   {
-   "id": "sb-5940",
+   "id": "sb-5939",
    "j": "sb",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -111201,7 +111185,7 @@
    "top": 0
   },
   {
-   "id": "sb-5941",
+   "id": "sb-5940",
    "j": "sb",
    "sec": "acts",
    "field": "労働",
@@ -111217,7 +111201,7 @@
    "top": 0
   },
   {
-   "id": "sb-5942",
+   "id": "sb-5941",
    "j": "sb",
    "sec": "acts",
    "field": "消費者",
@@ -111233,7 +111217,7 @@
    "top": 0
   },
   {
-   "id": "sb-5943",
+   "id": "sb-5942",
    "j": "sb",
    "sec": "acts",
    "field": "外国人法",
@@ -111249,7 +111233,7 @@
    "top": 0
   },
   {
-   "id": "vu-5944",
+   "id": "vu-5943",
    "j": "vu",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111265,7 +111249,7 @@
    "top": 0
   },
   {
-   "id": "vu-5945",
+   "id": "vu-5944",
    "j": "vu",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111281,7 +111265,7 @@
    "top": 0
   },
   {
-   "id": "vu-5946",
+   "id": "vu-5945",
    "j": "vu",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111297,7 +111281,7 @@
    "top": 0
   },
   {
-   "id": "vu-5947",
+   "id": "vu-5946",
    "j": "vu",
    "sec": "acts",
    "field": "商法・会社",
@@ -111313,7 +111297,7 @@
    "top": 0
   },
   {
-   "id": "vu-5948",
+   "id": "vu-5947",
    "j": "vu",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -111329,7 +111313,7 @@
    "top": 0
   },
   {
-   "id": "vu-5949",
+   "id": "vu-5948",
    "j": "vu",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -111345,7 +111329,7 @@
    "top": 0
   },
   {
-   "id": "vu-5950",
+   "id": "vu-5949",
    "j": "vu",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -111361,7 +111345,7 @@
    "top": 0
   },
   {
-   "id": "vu-5951",
+   "id": "vu-5950",
    "j": "vu",
    "sec": "acts",
    "field": "労働",
@@ -111377,7 +111361,7 @@
    "top": 0
   },
   {
-   "id": "vu-5952",
+   "id": "vu-5951",
    "j": "vu",
    "sec": "acts",
    "field": "外国人法",
@@ -111393,7 +111377,7 @@
    "top": 0
   },
   {
-   "id": "vu-5953",
+   "id": "vu-5952",
    "j": "vu",
    "sec": "acts",
    "field": "執行・倒産",
@@ -111409,7 +111393,7 @@
    "top": 0
   },
   {
-   "id": "vu-5954",
+   "id": "vu-5953",
    "j": "vu",
    "sec": "acts",
    "field": "外国人法",
@@ -111425,7 +111409,7 @@
    "top": 0
   },
   {
-   "id": "nr-5955",
+   "id": "nr-5954",
    "j": "nr",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111441,7 +111425,7 @@
    "top": 0
   },
   {
-   "id": "nr-5956",
+   "id": "nr-5955",
    "j": "nr",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111457,7 +111441,7 @@
    "top": 0
   },
   {
-   "id": "nr-5957",
+   "id": "nr-5956",
    "j": "nr",
    "sec": "acts",
    "field": "商法・会社",
@@ -111473,7 +111457,7 @@
    "top": 0
   },
   {
-   "id": "nr-5958",
+   "id": "nr-5957",
    "j": "nr",
    "sec": "acts",
    "field": "刑法",
@@ -111489,7 +111473,7 @@
    "top": 0
   },
   {
-   "id": "nr-5959",
+   "id": "nr-5958",
    "j": "nr",
    "sec": "acts",
    "field": "民事訴訟",
@@ -111505,7 +111489,7 @@
    "top": 0
   },
   {
-   "id": "nr-5960",
+   "id": "nr-5959",
    "j": "nr",
    "sec": "acts",
    "field": "執行・倒産",
@@ -111521,7 +111505,7 @@
    "top": 0
   },
   {
-   "id": "nr-5961",
+   "id": "nr-5960",
    "j": "nr",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -111537,7 +111521,7 @@
    "top": 0
   },
   {
-   "id": "nr-5962",
+   "id": "nr-5961",
    "j": "nr",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -111553,7 +111537,7 @@
    "top": 0
   },
   {
-   "id": "nr-5963",
+   "id": "nr-5962",
    "j": "nr",
    "sec": "acts",
    "field": "消費者",
@@ -111569,7 +111553,7 @@
    "top": 0
   },
   {
-   "id": "nr-5964",
+   "id": "nr-5963",
    "j": "nr",
    "sec": "acts",
    "field": "知的財産",
@@ -111585,7 +111569,7 @@
    "top": 0
   },
   {
-   "id": "to-5965",
+   "id": "to-5964",
    "j": "to",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111601,7 +111585,7 @@
    "top": 0
   },
   {
-   "id": "to-5966",
+   "id": "to-5965",
    "j": "to",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111617,7 +111601,7 @@
    "top": 0
   },
   {
-   "id": "to-5967",
+   "id": "to-5966",
    "j": "to",
    "sec": "acts",
    "field": "民事訴訟",
@@ -111633,7 +111617,7 @@
    "top": 0
   },
   {
-   "id": "to-5968",
+   "id": "to-5967",
    "j": "to",
    "sec": "acts",
    "field": "刑法",
@@ -111649,7 +111633,7 @@
    "top": 0
   },
   {
-   "id": "to-5969",
+   "id": "to-5968",
    "j": "to",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -111665,7 +111649,7 @@
    "top": 0
   },
   {
-   "id": "to-5970",
+   "id": "to-5969",
    "j": "to",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -111681,7 +111665,7 @@
    "top": 0
   },
   {
-   "id": "to-5971",
+   "id": "to-5970",
    "j": "to",
    "sec": "acts",
    "field": "外国人法",
@@ -111697,7 +111681,7 @@
    "top": 0
   },
   {
-   "id": "to-5972",
+   "id": "to-5971",
    "j": "to",
    "sec": "acts",
    "field": "商法・会社",
@@ -111713,7 +111697,7 @@
    "top": 0
   },
   {
-   "id": "to-5973",
+   "id": "to-5972",
    "j": "to",
    "sec": "acts",
    "field": "執行・倒産",
@@ -111729,7 +111713,7 @@
    "top": 0
   },
   {
-   "id": "to-5974",
+   "id": "to-5973",
    "j": "to",
    "sec": "acts",
    "field": "消費者",
@@ -111745,7 +111729,7 @@
    "top": 0
   },
   {
-   "id": "to-5975",
+   "id": "to-5974",
    "j": "to",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111761,7 +111745,7 @@
    "top": 0
   },
   {
-   "id": "tv-5976",
+   "id": "tv-5975",
    "j": "tv",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111777,7 +111761,7 @@
    "top": 0
   },
   {
-   "id": "tv-5977",
+   "id": "tv-5976",
    "j": "tv",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111793,7 +111777,7 @@
    "top": 0
   },
   {
-   "id": "tv-5978",
+   "id": "tv-5977",
    "j": "tv",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111809,7 +111793,7 @@
    "top": 0
   },
   {
-   "id": "tv-5979",
+   "id": "tv-5978",
    "j": "tv",
    "sec": "acts",
    "field": "商法・会社",
@@ -111825,7 +111809,7 @@
    "top": 0
   },
   {
-   "id": "tv-5980",
+   "id": "tv-5979",
    "j": "tv",
    "sec": "acts",
    "field": "執行・倒産",
@@ -111841,7 +111825,7 @@
    "top": 0
   },
   {
-   "id": "tv-5981",
+   "id": "tv-5980",
    "j": "tv",
    "sec": "acts",
    "field": "民事訴訟",
@@ -111857,7 +111841,7 @@
    "top": 0
   },
   {
-   "id": "tv-5982",
+   "id": "tv-5981",
    "j": "tv",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -111873,7 +111857,7 @@
    "top": 0
   },
   {
-   "id": "tv-5983",
+   "id": "tv-5982",
    "j": "tv",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -111889,7 +111873,7 @@
    "top": 0
   },
   {
-   "id": "tv-5984",
+   "id": "tv-5983",
    "j": "tv",
    "sec": "acts",
    "field": "労働",
@@ -111905,7 +111889,7 @@
    "top": 0
   },
   {
-   "id": "tv-5985",
+   "id": "tv-5984",
    "j": "tv",
    "sec": "acts",
    "field": "知的財産",
@@ -111921,7 +111905,7 @@
    "top": 0
   },
   {
-   "id": "tv-5986",
+   "id": "tv-5985",
    "j": "tv",
    "sec": "acts",
    "field": "外国人法",
@@ -111937,7 +111921,7 @@
    "top": 0
   },
   {
-   "id": "fj-5987",
+   "id": "fj-5986",
    "j": "fj",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -111953,7 +111937,7 @@
    "top": 0
   },
   {
-   "id": "fj-5988",
+   "id": "fj-5987",
    "j": "fj",
    "sec": "acts",
    "field": "商法・会社",
@@ -111969,7 +111953,7 @@
    "top": 0
   },
   {
-   "id": "fj-5989",
+   "id": "fj-5988",
    "j": "fj",
    "sec": "acts",
    "field": "執行・倒産",
@@ -111985,7 +111969,7 @@
    "top": 0
   },
   {
-   "id": "fj-5990",
+   "id": "fj-5989",
    "j": "fj",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -112001,7 +111985,7 @@
    "top": 0
   },
   {
-   "id": "fj-5991",
+   "id": "fj-5990",
    "j": "fj",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -112017,7 +112001,7 @@
    "top": 0
   },
   {
-   "id": "fj-5992",
+   "id": "fj-5991",
    "j": "fj",
    "sec": "acts",
    "field": "労働",
@@ -112033,7 +112017,7 @@
    "top": 0
   },
   {
-   "id": "fj-5993",
+   "id": "fj-5992",
    "j": "fj",
    "sec": "acts",
    "field": "知的財産",
@@ -112049,7 +112033,7 @@
    "top": 0
   },
   {
-   "id": "fj-5994",
+   "id": "fj-5993",
    "j": "fj",
    "sec": "acts",
    "field": "知的財産",
@@ -112065,7 +112049,7 @@
    "top": 0
   },
   {
-   "id": "fj-5995",
+   "id": "fj-5994",
    "j": "fj",
    "sec": "acts",
    "field": "知的財産",
@@ -112081,7 +112065,7 @@
    "top": 0
   },
   {
-   "id": "fj-5996",
+   "id": "fj-5995",
    "j": "fj",
    "sec": "acts",
    "field": "外国人法",
@@ -112097,7 +112081,7 @@
    "top": 0
   },
   {
-   "id": "pg-5997",
+   "id": "pg-5996",
    "j": "pg",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -112113,7 +112097,7 @@
    "top": 0
   },
   {
-   "id": "pg-5998",
+   "id": "pg-5997",
    "j": "pg",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -112129,7 +112113,7 @@
    "top": 0
   },
   {
-   "id": "pg-5999",
+   "id": "pg-5998",
    "j": "pg",
    "sec": "acts",
    "field": "契約・債務",
@@ -112145,7 +112129,7 @@
    "top": 0
   },
   {
-   "id": "pg-6000",
+   "id": "pg-5999",
    "j": "pg",
    "sec": "acts",
    "field": "商法・会社",
@@ -112161,7 +112145,7 @@
    "top": 0
   },
   {
-   "id": "pg-6001",
+   "id": "pg-6000",
    "j": "pg",
    "sec": "acts",
    "field": "執行・倒産",
@@ -112177,7 +112161,7 @@
    "top": 0
   },
   {
-   "id": "pg-6002",
+   "id": "pg-6001",
    "j": "pg",
    "sec": "acts",
    "field": "刑法",
@@ -112193,7 +112177,7 @@
    "top": 0
   },
   {
-   "id": "pg-6003",
+   "id": "pg-6002",
    "j": "pg",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -112209,7 +112193,7 @@
    "top": 0
   },
   {
-   "id": "pg-6004",
+   "id": "pg-6003",
    "j": "pg",
    "sec": "acts",
    "field": "労働",
@@ -112225,7 +112209,7 @@
    "top": 0
   },
   {
-   "id": "pg-6005",
+   "id": "pg-6004",
    "j": "pg",
    "sec": "acts",
    "field": "知的財産",
@@ -112241,7 +112225,7 @@
    "top": 0
   },
   {
-   "id": "pg-6006",
+   "id": "pg-6005",
    "j": "pg",
    "sec": "acts",
    "field": "知的財産",
@@ -112257,7 +112241,7 @@
    "top": 0
   },
   {
-   "id": "pg-6007",
+   "id": "pg-6006",
    "j": "pg",
    "sec": "acts",
    "field": "外国人法",
@@ -112273,7 +112257,7 @@
    "top": 0
   },
   {
-   "id": "as-6008",
+   "id": "as-6007",
    "j": "as",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -112289,7 +112273,7 @@
    "top": 0
   },
   {
-   "id": "as-6009",
+   "id": "as-6008",
    "j": "as",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -112305,7 +112289,7 @@
    "top": 0
   },
   {
-   "id": "as-6010",
+   "id": "as-6009",
    "j": "as",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -112321,7 +112305,7 @@
    "top": 0
   },
   {
-   "id": "as-6011",
+   "id": "as-6010",
    "j": "as",
    "sec": "acts",
    "field": "商法・会社",
@@ -112337,10 +112321,26 @@
    "top": 0
   },
   {
-   "id": "as-6012",
+   "id": "as-6011",
    "j": "as",
    "sec": "acts",
    "field": "契約・債務",
+   "ja": "法典 第27編 商業・取引",
+   "orig": "Commerce and Trade [Title 27]",
+   "url": "https://www.paclii.org/as/legis/consol_act/cat126/",
+   "note": "注釈法典の収録版。",
+   "off": "非公式",
+   "fee": "無料",
+   "lang": "英語",
+   "status": "確認済み",
+   "checked": "2026-12-25",
+   "top": 0
+  },
+  {
+   "id": "as-6012",
+   "j": "as",
+   "sec": "acts",
+   "field": "消費者",
    "ja": "法典 第27編 商業・取引",
    "orig": "Commerce and Trade [Title 27]",
    "url": "https://www.paclii.org/as/legis/consol_act/cat126/",
@@ -112356,22 +112356,6 @@
    "id": "as-6013",
    "j": "as",
    "sec": "acts",
-   "field": "消費者",
-   "ja": "法典 第27編 商業・取引",
-   "orig": "Commerce and Trade [Title 27]",
-   "url": "https://www.paclii.org/as/legis/consol_act/cat126/",
-   "note": "注釈法典の収録版。",
-   "off": "非公式",
-   "fee": "無料",
-   "lang": "英語",
-   "status": "確認済み",
-   "checked": "2026-12-25",
-   "top": 0
-  },
-  {
-   "id": "as-6014",
-   "j": "as",
-   "sec": "acts",
    "field": "民事訴訟",
    "ja": "法典 第43編 民事の救済と手続",
    "orig": "Civil Remedies and Procedure [Title 43]",
@@ -112385,7 +112369,7 @@
    "top": 0
   },
   {
-   "id": "as-6015",
+   "id": "as-6014",
    "j": "as",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -112401,7 +112385,7 @@
    "top": 0
   },
   {
-   "id": "as-6016",
+   "id": "as-6015",
    "j": "as",
    "sec": "acts",
    "field": "労働",
@@ -112417,7 +112401,7 @@
    "top": 0
   },
   {
-   "id": "as-6017",
+   "id": "as-6016",
    "j": "as",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -112433,7 +112417,7 @@
    "top": 0
   },
   {
-   "id": "as-6018",
+   "id": "as-6017",
    "j": "as",
    "sec": "acts",
    "field": "外国人法",
@@ -112449,7 +112433,7 @@
    "top": 0
   },
   {
-   "id": "mh-6019",
+   "id": "mh-6018",
    "j": "mh",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -112465,7 +112449,7 @@
    "top": 0
   },
   {
-   "id": "mh-6020",
+   "id": "mh-6019",
    "j": "mh",
    "sec": "acts",
    "field": "契約・債務",
@@ -112481,7 +112465,7 @@
    "top": 0
   },
   {
-   "id": "mh-6021",
+   "id": "mh-6020",
    "j": "mh",
    "sec": "acts",
    "field": "商法・会社",
@@ -112497,7 +112481,7 @@
    "top": 0
   },
   {
-   "id": "mh-6022",
+   "id": "mh-6021",
    "j": "mh",
    "sec": "acts",
    "field": "民事訴訟",
@@ -112513,7 +112497,7 @@
    "top": 0
   },
   {
-   "id": "mh-6023",
+   "id": "mh-6022",
    "j": "mh",
    "sec": "acts",
    "field": "刑法",
@@ -112529,7 +112513,7 @@
    "top": 0
   },
   {
-   "id": "mh-6024",
+   "id": "mh-6023",
    "j": "mh",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -112545,7 +112529,7 @@
    "top": 0
   },
   {
-   "id": "mh-6025",
+   "id": "mh-6024",
    "j": "mh",
    "sec": "acts",
    "field": "消費者",
@@ -112561,7 +112545,7 @@
    "top": 0
   },
   {
-   "id": "mh-6026",
+   "id": "mh-6025",
    "j": "mh",
    "sec": "acts",
    "field": "外国人法",
@@ -112577,7 +112561,7 @@
    "top": 0
   },
   {
-   "id": "fm-6027",
+   "id": "fm-6026",
    "j": "fm",
    "sec": "acts",
    "field": "契約・債務",
@@ -112593,7 +112577,7 @@
    "top": 0
   },
   {
-   "id": "fm-6028",
+   "id": "fm-6027",
    "j": "fm",
    "sec": "acts",
    "field": "商法・会社",
@@ -112609,7 +112593,7 @@
    "top": 0
   },
   {
-   "id": "fm-6029",
+   "id": "fm-6028",
    "j": "fm",
    "sec": "acts",
    "field": "執行・倒産",
@@ -112625,7 +112609,7 @@
    "top": 0
   },
   {
-   "id": "fm-6030",
+   "id": "fm-6029",
    "j": "fm",
    "sec": "acts",
    "field": "刑法",
@@ -112641,7 +112625,7 @@
    "top": 0
   },
   {
-   "id": "pw-6031",
+   "id": "pw-6030",
    "j": "pw",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -112657,7 +112641,7 @@
    "top": 0
   },
   {
-   "id": "pw-6032",
+   "id": "pw-6031",
    "j": "pw",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -112673,10 +112657,26 @@
    "top": 0
   },
   {
-   "id": "pw-6033",
+   "id": "pw-6032",
    "j": "pw",
    "sec": "acts",
    "field": "商法・会社",
+   "ja": "法典 第12編 事業団体",
+   "orig": "Business Associations - Title 12",
+   "url": "https://www.paclii.org/pw/legis/consol_act/bat12293/",
+   "note": "国民法典の収録版。",
+   "off": "非公式",
+   "fee": "無料",
+   "lang": "英語",
+   "status": "確認済み",
+   "checked": "2026-12-25",
+   "top": 0
+  },
+  {
+   "id": "pw-6033",
+   "j": "pw",
+   "sec": "acts",
+   "field": "契約・債務",
    "ja": "法典 第12編 事業団体",
    "orig": "Business Associations - Title 12",
    "url": "https://www.paclii.org/pw/legis/consol_act/bat12293/",
@@ -112692,22 +112692,6 @@
    "id": "pw-6034",
    "j": "pw",
    "sec": "acts",
-   "field": "契約・債務",
-   "ja": "法典 第12編 事業団体",
-   "orig": "Business Associations - Title 12",
-   "url": "https://www.paclii.org/pw/legis/consol_act/bat12293/",
-   "note": "国民法典の収録版。",
-   "off": "非公式",
-   "fee": "無料",
-   "lang": "英語",
-   "status": "確認済み",
-   "checked": "2026-12-25",
-   "top": 0
-  },
-  {
-   "id": "pw-6035",
-   "j": "pw",
-   "sec": "acts",
    "field": "民事訴訟",
    "ja": "法典 第14編 民事手続・裁判外紛争解決",
    "orig": "Civil Proceedings and Alternative Dispute Resolution - Title 14",
@@ -112721,7 +112705,7 @@
    "top": 0
   },
   {
-   "id": "pw-6036",
+   "id": "pw-6035",
    "j": "pw",
    "sec": "acts",
    "field": "刑法",
@@ -112737,7 +112721,7 @@
    "top": 0
   },
   {
-   "id": "pw-6037",
+   "id": "pw-6036",
    "j": "pw",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -112753,7 +112737,7 @@
    "top": 0
   },
   {
-   "id": "pw-6038",
+   "id": "pw-6037",
    "j": "pw",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -112769,7 +112753,7 @@
    "top": 0
   },
   {
-   "id": "pw-6039",
+   "id": "pw-6038",
    "j": "pw",
    "sec": "acts",
    "field": "労働",
@@ -112785,7 +112769,7 @@
    "top": 0
   },
   {
-   "id": "ru-6040",
+   "id": "ru-6039",
    "j": "ru",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -112801,7 +112785,7 @@
    "top": 0
   },
   {
-   "id": "ru-6041",
+   "id": "ru-6040",
    "j": "ru",
    "sec": "acts",
    "field": "憲法",
@@ -112817,7 +112801,7 @@
    "top": 0
   },
   {
-   "id": "eg-6042",
+   "id": "eg-6041",
    "j": "eg",
    "sec": "acts",
    "field": "商法・会社",
@@ -112833,7 +112817,7 @@
    "top": 0
   },
   {
-   "id": "eg-6043",
+   "id": "eg-6042",
    "j": "eg",
    "sec": "acts",
    "field": "刑法",
@@ -112849,7 +112833,7 @@
    "top": 0
   },
   {
-   "id": "eg-6044",
+   "id": "eg-6043",
    "j": "eg",
    "sec": "acts",
    "field": "競争",
@@ -112865,7 +112849,7 @@
    "top": 0
   },
   {
-   "id": "eg-6045",
+   "id": "eg-6044",
    "j": "eg",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -112881,7 +112865,7 @@
    "top": 0
   },
   {
-   "id": "hk-6046",
+   "id": "hk-6045",
    "j": "hk",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -112897,7 +112881,7 @@
    "top": 0
   },
   {
-   "id": "hk-6047",
+   "id": "hk-6046",
    "j": "hk",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -112913,7 +112897,7 @@
    "top": 0
   },
   {
-   "id": "mo-6048",
+   "id": "mo-6047",
    "j": "mo",
    "sec": "acts",
    "field": "知的財産",
@@ -112929,7 +112913,7 @@
    "top": 0
   },
   {
-   "id": "mo-6049",
+   "id": "mo-6048",
    "j": "mo",
    "sec": "acts",
    "field": "知的財産",
@@ -112945,7 +112929,7 @@
    "top": 0
   },
   {
-   "id": "mn-6050",
+   "id": "mn-6049",
    "j": "mn",
    "sec": "acts",
    "field": "知的財産",
@@ -112961,7 +112945,7 @@
    "top": 0
   },
   {
-   "id": "mn-6051",
+   "id": "mn-6050",
    "j": "mn",
    "sec": "acts",
    "field": "知的財産",
@@ -112977,7 +112961,7 @@
    "top": 0
   },
   {
-   "id": "mn-6052",
+   "id": "mn-6051",
    "j": "mn",
    "sec": "acts",
    "field": "競争",
@@ -112993,7 +112977,7 @@
    "top": 0
   },
   {
-   "id": "mn-6053",
+   "id": "mn-6052",
    "j": "mn",
    "sec": "acts",
    "field": "消費者",
@@ -113009,7 +112993,7 @@
    "top": 0
   },
   {
-   "id": "kp-6054",
+   "id": "kp-6053",
    "j": "kp",
    "sec": "acts",
    "field": "知的財産",
@@ -113025,7 +113009,7 @@
    "top": 0
   },
   {
-   "id": "kp-6055",
+   "id": "kp-6054",
    "j": "kp",
    "sec": "acts",
    "field": "知的財産",
@@ -113041,7 +113025,7 @@
    "top": 0
   },
   {
-   "id": "kp-6056",
+   "id": "kp-6055",
    "j": "kp",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -113057,7 +113041,7 @@
    "top": 0
   },
   {
-   "id": "kp-6057",
+   "id": "kp-6056",
    "j": "kp",
    "sec": "acts",
    "field": "民事訴訟",
@@ -113073,7 +113057,7 @@
    "top": 0
   },
   {
-   "id": "bn-6058",
+   "id": "bn-6057",
    "j": "bn",
    "sec": "acts",
    "field": "知的財産",
@@ -113089,7 +113073,7 @@
    "top": 0
   },
   {
-   "id": "bn-6059",
+   "id": "bn-6058",
    "j": "bn",
    "sec": "acts",
    "field": "知的財産",
@@ -113105,7 +113089,7 @@
    "top": 0
   },
   {
-   "id": "my-6060",
+   "id": "my-6059",
    "j": "my",
    "sec": "acts",
    "field": "民事訴訟",
@@ -113121,7 +113105,7 @@
    "top": 0
   },
   {
-   "id": "mm-6061",
+   "id": "mm-6060",
    "j": "mm",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -113137,7 +113121,7 @@
    "top": 0
   },
   {
-   "id": "tl-6062",
+   "id": "tl-6061",
    "j": "tl",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -113153,7 +113137,7 @@
    "top": 0
   },
   {
-   "id": "af-6063",
+   "id": "af-6062",
    "j": "af",
    "sec": "acts",
    "field": "知的財産",
@@ -113169,7 +113153,7 @@
    "top": 0
   },
   {
-   "id": "af-6064",
+   "id": "af-6063",
    "j": "af",
    "sec": "acts",
    "field": "知的財産",
@@ -113185,7 +113169,7 @@
    "top": 0
   },
   {
-   "id": "af-6065",
+   "id": "af-6064",
    "j": "af",
    "sec": "acts",
    "field": "競争",
@@ -113201,7 +113185,7 @@
    "top": 0
   },
   {
-   "id": "af-6066",
+   "id": "af-6065",
    "j": "af",
    "sec": "acts",
    "field": "民事訴訟",
@@ -113217,7 +113201,7 @@
    "top": 0
   },
   {
-   "id": "kz-6067",
+   "id": "kz-6066",
    "j": "kz",
    "sec": "acts",
    "field": "知的財産",
@@ -113233,7 +113217,7 @@
    "top": 0
   },
   {
-   "id": "kz-6068",
+   "id": "kz-6067",
    "j": "kz",
    "sec": "acts",
    "field": "知的財産",
@@ -113249,7 +113233,7 @@
    "top": 0
   },
   {
-   "id": "kg-6069",
+   "id": "kg-6068",
    "j": "kg",
    "sec": "acts",
    "field": "知的財産",
@@ -113265,7 +113249,7 @@
    "top": 0
   },
   {
-   "id": "kg-6070",
+   "id": "kg-6069",
    "j": "kg",
    "sec": "acts",
    "field": "知的財産",
@@ -113281,7 +113265,7 @@
    "top": 0
   },
   {
-   "id": "tj-6071",
+   "id": "tj-6070",
    "j": "tj",
    "sec": "acts",
    "field": "知的財産",
@@ -113297,7 +113281,7 @@
    "top": 0
   },
   {
-   "id": "tj-6072",
+   "id": "tj-6071",
    "j": "tj",
    "sec": "acts",
    "field": "知的財産",
@@ -113313,7 +113297,7 @@
    "top": 0
   },
   {
-   "id": "tj-6073",
+   "id": "tj-6072",
    "j": "tj",
    "sec": "acts",
    "field": "競争",
@@ -113329,7 +113313,7 @@
    "top": 0
   },
   {
-   "id": "bh-6074",
+   "id": "bh-6073",
    "j": "bh",
    "sec": "acts",
    "field": "知的財産",
@@ -113345,7 +113329,7 @@
    "top": 0
   },
   {
-   "id": "bh-6075",
+   "id": "bh-6074",
    "j": "bh",
    "sec": "acts",
    "field": "知的財産",
@@ -113361,7 +113345,7 @@
    "top": 0
   },
   {
-   "id": "bh-6076",
+   "id": "bh-6075",
    "j": "bh",
    "sec": "acts",
    "field": "消費者",
@@ -113377,7 +113361,7 @@
    "top": 0
   },
   {
-   "id": "ir-6077",
+   "id": "ir-6076",
    "j": "ir",
    "sec": "acts",
    "field": "知的財産",
@@ -113393,7 +113377,7 @@
    "top": 0
   },
   {
-   "id": "iq-6078",
+   "id": "iq-6077",
    "j": "iq",
    "sec": "acts",
    "field": "知的財産",
@@ -113409,7 +113393,7 @@
    "top": 0
   },
   {
-   "id": "iq-6079",
+   "id": "iq-6078",
    "j": "iq",
    "sec": "acts",
    "field": "知的財産",
@@ -113425,7 +113409,7 @@
    "top": 0
   },
   {
-   "id": "jo-6080",
+   "id": "jo-6079",
    "j": "jo",
    "sec": "acts",
    "field": "知的財産",
@@ -113441,7 +113425,7 @@
    "top": 0
   },
   {
-   "id": "jo-6081",
+   "id": "jo-6080",
    "j": "jo",
    "sec": "acts",
    "field": "知的財産",
@@ -113457,7 +113441,7 @@
    "top": 0
   },
   {
-   "id": "jo-6082",
+   "id": "jo-6081",
    "j": "jo",
    "sec": "acts",
    "field": "競争",
@@ -113473,7 +113457,7 @@
    "top": 0
   },
   {
-   "id": "kw-6083",
+   "id": "kw-6082",
    "j": "kw",
    "sec": "acts",
    "field": "知的財産",
@@ -113489,7 +113473,7 @@
    "top": 0
   },
   {
-   "id": "kw-6084",
+   "id": "kw-6083",
    "j": "kw",
    "sec": "acts",
    "field": "知的財産",
@@ -113505,7 +113489,7 @@
    "top": 0
   },
   {
-   "id": "kw-6085",
+   "id": "kw-6084",
    "j": "kw",
    "sec": "acts",
    "field": "民事訴訟",
@@ -113521,7 +113505,7 @@
    "top": 0
   },
   {
-   "id": "qa-6086",
+   "id": "qa-6085",
    "j": "qa",
    "sec": "acts",
    "field": "知的財産",
@@ -113537,7 +113521,7 @@
    "top": 0
   },
   {
-   "id": "qa-6087",
+   "id": "qa-6086",
    "j": "qa",
    "sec": "acts",
    "field": "憲法",
@@ -113553,7 +113537,7 @@
    "top": 0
   },
   {
-   "id": "sy-6088",
+   "id": "sy-6087",
    "j": "sy",
    "sec": "acts",
    "field": "知的財産",
@@ -113569,7 +113553,7 @@
    "top": 0
   },
   {
-   "id": "sy-6089",
+   "id": "sy-6088",
    "j": "sy",
    "sec": "acts",
    "field": "知的財産",
@@ -113585,7 +113569,7 @@
    "top": 0
   },
   {
-   "id": "sy-6090",
+   "id": "sy-6089",
    "j": "sy",
    "sec": "acts",
    "field": "競争",
@@ -113601,7 +113585,7 @@
    "top": 0
   },
   {
-   "id": "ye-6091",
+   "id": "ye-6090",
    "j": "ye",
    "sec": "acts",
    "field": "知的財産",
@@ -113617,7 +113601,7 @@
    "top": 0
   },
   {
-   "id": "ye-6092",
+   "id": "ye-6091",
    "j": "ye",
    "sec": "acts",
    "field": "知的財産",
@@ -113633,7 +113617,7 @@
    "top": 0
   },
   {
-   "id": "ye-6093",
+   "id": "ye-6092",
    "j": "ye",
    "sec": "acts",
    "field": "競争",
@@ -113649,7 +113633,7 @@
    "top": 0
   },
   {
-   "id": "fj-6094",
+   "id": "fj-6093",
    "j": "fj",
    "sec": "acts",
    "field": "民事訴訟",
@@ -113665,7 +113649,7 @@
    "top": 0
   },
   {
-   "id": "sb-6095",
+   "id": "sb-6094",
    "j": "sb",
    "sec": "acts",
    "field": "知的財産",
@@ -113681,7 +113665,7 @@
    "top": 0
   },
   {
-   "id": "sb-6096",
+   "id": "sb-6095",
    "j": "sb",
    "sec": "acts",
    "field": "知的財産",
@@ -113697,7 +113681,7 @@
    "top": 0
   },
   {
-   "id": "vu-6097",
+   "id": "vu-6096",
    "j": "vu",
    "sec": "acts",
    "field": "知的財産",
@@ -113713,7 +113697,7 @@
    "top": 0
   },
   {
-   "id": "vu-6098",
+   "id": "vu-6097",
    "j": "vu",
    "sec": "acts",
    "field": "知的財産",
@@ -113729,7 +113713,7 @@
    "top": 0
   },
   {
-   "id": "vu-6099",
+   "id": "vu-6098",
    "j": "vu",
    "sec": "acts",
    "field": "刑法",
@@ -113745,7 +113729,7 @@
    "top": 0
   },
   {
-   "id": "to-6100",
+   "id": "to-6099",
    "j": "to",
    "sec": "acts",
    "field": "知的財産",
@@ -113761,7 +113745,7 @@
    "top": 0
   },
   {
-   "id": "to-6101",
+   "id": "to-6100",
    "j": "to",
    "sec": "acts",
    "field": "知的財産",
@@ -113777,7 +113761,7 @@
    "top": 0
   },
   {
-   "id": "to-6102",
+   "id": "to-6101",
    "j": "to",
    "sec": "acts",
    "field": "競争",
@@ -113793,7 +113777,7 @@
    "top": 0
   },
   {
-   "id": "ki-6103",
+   "id": "ki-6102",
    "j": "ki",
    "sec": "acts",
    "field": "消費者",
@@ -113809,7 +113793,7 @@
    "top": 0
   },
   {
-   "id": "nr-6104",
+   "id": "nr-6103",
    "j": "nr",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -113825,7 +113809,7 @@
    "top": 0
   },
   {
-   "id": "pw-6105",
+   "id": "pw-6104",
    "j": "pw",
    "sec": "acts",
    "field": "知的財産",
@@ -113841,7 +113825,7 @@
    "top": 0
   },
   {
-   "id": "dz-6106",
+   "id": "dz-6105",
    "j": "dz",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -113857,7 +113841,7 @@
    "top": 0
   },
   {
-   "id": "dz-6107",
+   "id": "dz-6106",
    "j": "dz",
    "sec": "acts",
    "field": "商法・会社",
@@ -113873,7 +113857,7 @@
    "top": 0
   },
   {
-   "id": "ma-6108",
+   "id": "ma-6107",
    "j": "ma",
    "sec": "acts",
    "field": "民事訴訟",
@@ -113889,7 +113873,7 @@
    "top": 0
   },
   {
-   "id": "ly-6109",
+   "id": "ly-6108",
    "j": "ly",
    "sec": "acts",
    "field": "知的財産",
@@ -113905,7 +113889,7 @@
    "top": 0
   },
   {
-   "id": "ly-6110",
+   "id": "ly-6109",
    "j": "ly",
    "sec": "acts",
    "field": "知的財産",
@@ -113921,7 +113905,7 @@
    "top": 0
   },
   {
-   "id": "ml-6111",
+   "id": "ml-6110",
    "j": "ml",
    "sec": "acts",
    "field": "競争",
@@ -113937,7 +113921,7 @@
    "top": 0
   },
   {
-   "id": "ml-6112",
+   "id": "ml-6111",
    "j": "ml",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -113953,7 +113937,7 @@
    "top": 0
   },
   {
-   "id": "gh-6113",
+   "id": "gh-6112",
    "j": "gh",
    "sec": "acts",
    "field": "競争",
@@ -113969,7 +113953,7 @@
    "top": 0
   },
   {
-   "id": "gm-6114",
+   "id": "gm-6113",
    "j": "gm",
    "sec": "acts",
    "field": "知的財産",
@@ -113985,7 +113969,7 @@
    "top": 0
   },
   {
-   "id": "gm-6115",
+   "id": "gm-6114",
    "j": "gm",
    "sec": "acts",
    "field": "知的財産",
@@ -114001,7 +113985,7 @@
    "top": 0
   },
   {
-   "id": "lr-6116",
+   "id": "lr-6115",
    "j": "lr",
    "sec": "acts",
    "field": "知的財産",
@@ -114017,7 +114001,7 @@
    "top": 0
   },
   {
-   "id": "gq-6117",
+   "id": "gq-6116",
    "j": "gq",
    "sec": "acts",
    "field": "民法・家族・相続",
@@ -114033,7 +114017,7 @@
    "top": 0
   },
   {
-   "id": "bi-6118",
+   "id": "bi-6117",
    "j": "bi",
    "sec": "acts",
    "field": "知的財産",
@@ -114049,7 +114033,7 @@
    "top": 0
   },
   {
-   "id": "bi-6119",
+   "id": "bi-6118",
    "j": "bi",
    "sec": "acts",
    "field": "知的財産",
@@ -114065,7 +114049,7 @@
    "top": 0
   },
   {
-   "id": "bi-6120",
+   "id": "bi-6119",
    "j": "bi",
    "sec": "acts",
    "field": "競争",
@@ -114081,7 +114065,7 @@
    "top": 0
   },
   {
-   "id": "dj-6121",
+   "id": "dj-6120",
    "j": "dj",
    "sec": "acts",
    "field": "知的財産",
@@ -114097,7 +114081,7 @@
    "top": 0
   },
   {
-   "id": "mu-6122",
+   "id": "mu-6121",
    "j": "mu",
    "sec": "acts",
    "field": "民事訴訟",
@@ -114113,7 +114097,7 @@
    "top": 0
   },
   {
-   "id": "mu-6123",
+   "id": "mu-6122",
    "j": "mu",
    "sec": "acts",
    "field": "刑法",
@@ -114129,7 +114113,7 @@
    "top": 0
   },
   {
-   "id": "at-6124",
+   "id": "at-6123",
    "j": "at",
    "sec": "acts",
    "field": "知的財産",
@@ -114145,7 +114129,7 @@
    "top": 0
   },
   {
-   "id": "at-6125",
+   "id": "at-6124",
    "j": "at",
    "sec": "acts",
    "field": "知的財産",
@@ -114161,7 +114145,7 @@
    "top": 0
   },
   {
-   "id": "be-6126",
+   "id": "be-6125",
    "j": "be",
    "sec": "acts",
    "field": "消費者",
@@ -114177,7 +114161,7 @@
    "top": 0
   },
   {
-   "id": "be-6127",
+   "id": "be-6126",
    "j": "be",
    "sec": "acts",
    "field": "裁判所・法曹",
@@ -114193,7 +114177,7 @@
    "top": 0
   },
   {
-   "id": "lu-6128",
+   "id": "lu-6127",
    "j": "lu",
    "sec": "acts",
    "field": "知的財産",
@@ -114209,7 +114193,7 @@
    "top": 0
   },
   {
-   "id": "lu-6129",
+   "id": "lu-6128",
    "j": "lu",
    "sec": "acts",
    "field": "知的財産",
@@ -114225,7 +114209,7 @@
    "top": 0
   },
   {
-   "id": "lu-6130",
+   "id": "lu-6129",
    "j": "lu",
    "sec": "acts",
    "field": "憲法",
@@ -114241,7 +114225,7 @@
    "top": 0
   },
   {
-   "id": "gr-6131",
+   "id": "gr-6130",
    "j": "gr",
    "sec": "acts",
    "field": "競争",
@@ -114257,7 +114241,7 @@
    "top": 0
   },
   {
-   "id": "cy-6132",
+   "id": "cy-6131",
    "j": "cy",
    "sec": "acts",
    "field": "知的財産",
@@ -114273,7 +114257,7 @@
    "top": 0
   },
   {
-   "id": "cy-6133",
+   "id": "cy-6132",
    "j": "cy",
    "sec": "acts",
    "field": "知的財産",
@@ -114289,7 +114273,7 @@
    "top": 0
   },
   {
-   "id": "mt-6134",
+   "id": "mt-6133",
    "j": "mt",
    "sec": "acts",
    "field": "知的財産",
@@ -114305,7 +114289,7 @@
    "top": 0
   },
   {
-   "id": "mt-6135",
+   "id": "mt-6134",
    "j": "mt",
    "sec": "acts",
    "field": "知的財産",
@@ -114321,7 +114305,7 @@
    "top": 0
   },
   {
-   "id": "li-6136",
+   "id": "li-6135",
    "j": "li",
    "sec": "acts",
    "field": "知的財産",
@@ -114337,7 +114321,7 @@
    "top": 0
   },
   {
-   "id": "li-6137",
+   "id": "li-6136",
    "j": "li",
    "sec": "acts",
    "field": "知的財産",
@@ -114353,7 +114337,7 @@
    "top": 0
   },
   {
-   "id": "sm-6138",
+   "id": "sm-6137",
    "j": "sm",
    "sec": "acts",
    "field": "知的財産",
@@ -114369,7 +114353,7 @@
    "top": 0
   },
   {
-   "id": "sm-6139",
+   "id": "sm-6138",
    "j": "sm",
    "sec": "acts",
    "field": "知的財産",
@@ -114385,7 +114369,7 @@
    "top": 0
   },
   {
-   "id": "va-6140",
+   "id": "va-6139",
    "j": "va",
    "sec": "acts",
    "field": "知的財産",
@@ -114401,7 +114385,7 @@
    "top": 0
   },
   {
-   "id": "cz-6141",
+   "id": "cz-6140",
    "j": "cz",
    "sec": "acts",
    "field": "競争",
@@ -114417,7 +114401,7 @@
    "top": 0
   },
   {
-   "id": "sk-6142",
+   "id": "sk-6141",
    "j": "sk",
    "sec": "acts",
    "field": "知的財産",
@@ -114433,7 +114417,7 @@
    "top": 0
   },
   {
-   "id": "sk-6143",
+   "id": "sk-6142",
    "j": "sk",
    "sec": "acts",
    "field": "知的財産",
@@ -114449,7 +114433,7 @@
    "top": 0
   },
   {
-   "id": "sk-6144",
+   "id": "sk-6143",
    "j": "sk",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -114465,7 +114449,7 @@
    "top": 0
   },
   {
-   "id": "hu-6145",
+   "id": "hu-6144",
    "j": "hu",
    "sec": "acts",
    "field": "刑法",
@@ -114481,7 +114465,7 @@
    "top": 0
   },
   {
-   "id": "bg-6146",
+   "id": "bg-6145",
    "j": "bg",
    "sec": "acts",
    "field": "知的財産",
@@ -114497,7 +114481,7 @@
    "top": 0
   },
   {
-   "id": "bg-6147",
+   "id": "bg-6146",
    "j": "bg",
    "sec": "acts",
    "field": "知的財産",
@@ -114513,7 +114497,7 @@
    "top": 0
   },
   {
-   "id": "bg-6148",
+   "id": "bg-6147",
    "j": "bg",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -114529,7 +114513,7 @@
    "top": 0
   },
   {
-   "id": "si-6149",
+   "id": "si-6148",
    "j": "si",
    "sec": "acts",
    "field": "知的財産",
@@ -114545,7 +114529,7 @@
    "top": 0
   },
   {
-   "id": "si-6150",
+   "id": "si-6149",
    "j": "si",
    "sec": "acts",
    "field": "知的財産",
@@ -114561,7 +114545,7 @@
    "top": 0
   },
   {
-   "id": "mk-6151",
+   "id": "mk-6150",
    "j": "mk",
    "sec": "acts",
    "field": "知的財産",
@@ -114577,7 +114561,7 @@
    "top": 0
   },
   {
-   "id": "mk-6152",
+   "id": "mk-6151",
    "j": "mk",
    "sec": "acts",
    "field": "知的財産",
@@ -114593,7 +114577,7 @@
    "top": 0
   },
   {
-   "id": "al-6153",
+   "id": "al-6152",
    "j": "al",
    "sec": "acts",
    "field": "知的財産",
@@ -114609,7 +114593,7 @@
    "top": 0
   },
   {
-   "id": "al-6154",
+   "id": "al-6153",
    "j": "al",
    "sec": "acts",
    "field": "知的財産",
@@ -114625,7 +114609,7 @@
    "top": 0
   },
   {
-   "id": "ee-6155",
+   "id": "ee-6154",
    "j": "ee",
    "sec": "acts",
    "field": "消費者",
@@ -114641,7 +114625,7 @@
    "top": 0
   },
   {
-   "id": "ee-6156",
+   "id": "ee-6155",
    "j": "ee",
    "sec": "acts",
    "field": "競争",
@@ -114657,7 +114641,7 @@
    "top": 0
   },
   {
-   "id": "ee-6157",
+   "id": "ee-6156",
    "j": "ee",
    "sec": "acts",
    "field": "刑事訴訟",
@@ -114673,7 +114657,7 @@
    "top": 0
   },
   {
-   "id": "ee-6158",
+   "id": "ee-6157",
    "j": "ee",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -114689,7 +114673,7 @@
    "top": 0
   },
   {
-   "id": "lv-6159",
+   "id": "lv-6158",
    "j": "lv",
    "sec": "acts",
    "field": "知的財産",
@@ -114705,7 +114689,7 @@
    "top": 0
   },
   {
-   "id": "lv-6160",
+   "id": "lv-6159",
    "j": "lv",
    "sec": "acts",
    "field": "知的財産",
@@ -114721,7 +114705,7 @@
    "top": 0
   },
   {
-   "id": "lv-6161",
+   "id": "lv-6160",
    "j": "lv",
    "sec": "acts",
    "field": "競争",
@@ -114737,7 +114721,7 @@
    "top": 0
   },
   {
-   "id": "lt-6162",
+   "id": "lt-6161",
    "j": "lt",
    "sec": "acts",
    "field": "知的財産",
@@ -114753,7 +114737,7 @@
    "top": 0
   },
   {
-   "id": "lt-6163",
+   "id": "lt-6162",
    "j": "lt",
    "sec": "acts",
    "field": "知的財産",
@@ -114769,7 +114753,7 @@
    "top": 0
   },
   {
-   "id": "md-6164",
+   "id": "md-6163",
    "j": "md",
    "sec": "acts",
    "field": "知的財産",
@@ -114785,7 +114769,7 @@
    "top": 0
   },
   {
-   "id": "md-6165",
+   "id": "md-6164",
    "j": "md",
    "sec": "acts",
    "field": "知的財産",
@@ -114801,7 +114785,7 @@
    "top": 0
   },
   {
-   "id": "md-6166",
+   "id": "md-6165",
    "j": "md",
    "sec": "acts",
    "field": "憲法",
@@ -114817,7 +114801,7 @@
    "top": 0
   },
   {
-   "id": "by-6167",
+   "id": "by-6166",
    "j": "by",
    "sec": "acts",
    "field": "競争",
@@ -114833,7 +114817,7 @@
    "top": 0
   },
   {
-   "id": "ge-6168",
+   "id": "ge-6167",
    "j": "ge",
    "sec": "acts",
    "field": "知的財産",
@@ -114849,7 +114833,7 @@
    "top": 0
   },
   {
-   "id": "am-6169",
+   "id": "am-6168",
    "j": "am",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -114865,7 +114849,7 @@
    "top": 0
   },
   {
-   "id": "az-6170",
+   "id": "az-6169",
    "j": "az",
    "sec": "acts",
    "field": "競争",
@@ -114881,7 +114865,7 @@
    "top": 0
   },
   {
-   "id": "jm-6171",
+   "id": "jm-6170",
    "j": "jm",
    "sec": "acts",
    "field": "知的財産",
@@ -114897,7 +114881,7 @@
    "top": 0
   },
   {
-   "id": "jm-6172",
+   "id": "jm-6171",
    "j": "jm",
    "sec": "acts",
    "field": "知的財産",
@@ -114913,7 +114897,7 @@
    "top": 0
   },
   {
-   "id": "bs-6173",
+   "id": "bs-6172",
    "j": "bs",
    "sec": "acts",
    "field": "契約・債務",
@@ -114929,7 +114913,7 @@
    "top": 0
   },
   {
-   "id": "bz-6174",
+   "id": "bz-6173",
    "j": "bz",
    "sec": "acts",
    "field": "知的財産",
@@ -114945,7 +114929,7 @@
    "top": 0
   },
   {
-   "id": "bz-6175",
+   "id": "bz-6174",
    "j": "bz",
    "sec": "acts",
    "field": "知的財産",
@@ -114961,7 +114945,7 @@
    "top": 0
   },
   {
-   "id": "dm-6176",
+   "id": "dm-6175",
    "j": "dm",
    "sec": "acts",
    "field": "民事訴訟",
@@ -114977,7 +114961,7 @@
    "top": 0
   },
   {
-   "id": "gd-6177",
+   "id": "gd-6176",
    "j": "gd",
    "sec": "acts",
    "field": "知的財産",
@@ -114993,7 +114977,7 @@
    "top": 0
   },
   {
-   "id": "gd-6178",
+   "id": "gd-6177",
    "j": "gd",
    "sec": "acts",
    "field": "知的財産",
@@ -115009,7 +114993,7 @@
    "top": 0
   },
   {
-   "id": "gd-6179",
+   "id": "gd-6178",
    "j": "gd",
    "sec": "acts",
    "field": "民事訴訟",
@@ -115025,7 +115009,7 @@
    "top": 0
   },
   {
-   "id": "kn-6180",
+   "id": "kn-6179",
    "j": "kn",
    "sec": "acts",
    "field": "民事訴訟",
@@ -115041,7 +115025,7 @@
    "top": 0
   },
   {
-   "id": "lc-6181",
+   "id": "lc-6180",
    "j": "lc",
    "sec": "acts",
    "field": "競争",
@@ -115057,7 +115041,7 @@
    "top": 0
   },
   {
-   "id": "lc-6182",
+   "id": "lc-6181",
    "j": "lc",
    "sec": "acts",
    "field": "知的財産",
@@ -115073,7 +115057,7 @@
    "top": 0
   },
   {
-   "id": "vc-6183",
+   "id": "vc-6182",
    "j": "vc",
    "sec": "acts",
    "field": "民事訴訟",
@@ -115089,7 +115073,7 @@
    "top": 0
   },
   {
-   "id": "vc-6184",
+   "id": "vc-6183",
    "j": "vc",
    "sec": "acts",
    "field": "商法・会社",
@@ -115105,7 +115089,7 @@
    "top": 0
   },
   {
-   "id": "cu-6185",
+   "id": "cu-6184",
    "j": "cu",
    "sec": "acts",
    "field": "知的財産",
@@ -115121,7 +115105,7 @@
    "top": 0
   },
   {
-   "id": "ht-6186",
+   "id": "ht-6185",
    "j": "ht",
    "sec": "acts",
    "field": "知的財産",
@@ -115137,7 +115121,7 @@
    "top": 0
   },
   {
-   "id": "ht-6187",
+   "id": "ht-6186",
    "j": "ht",
    "sec": "acts",
    "field": "知的財産",
@@ -115153,7 +115137,7 @@
    "top": 0
   },
   {
-   "id": "do-6188",
+   "id": "do-6187",
    "j": "do",
    "sec": "acts",
    "field": "知的財産",
@@ -115169,7 +115153,7 @@
    "top": 0
   },
   {
-   "id": "do-6189",
+   "id": "do-6188",
    "j": "do",
    "sec": "acts",
    "field": "知的財産",
@@ -115185,7 +115169,7 @@
    "top": 0
   },
   {
-   "id": "hn-6190",
+   "id": "hn-6189",
    "j": "hn",
    "sec": "acts",
    "field": "商法・会社",
@@ -115201,7 +115185,7 @@
    "top": 0
   },
   {
-   "id": "sv-6191",
+   "id": "sv-6190",
    "j": "sv",
    "sec": "acts",
    "field": "知的財産",
@@ -115217,7 +115201,7 @@
    "top": 0
   },
   {
-   "id": "ni-6192",
+   "id": "ni-6191",
    "j": "ni",
    "sec": "acts",
    "field": "知的財産",
@@ -115233,7 +115217,7 @@
    "top": 0
   },
   {
-   "id": "ni-6193",
+   "id": "ni-6192",
    "j": "ni",
    "sec": "acts",
    "field": "知的財産",
@@ -115249,7 +115233,7 @@
    "top": 0
   },
   {
-   "id": "cr-6194",
+   "id": "cr-6193",
    "j": "cr",
    "sec": "acts",
    "field": "知的財産",
@@ -115265,7 +115249,7 @@
    "top": 0
   },
   {
-   "id": "cr-6195",
+   "id": "cr-6194",
    "j": "cr",
    "sec": "acts",
    "field": "知的財産",
@@ -115281,7 +115265,7 @@
    "top": 0
   },
   {
-   "id": "cr-6196",
+   "id": "cr-6195",
    "j": "cr",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -115297,7 +115281,7 @@
    "top": 0
   },
   {
-   "id": "cr-6197",
+   "id": "cr-6196",
    "j": "cr",
    "sec": "acts",
    "field": "民事訴訟",
@@ -115313,7 +115297,7 @@
    "top": 0
   },
   {
-   "id": "cr-6198",
+   "id": "cr-6197",
    "j": "cr",
    "sec": "acts",
    "field": "執行・倒産",
@@ -115329,7 +115313,7 @@
    "top": 0
   },
   {
-   "id": "pa-6199",
+   "id": "pa-6198",
    "j": "pa",
    "sec": "acts",
    "field": "知的財産",
@@ -115345,7 +115329,7 @@
    "top": 0
   },
   {
-   "id": "pa-6200",
+   "id": "pa-6199",
    "j": "pa",
    "sec": "acts",
    "field": "知的財産",
@@ -115361,7 +115345,7 @@
    "top": 0
   },
   {
-   "id": "co-6201",
+   "id": "co-6200",
    "j": "co",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -115377,7 +115361,7 @@
    "top": 0
   },
   {
-   "id": "ve-6202",
+   "id": "ve-6201",
    "j": "ve",
    "sec": "acts",
    "field": "知的財産",
@@ -115393,7 +115377,7 @@
    "top": 0
   },
   {
-   "id": "ve-6203",
+   "id": "ve-6202",
    "j": "ve",
    "sec": "acts",
    "field": "知的財産",
@@ -115409,7 +115393,7 @@
    "top": 0
   },
   {
-   "id": "ve-6204",
+   "id": "ve-6203",
    "j": "ve",
    "sec": "acts",
    "field": "行政法・行政訴訟",
@@ -115425,7 +115409,7 @@
    "top": 0
   },
   {
-   "id": "ve-6205",
+   "id": "ve-6204",
    "j": "ve",
    "sec": "acts",
    "field": "商法・会社",
@@ -115441,7 +115425,7 @@
    "top": 0
   },
   {
-   "id": "py-6206",
+   "id": "py-6205",
    "j": "py",
    "sec": "acts",
    "field": "知的財産",
@@ -115457,7 +115441,7 @@
    "top": 0
   },
   {
-   "id": "py-6207",
+   "id": "py-6206",
    "j": "py",
    "sec": "acts",
    "field": "知的財産",
@@ -115473,7 +115457,7 @@
    "top": 0
   },
   {
-   "id": "uy-6208",
+   "id": "uy-6207",
    "j": "uy",
    "sec": "acts",
    "field": "刑法",
@@ -115489,7 +115473,7 @@
    "top": 0
   },
   {
-   "id": "cl-6209",
+   "id": "cl-6208",
    "j": "cl",
    "sec": "acts",
    "field": "知的財産",
@@ -115505,7 +115489,7 @@
    "top": 0
   },
   {
-   "id": "cl-6210",
+   "id": "cl-6209",
    "j": "cl",
    "sec": "acts",
    "field": "知的財産",
@@ -115521,7 +115505,7 @@
    "top": 0
   },
   {
-   "id": "gy-6211",
+   "id": "gy-6210",
    "j": "gy",
    "sec": "acts",
    "field": "知的財産",
@@ -115537,7 +115521,7 @@
    "top": 0
   },
   {
-   "id": "gy-6212",
+   "id": "gy-6211",
    "j": "gy",
    "sec": "acts",
    "field": "知的財産",
@@ -115553,7 +115537,7 @@
    "top": 0
   },
   {
-   "id": "zw-6213",
+   "id": "zw-6212",
    "j": "zw",
    "sec": "acts",
    "field": "知的財産",
@@ -115569,7 +115553,7 @@
    "top": 0
   },
   {
-   "id": "zw-6214",
+   "id": "zw-6213",
    "j": "zw",
    "sec": "acts",
    "field": "知的財産",
@@ -115585,7 +115569,7 @@
    "top": 0
   },
   {
-   "id": "zw-6215",
+   "id": "zw-6214",
    "j": "zw",
    "sec": "acts",
    "field": "競争",
