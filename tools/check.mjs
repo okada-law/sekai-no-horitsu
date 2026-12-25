@@ -1,7 +1,7 @@
 // 毎月の接続の点検。全情報源に順に接続し、結果を checks/ に記録する。データ（data/）は変えない。
 // 使い方: node tools/check.mjs [件数の上限]   結果の意味は methodology/判定と分類の基準.md の5
 import fs from 'node:fs';import crypto from 'node:crypto';import{load,p,jsonl,writeJsonl,today}from'./lib.mjs';
-const LIM=+process.argv[2]||0,DAY=today(),MON=DAY.slice(0,7),D=load(),UA='Mozilla/5.0 (compatible; LinkCheck/1.0; monthly availability check)',T0=Date.now(),MAXMS=(+process.env.CHECK_MINUTES||300)*60e3,GAP=1500,TMO=25e3,CAP=400e3,PAR=40;
+const LIM=+process.argv[2]||0,DAY=today(),D=load(),UA='Mozilla/5.0 (compatible; LinkCheck/1.0; monthly availability check)',T0=Date.now(),MAXMS=(+process.env.CHECK_MINUTES||300)*60e3,GAP=1500,TMO=25e3,CAP=400e3,PAR=40;
 const STATE='checks/最新の結果.jsonl',prev=new Map(fs.existsSync(p(STATE))?jsonl(STATE).map(x=>[x.id,x]):[]);
 const srcs=D.S.filter(x=>!x.end),by=Object.values(Object.groupBy(LIM?srcs.toSorted((a,b)=>a.id.slice(-2)<b.id.slice(-2)?-1:1).slice(0,LIM):srcs,x=>new URL(x.url).host)),sleep=t=>new Promise(r=>setTimeout(r,t));
 const cause=x=>{let c=x;while(c.cause)c=c.cause;return String(c.code||c.name||c.message||c)},isCert=c=>/CERT|SSL|TLS|SELF_SIGNED|ISSUER|ALTNAME|UNABLE_TO_VERIFY/i.test(c);
@@ -32,4 +32,4 @@ for(const o of out){const q=prev.get(o.id),x=S.get(o.id);o.lastok=OK.has(o.res)?
 out.sort((a,b)=>a.id<b.id?-1:1);todo.sort((a,b)=>a.why<b.why?-1:a.why>b.why?1:a.id<b.id?-1:1);
 const cnt=Object.fromEntries(Object.entries(Object.groupBy(out,x=>x.res)).map(([k,v])=>[k,v.length])),sum={date:DAY,first:prev.size===0,total:out.length,minutes:Math.round((Date.now()-T0)/6e4),results:cnt,confirmed:out.filter(x=>OK.has(x.res)).length,unable:out.filter(x=>UN.has(x.res)).length,changedText:out.filter(o=>{const q=prev.get(o.id);return q?.hash&&o.hash&&q.hash!==o.hash}).length,todo:Object.fromEntries(Object.entries(Object.groupBy(todo,x=>x.why)).map(([k,v])=>[k,v.length]))};
 if(LIM){console.log(JSON.stringify(sum,null,1),out.slice(0,20));process.exit(0)}
-writeJsonl(STATE,out);writeJsonl(`checks/${MON}/全結果.jsonl.gz`,out);writeJsonl(`checks/${MON}/調べる候補.jsonl`,todo);fs.writeFileSync(p(`checks/${MON}/集計.json`),JSON.stringify(sum,null,1)+'\n');console.log(sum);
+writeJsonl(STATE,out);writeJsonl(`checks/${DAY}/全結果.jsonl.gz`,out);writeJsonl(`checks/${DAY}/調べる候補.jsonl`,todo);fs.writeFileSync(p(`checks/${DAY}/集計.json`),JSON.stringify(sum,null,1)+'\n');console.log(sum);

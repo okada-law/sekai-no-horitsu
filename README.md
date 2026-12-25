@@ -11,6 +11,7 @@
 - `stats/`：月次統計
 - `reports/`：月刊の報告『世界の法情報』
 - `methodology/`：[判定と分類の基準](methodology/判定と分類の基準.md)、[運用の手引き](methodology/運用の手引き.md)、[第3版開発計画書](methodology/第3版開発計画書.md)
+- `globe/`：地球儀の部品（地図はNatural Earth、パブリックドメイン）
 - `tools/`：組み立てと点検のプログラム
 - `世界の法律（最新版）リンク一覧.csv`：全リンクの一覧
 - 直下のHTML：`tools/build.mjs` が `data/` から作るページ
