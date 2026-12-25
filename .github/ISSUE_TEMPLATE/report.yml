@@ -1,0 +1,27 @@
+name: 誤りや情報源を知らせる
+description: リンク切れ、法令の改正、訳語や説明の誤り、載せるべき情報源など
+title: "誤りの連絡："
+body:
+  - type: markdown
+    attributes:
+      value: |
+        この投稿は、アカウント名とともに誰にでも見える。氏名、連絡先、法律相談は書かないでほしい。返事を約束するものではない。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options: [リンク切れ, 法令の改正・廃止, 翻訳・説明の誤り, 新しい情報源の提案, 分類の誤り, その他]
+    validations: {required: true}
+  - type: input
+    id: page
+    attributes: {label: 対象のページ, description: サイトのページから開くと自動で入る}
+  - type: input
+    id: source
+    attributes: {label: 対象の資料, description: 番号（Sで始まるもの）か名称}
+  - type: textarea
+    id: detail
+    attributes: {label: 気づいたこと}
+    validations: {required: true}
+  - type: textarea
+    id: basis
+    attributes: {label: 正しい内容とその根拠, description: 公式サイトのアドレスなど}

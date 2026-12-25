@@ -57,3 +57,32 @@ footer{background:var(--soft);font-size:14px;padding-block:24px}
 .wl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:0 40px;list-style:none;padding:0;margin:0}.wl li{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line)}.wl a{min-height:44px;display:flex;align-items:center;font-weight:500;line-height:1.35}.rh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 24px}.rh a{font:500 15px "Noto Sans JP",sans-serif}
 .f h3 a{overflow-wrap:anywhere}.no{padding:12px 0;font-size:15px;color:var(--sub);max-width:none}
 @media(max-width:700px){.sp0{width:104px}.sample{font-size:11px}.wl{grid-template-columns:1fr}}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--bg);padding:10px 16px;z-index:9}
+header .name{flex-wrap:wrap;gap:0 14px}header .name small{font:400 13px "Noto Sans JP",sans-serif}
+main a[target=_blank]::after{content:"↗";font-size:.75em;margin-left:.2em;vertical-align:.2em;font-family:sans-serif;text-decoration:none;display:inline-block}.mx a[target=_blank]::after{content:none}
+button,.go button{font:500 15px "Noto Sans JP",sans-serif;min-height:44px;padding:6px 18px;border:1px solid var(--ai);background:var(--bg);color:var(--ai);cursor:pointer;border-radius:0}button:hover,button[aria-pressed=true]{background:var(--aibg);color:#fff}button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--shu);outline-offset:2px}
+[hidden]{display:none!important}
+h3{scroll-margin-top:16px}
+.num{display:flex;flex-wrap:wrap;gap:10px 44px;margin:22px 0 0}.num div{display:flex;flex-direction:column-reverse}.num dt{font-size:14px;color:var(--sub)}.num dd{margin:0;font:700 clamp(22px,2.6vw,30px)/1.3 "Zen Old Mincho","Yu Mincho",serif;font-feature-settings:"tnum"}
+.ent{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:36px}.ent section{margin:0}.ent h2{font-size:22px}.ent label{font-size:14px;color:var(--sub)}.ent .meta{margin-top:8px}
+.tight{gap:0 18px}.go{display:flex;gap:8px}.go input{flex:1}.go button{background:var(--aibg);color:#fff;white-space:nowrap}
+.cb{position:relative}.cb ul{position:absolute;z-index:5;left:0;right:0;top:100%;margin:0;padding:0;list-style:none;background:var(--bg);border:1px solid var(--sub);border-top:0;max-height:420px;overflow:auto}.cb li{padding:10px 12px;min-height:44px;cursor:pointer;line-height:1.4}.cb li small{color:var(--sub);margin-left:.6em}.cb li[aria-selected=true],.cb li:hover{background:var(--aibg);color:#fff}.cb li[aria-selected=true] small,.cb li:hover small{color:#fff}
+.sp0{width:154px}.sp0 i{height:22px;display:grid;place-items:center;font:700 12px/1 "Noto Sans JP",sans-serif}.sp0 .s2{color:light-dark(#fff,#0c1a26)}.sp0 .s1{color:var(--ink)}.sp0 .sp,.sp0 .se{color:var(--sub)}.sp0.hd i{color:var(--sub);font-weight:500}.wl .hd{min-height:26px;border-bottom:0;align-items:end}.wl .h2,.wl .h3{display:none}@media(min-width:821px){.wl .h2{display:flex}}@media(min-width:1290px){.wl .h3{display:flex}}
+.ks i.b,.os{display:inline-grid;place-items:center;width:24px;height:22px;font:700 12px/1 "Noto Sans JP",sans-serif}.ks .s2{color:light-dark(#fff,#0c1a26)}.wl{grid-template-columns:repeat(auto-fill,minmax(min(100%,372px),1fr))}.wl .hd.h2,.wl .hd.h3{order:0}
+.rg{border-bottom:3px solid var(--ink);padding:0 0 6px;margin-top:36px;font-size:21px}
+.crumb a{display:inline-block;padding:6px 0}
+.f h3 .cx{display:block;font-weight:400;font-size:13px;padding:3px 0}
+.rl{border-left:3px solid var(--line);padding-left:14px!important;margin-top:6px!important;font-size:15px}
+.t.r{color:var(--ai);font-weight:700}.t.c2{color:var(--sub);border-style:dashed}.t.c3{color:var(--shu)}.c1{color:var(--sub);font-size:13px;margin-left:8px}
+.kl{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}.kl p{max-width:60em}.kl .t,.kl .c1{margin-left:0}
+.md2{display:block;font-size:13px;color:var(--sub)}.md2 a{font-weight:400}
+.ck{display:inline-flex;gap:10px;align-items:center;min-height:44px}.ck input{width:20px;min-height:20px}.only .rl{display:none}
+.wt{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 44px;margin-top:28px}.toc{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto;display:flex;flex-direction:column;font-size:14px;border-top:4px solid var(--ink);padding-top:6px}.toc a{padding:7px 0;text-decoration:none;line-height:1.4}.toc a:hover{text-decoration:underline}.bd>section:first-of-type{margin-top:28px}
+.oq{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.q .wide{grid-column:1/-1}.q label input,.q label select{margin-top:2px}#sf .q{grid-template-columns:repeat(3,1fr)}#cf .q{grid-template-columns:repeat(5,1fr)}#q-u{gap:10px;margin:10px 0}#q-m{margin-top:20px}
+.cmp{min-width:720px;table-layout:fixed}.cmp th[scope=row]{width:130px;font-weight:700}.cmp thead th{font:700 19px/1.4 "Zen Old Mincho","Yu Mincho",serif;color:var(--ink)}.cmp ul{list-style:none;margin:0;padding:0}.cmp li{padding:4px 0;font-size:15px}.cmp .o{display:block;margin:0;font-size:14px}
+article.md h1{font-size:clamp(28px,4vw,42px)}article.md h2{border-top:4px solid var(--ink);padding-top:12px;margin:44px 0 12px}article.md h3{margin:26px 0 8px}article.md p{margin:10px 0}.mdl{padding-left:1.4em;max-width:44em}.mdl li{padding:3px 0}table.md{margin:14px 0;font-size:15px}table.md th{font-weight:700}table.md td,table.md th{min-width:5em}article.md pre{background:var(--soft);padding:14px;overflow:auto;font-size:14px}article.md blockquote{margin:14px 0;padding:10px 18px;background:var(--soft)}
+@media(max-width:900px){.ent{grid-template-columns:1fr}.wt{display:block}.toc{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;max-height:none;top:0;background:var(--bg);z-index:3;border-top:0;border-bottom:1px solid var(--line);gap:0 20px;margin-inline:calc(-1*max(16px,4vw));padding:0 max(16px,4vw)}.toc a{white-space:nowrap;flex:none;padding:12px 0}.bd section{scroll-margin-top:56px}#cf .q{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){#sf .q{grid-template-columns:1fr 1fr}.oq{grid-template-columns:1fr 1fr}.sp0{width:140px}.wl a{overflow-wrap:anywhere}nav a{min-height:44px}header .name{padding-top:8px}.num{gap:10px 28px}}
+@media print{header nav,.toc,.kl button,.trial,.chips{display:none}.wt{display:block}}
+#cf .q label:first-child{grid-column:auto}.toc{flex-wrap:nowrap}

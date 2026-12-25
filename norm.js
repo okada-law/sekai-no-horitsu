@@ -1,0 +1,2 @@
+// 検索語の表記をそろえる。全角と半角、大文字と小文字、ひらがなとカタカナ、アクセント記号、長音と中黒の違いを吸収する。
+const norm=s=>String(s??'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').normalize('NFC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/ゔ([ぁぃぇぉ])/g,(_,c)=>'ばびべぼ'['ぁぃぇぉ'.indexOf(c)]).replace(/ゔ/g,'ぶ').replace(/[ー・゠=\-‐–'’‘ʻʼ`.,、。()（）「」《》]/g,'').replace(/ı/g,'i').replace(/ß/g,'ss').replace(/ø/g,'o').replace(/ł/g,'l').replace(/đ/g,'d').replace(/æ/g,'ae');

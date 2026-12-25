@@ -1,0 +1,35 @@
+// 毎月の接続の点検。全情報源に順に接続し、結果を checks/ に記録する。データ（data/）は変えない。
+// 使い方: node tools/check.mjs [件数の上限]   結果の意味は methodology/判定と分類の基準.md の5
+import fs from 'node:fs';import crypto from 'node:crypto';import{load,p,jsonl,writeJsonl,today}from'./lib.mjs';
+const LIM=+process.argv[2]||0,DAY=today(),MON=DAY.slice(0,7),D=load(),UA='Mozilla/5.0 (compatible; LinkCheck/1.0; monthly availability check)',T0=Date.now(),MAXMS=(+process.env.CHECK_MINUTES||300)*60e3,GAP=1500,TMO=25e3,CAP=400e3,PAR=40;
+const STATE='checks/最新の結果.jsonl',prev=new Map(fs.existsSync(p(STATE))?jsonl(STATE).map(x=>[x.id,x]):[]);
+const srcs=D.S.filter(x=>!x.end),by=Object.values(Object.groupBy(LIM?srcs.toSorted((a,b)=>a.id.slice(-2)<b.id.slice(-2)?-1:1).slice(0,LIM):srcs,x=>new URL(x.url).host)),sleep=t=>new Promise(r=>setTimeout(r,t));
+const cause=x=>{let c=x;while(c.cause)c=c.cause;return String(c.code||c.name||c.message||c)},isCert=c=>/CERT|SSL|TLS|SELF_SIGNED|ISSUER|ALTNAME|UNABLE_TO_VERIFY/i.test(c);
+const get=async u=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),TMO);try{const r=await fetch(u,{signal:c.signal,redirect:'follow',headers:{'user-agent':UA,accept:'text/html,application/xhtml+xml,application/pdf,*/*;q=0.8','accept-language':'en,*;q=0.5'}});const parts=[];let n=0;if(r.body){const rd=r.body.getReader();for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;if(n>CAP){rd.cancel().catch(()=>{});break}}}return{r,b:Buffer.concat(parts),n}}finally{clearTimeout(t)}};
+const text=(b,ct)=>{const h=b.subarray(0,2048).toString('latin1'),cs=(/charset=["']?([\w-]+)/i.exec(ct)||/charset=["']?([\w-]+)/i.exec(h)||[,'utf-8'])[1];try{return new TextDecoder(cs).decode(b)}catch{return b.toString('utf8')}};
+// robots.txt の読み取り。自分宛ての指定はないものとして、全員宛て（*）の規則に従う。
+const robots=t=>{const g=[];let cur=null,last='';for(const l of t.split(/\r?\n/)){const m=/^\s*(user-agent|disallow|allow|crawl-delay)\s*:\s*([^#]*)/i.exec(l);if(!m)continue;const k=m[1].toLowerCase(),v=m[2].trim();if(k==='user-agent'){if(last!=='user-agent'){cur={ua:[],r:[],d:0};g.push(cur)}cur.ua.push(v.toLowerCase())}else if(cur){if(k==='crawl-delay')cur.d=parseFloat(v)||0;else if(v)cur.r.push([k==='allow',v])}last=k}
+ const a=g.filter(x=>x.ua.includes('*')),rs=a.flatMap(x=>x.r).map(([ok,v])=>[ok,v.length,new RegExp('^'+v.replace(/[.+?^${}()|[\]\\]/g,'\\$&').replace(/\*/g,'.*').replace(/\\\$$/,'$'))]);return{ok:u=>{const x=new URL(u),q=x.pathname+x.search;let b=[true,-1];for(const[ok,n,re]of rs)if(re.test(q)&&(n>b[1]||(n===b[1]&&ok)))b=[ok,n];return b[0]},delay:Math.max(0,...a.map(x=>x.d))}};
+const cu=u=>{try{const x=new URL(u);return decodeURI(x.host.replace(/^www\./,'')+x.pathname.replace(/\/(index|default)\.\w+$/,'/').replace(/\/$/,'')+x.search).toLowerCase()}catch{return u}},root=u=>{try{const x=new URL(u);return x.pathname.replace(/^\/(\w\w(-\w\w)?|home|index\.\w+|default\.\w+)?\/?$/,'')===''&&!x.search}catch{return false}};
+const NF=/\b404\b|not found|page introuvable|non trouvée|no encontrad|não encontrad|nicht gefunden|non trovata|не найден|bulunamadı|找不到|不存在|見つかりません|찾을 수 없|غير موجود/i,CH=/just a moment|attention required|access denied|captcha|are you a robot|request rejected|security check/i;
+const one=async s=>{const o={id:s.id,date:DAY,res:'',code:null};let g;for(let i=0;i<2;i++){try{g=await get(s.url);o.err=undefined;if(g.r.status<500)break}catch(x){const c=cause(x);o.err=c;g=null;if(isCert(c))break}if(!i)await sleep(6000)}
+ if(!g){o.res=isCert(o.err)?'証明書':'接続不可';return o}const{r,b,n}=g,ct=r.headers.get('content-type')||'';o.code=r.status;o.type=ct.split(';')[0];o.mod=r.headers.get('last-modified')||undefined;
+ let ti='';if(/html|xml/.test(ct)||(!ct&&/<html/i.test(b.subarray(0,500).toString()))){const t=text(b,ct);ti=(/<title[^>]*>([\s\S]*?)<\/title>/i.exec(t)?.[1]||'').replace(/\s+/g,' ').trim().slice(0,160);o.title=ti;const body=t.replace(/<(script|style)[\s\S]*?<\/\1>/gi,' ').replace(/<[^>]+>/g,' ').replace(/[\d\s]+/g,' ');o.len=body.length;o.hash=crypto.createHash('sha1').update(body).digest('hex').slice(0,12)}else{o.len=+r.headers.get('content-length')||n}
+ const moved=r.redirected&&cu(r.url)!==cu(s.url);if(moved)o.final=r.url.slice(0,400);
+ o.res=[401,403,405,406,407,418,429,451].includes(r.status)||(CH.test(ti))?'閲覧拒否':r.status===404||r.status===410?'見つからない':r.status>=500?'サイト障害':r.status>=400?'サイト障害':NF.test(ti)?'見つからない':moved?(root(r.url)&&!root(s.url)?'表紙へ転送':'転送'):'成功';return o};
+const out=[];let done=0;const tick=setInterval(()=>console.log(`${Math.round((Date.now()-T0)/6e4)}分 ${done}/${srcs.length}`),12e4);
+const host=async a=>{let rb={ok:()=>true,delay:0},bad=0;try{const g=await get(new URL('/robots.txt',a[0].url).href);if(g.r.ok&&!/html/.test(g.r.headers.get('content-type')||''))rb=robots(g.b.toString('utf8'))}catch{}
+ const gap=Math.max(GAP,Math.min(rb.delay,10)*1000);for(const s of a){done++;if(Date.now()-T0>MAXMS){out.push({id:s.id,date:DAY,res:'未実施',code:null});continue}
+  if(!rb.ok(s.url)){out.push({id:s.id,date:DAY,res:'閲覧拒否',code:null,err:'robots.txt'});continue}
+  if(bad>=4){out.push({id:s.id,date:DAY,res:'接続不可',code:null,err:'同じサイトで続けて失敗'});continue}
+  await sleep(gap);const o=await one(s);bad=o.res==='接続不可'||o.res==='証明書'?bad+1:0;out.push(o)}};
+const Q=by.sort((a,b)=>b.length-a.length);await Promise.all(Array.from({length:PAR},async()=>{for(let h;h=Q.shift();)await host(h).catch(x=>console.error('点検の失敗',x))}));clearInterval(tick);
+// 前回と比べて、調べるべきものを選ぶ
+const OK=new Set(['成功','転送']),UN=new Set(['閲覧拒否','サイト障害','証明書','接続不可','未実施']),S=new Map(D.S.map(x=>[x.id,x])),todo=[],nt=t=>(t||'').normalize('NFKC').replace(/[\d\s|\-–—:・]+/g,'').toLowerCase();
+for(const o of out){const q=prev.get(o.id),x=S.get(o.id);o.lastok=OK.has(o.res)?DAY:q?.lastok||null;o.fails=UN.has(o.res)?(q?.fails||0)+1:0;let w='';
+ if(o.res==='見つからない')w='ページが見つからない';else if(o.res==='表紙へ転送')w='表紙へ転送された';else if(o.res==='転送'&&(!q||q.final!==o.final))w='別のアドレスへ転送された';else if(q&&OK.has(q.res)&&OK.has(o.res)&&q.title&&o.title&&nt(q.title)!==nt(o.title))w='題名が変わった';else if(q&&UN.has(o.res)&&o.fails>=3&&q.lastok)w='三回続けて確認できない';
+ if(w)todo.push({id:o.id,why:w,url:x.url,final:o.final,code:o.code,title:o.title,before:q?.title,name:D.E.find(e=>e.src===o.id&&!e.end)?.ja,j:D.E.find(e=>e.src===o.id&&!e.end)?.j})}
+out.sort((a,b)=>a.id<b.id?-1:1);todo.sort((a,b)=>a.why<b.why?-1:a.why>b.why?1:a.id<b.id?-1:1);
+const cnt=Object.fromEntries(Object.entries(Object.groupBy(out,x=>x.res)).map(([k,v])=>[k,v.length])),sum={date:DAY,first:prev.size===0,total:out.length,minutes:Math.round((Date.now()-T0)/6e4),results:cnt,confirmed:out.filter(x=>OK.has(x.res)).length,unable:out.filter(x=>UN.has(x.res)).length,changedText:out.filter(o=>{const q=prev.get(o.id);return q?.hash&&o.hash&&q.hash!==o.hash}).length,todo:Object.fromEntries(Object.entries(Object.groupBy(todo,x=>x.why)).map(([k,v])=>[k,v.length]))};
+if(LIM){console.log(JSON.stringify(sum,null,1),out.slice(0,20));process.exit(0)}
+writeJsonl(STATE,out);writeJsonl(`checks/${MON}/全結果.jsonl.gz`,out);writeJsonl(`checks/${MON}/調べる候補.jsonl`,todo);fs.writeFileSync(p(`checks/${MON}/集計.json`),JSON.stringify(sum,null,1)+'\n');console.log(sum);
